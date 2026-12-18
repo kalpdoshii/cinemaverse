@@ -1,0 +1,186 @@
+import { SecretSchema, type Secret } from '@/data/schema';
+
+const RAW_SECRETS: Secret[] = [
+  {
+    id: 'secret-konami-vault',
+    title: 'The Director’s Cut Sequence',
+    hint: 'Ancient arcade keystrokes still unlock hidden projection booths anywhere in the cosmos.',
+    category: 'keypress',
+    reward: {
+      type: 'room',
+      label: 'Projection Sanctum (Secret 3D Room)',
+      description: 'Grants entry to the hidden Astral Projection Room inside the Secrets Ledger.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-gold-edge',
+    title: 'Gilded Horizon Protocol',
+    hint: 'Type the watchmaker’s code word "BEYOND" while observing any universe.',
+    category: 'keypress',
+    reward: {
+      type: 'cosmetic',
+      label: 'Gold-Edge Interface Theme',
+      description: 'Unlocks the Gold-Edge cosmetic mode inside Observatory Settings.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-mobius-echo',
+    title: 'Mobius Eigenvalue',
+    hint: 'Inspect the holographic slate atop the Rain-Lit Skyscraper Rooftop.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Quantum Cartographer',
+      description: 'Recovered Tony Stark’s inverted Mobius anchor equation.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-golden-lasso',
+    title: 'Thread of Hestia',
+    hint: 'Examine the glowing golden filaments inside the Orbital Watchtower.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Truth Seeker',
+      description: 'Attuned to the unbreakable resonance of Themyscira.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-earth-prime-frequency',
+    title: 'Harmonic Earth-Prime Ping',
+    hint: 'Trace the vibrational breach monitor inside the Subterranean Bunker.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Breach Listener',
+      description: 'Synchronized with Earth-Prime vibrational telemetry.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-room-of-requirement',
+    title: 'Need-Crafted Chamber',
+    hint: 'Inspect the ruby hourglass inside the Candle-Lit Enchanted Hall.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Seventh-Floor Wanderer',
+      description: 'Discovered the hidden ledger hidden beside the enchanted hall.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-upside-down-frequency',
+    title: 'Channel 353 Static',
+    hint: 'Tune into the analog radio resting in the 1980s Basement.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Late-Night Signal',
+      description: 'Picked up a faint transmission from Hawkins.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-kyber-harmonic',
+    title: 'Song of the Kyber',
+    hint: 'Touch the humming crystal on the Desert Outpost terrace.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Ilum Resonant',
+      description: 'Awakened a living crystal harmonic beneath twin suns.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-starlight-phial',
+    title: 'Light of Eärendil',
+    hint: 'Seek the starlight glass phial along the Misty Shire Hillside.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Light in Dark Places',
+      description: 'Preserved an ancient elven starlight token.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-mind-palace-key',
+    title: '221B Red Silk Cipher',
+    hint: 'Follow the pinned London map strings in the Victorian Detective’s Study.',
+    category: 'hotspot',
+    reward: {
+      type: 'achievement',
+      label: 'Master of Loci',
+      description: 'Decoded Moriarty’s encrypted river pattern.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-constellation-triad',
+    title: 'Triad of Orbit',
+    hint: 'Focus or tap the central Constellation Crest badge three times in rapid succession.',
+    category: 'constellation',
+    reward: {
+      type: 'teaser',
+      label: 'Universe-Zero Teaser: The Observatory',
+      description: 'Reveals an encrypted transmission from an uncharted tenth cinematic realm.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-midnight-watch',
+    title: 'Witching Hour Observer',
+    hint: 'Visit the Secrets Ledger during twilight or night hours, or trigger the Nocturne Lens.',
+    category: 'time',
+    reward: {
+      type: 'achievement',
+      label: 'Night Watchman',
+      description: 'Cataloged cosmic anomalies under nocturnal skies.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-arena-streak-3',
+    title: 'Unbroken Chain',
+    hint: 'Hold a streak of 3 or more consecutive correct answers in the Fan Challenge Arena.',
+    category: 'arena',
+    reward: {
+      type: 'achievement',
+      label: 'Streak Architect',
+      description: 'Demonstrated rapid cross-universe recall under pressure.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-whatif-paradox',
+    title: 'Branching Paradox',
+    hint: 'Synthesize at least two divergent timelines inside the What-If Machine.',
+    category: 'whatif',
+    reward: {
+      type: 'achievement',
+      label: 'Watcher of Branches',
+      description: 'Witnessed how a single choice fractures an entire mythos.',
+    },
+    hidden: false,
+  },
+  {
+    id: 'secret-orbit-compass',
+    title: 'Spiral Orbit Gesture',
+    hint: 'Trace a wide circular orbit with your pointer—or activate the Astrolabe Calibration—on the Secrets Ledger.',
+    category: 'pattern',
+    reward: {
+      type: 'achievement',
+      label: 'Celestial Navigator',
+      description: 'Aligned the astrolabe ring by orbital motion.',
+    },
+    hidden: false,
+  },
+];
+
+export const SECRETS: Secret[] = RAW_SECRETS.map((s) => SecretSchema.parse(s));

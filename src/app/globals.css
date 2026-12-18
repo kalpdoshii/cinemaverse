@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-void: var(--cv-void);
+  --color-midnight: var(--cv-midnight);
+  --color-surface: var(--cv-surface);
+  --color-electric: var(--cv-electric);
+  --color-violet: var(--cv-violet);
+  --color-gold: var(--cv-gold);
+  --color-ink: var(--cv-text-primary);
+  --color-muted: var(--cv-text-secondary);
+  --color-u-accent: var(--cv-u-accent);
+  --font-display: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--cv-void);
+    color: var(--cv-text-primary);
+    font-size: 16px;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100dvh;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% -10%, rgba(45, 107, 255, 0.14), transparent 65%),
+      radial-gradient(ellipse 70% 50% at 85% 90%, rgba(139, 77, 255, 0.12), transparent 60%),
+      var(--cv-void);
+    color: var(--cv-text-primary);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--cv-gold);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px rgba(3, 3, 8, 0.85);
+  }
+}
+
+/* Refined Glass Panel */
+.cv-glass {
+  background: var(--cv-glass-bg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--cv-border-subtle);
+  box-shadow: 0 18px 48px -20px rgba(3, 3, 8, 0.85), inset 0 1px 0 rgba(243, 244, 255, 0.08);
+}
+
+.cv-glass-strong {
+  background: var(--cv-glass-bg-strong);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--cv-border-subtle);
+  box-shadow: 0 24px 64px -20px rgba(3, 3, 8, 0.92), inset 0 1px 0 rgba(243, 244, 255, 0.1);
+}
+
+.cv-hairline-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--cv-gold), transparent);
+  opacity: 0.45;
+}
+
+.cv-btn-accent {
+  background: color-mix(in srgb, var(--cv-u-accent) 28%, #070A1D);
+  border: 1px solid var(--cv-u-accent);
+  color: #F3F4FF;
+  box-shadow: 0 0 24px -6px var(--cv-u-accent);
+}
+.cv-btn-accent:hover {
+  background: color-mix(in srgb, var(--cv-u-accent) 36%, #0A0E29);
+}
+
+.cv-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(3, 3, 8, 0.92) 0%,
+    rgba(10, 11, 30, 0.65) 55%,
+    rgba(3, 3, 8, 0.25) 100%
+  );
+}
+
+/* Subtle Film Grain Overlay */
+.cv-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+
+.cv-vignette {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 44;
+  background: radial-gradient(circle at 50% 50%, transparent 58%, rgba(3, 3, 8, 0.68) 100%);
+}
+
+/* Skip Link */
+.cv-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background: var(--cv-midnight);
+  color: var(--cv-text-primary);
+  border: 2px solid var(--cv-gold);
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: top var(--cv-dur-micro) var(--cv-ease-out);
+}
+.cv-skip-link:focus {
+  top: 1rem;
+}
+
+/* Reduced Motion Support (both OS media query and in-app override) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 150ms !important;
+  }
+}
+
+html[data-reduced-motion='true'] {
+  scroll-behavior: auto;
+}
+html[data-reduced-motion='true'] *,
+html[data-reduced-motion='true'] *::before,
+html[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 150ms !important;
+}

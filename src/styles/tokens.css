@@ -1,0 +1,34 @@
+:root {
+  /* Core Palette */
+  --cv-void: #030308;
+  --cv-midnight: #0A0B1E;
+  --cv-surface: #12143A;
+  --cv-electric: #2D6BFF;
+  --cv-violet: #8B4DFF;
+  --cv-gold: #D4AF37;
+  --cv-text-primary: #F3F4FF;
+  --cv-text-secondary: #9EA3C7;
+
+  /* Active Universe Overrides (default to Cinemaverse core) */
+  --cv-u-accent: #2D6BFF;
+  --cv-u-fog: #0A0B1E;
+  --cv-u-particle: #8B4DFF;
+
+  /* Glass & Borders */
+  --cv-glass-bg: rgba(18, 20, 58, 0.56);
+  --cv-glass-bg-strong: rgba(10, 11, 30, 0.84);
+  --cv-border-subtle: rgba(243, 244, 255, 0.14);
+  --cv-border-gold: rgba(212, 175, 55, 0.35);
+
+  /* Motion Curves */
+  --cv-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --cv-ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --cv-dur-micro: 150ms;
+  --cv-dur-ui: 350ms;
+  --cv-dur-scene: 900ms;
+}
+
+[data-cosmetic='gold-edge'] {
+  --cv-border-subtle: rgba(212, 175, 55, 0.42);
+  --cv-u-accent: #D4AF37;
+}
