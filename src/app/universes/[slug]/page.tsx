@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { getAllFranchises, getFranchiseBundle } from '@/data/franchises';
+import { getMarvelDataset } from '@/lib/data/marvel';
 import { fetchFranchiseMedia } from '@/lib/api/tmdb';
 import { UniverseDetailClient } from '@/components/universe/UniverseDetailClient';
 
@@ -31,6 +32,7 @@ export default async function UniverseDetailPage({
   if (!bundle) notFound();
 
   const mediaResponse = await fetchFranchiseMedia(slug, bundle.franchise.tmdb);
+  const extendedTitles = slug === 'mcu' ? getMarvelDataset().titles : [];
 
   return (
     <UniverseDetailClient
@@ -39,6 +41,8 @@ export default async function UniverseDetailPage({
       events={bundle.events}
       scenes={bundle.scenes}
       mediaResponse={mediaResponse}
+      extendedTitles={extendedTitles}
     />
   );
 }
+

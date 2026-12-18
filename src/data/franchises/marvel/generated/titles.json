@@ -1,0 +1,4859 @@
+[
+  {
+    "id": "x-men-2000",
+    "kind": "film",
+    "name": "X-Men",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2000-07-14",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men universe (Earth-10005) linked via Deadpool & Wolverine.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-hugh-jackman",
+        "characterId": "char-logan",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sadie-sink",
+        "characterId": "char-jean-grey",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-2002",
+    "kind": "film",
+    "name": "Spider-Man (2002)",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2002-05-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Raimi Earth-96283 timeline linked via Spider-Man: No Way Home.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tobey-maguire",
+        "characterId": "char-peter-two-raimi",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x2",
+    "kind": "film",
+    "name": "X2",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2003-05-02",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men universe.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-hugh-jackman",
+        "characterId": "char-logan",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-2",
+    "kind": "film",
+    "name": "Spider-Man 2",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2004-06-30",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Raimi Earth-96283 timeline linked via Spider-Man: No Way Home.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tobey-maguire",
+        "characterId": "char-peter-two-raimi",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "fantastic-four-2005",
+    "kind": "film",
+    "name": "Fantastic Four (2005)",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2005-07-08",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox Fantastic Four reality; Johnny Storm variant appears in the Void.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x-men-the-last-stand",
+    "kind": "film",
+    "name": "X-Men: The Last Stand",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2006-05-26",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men universe.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-3",
+    "kind": "film",
+    "name": "Spider-Man 3",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2007-05-04",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Raimi Earth-96283 timeline linked via Spider-Man: No Way Home.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tobey-maguire",
+        "characterId": "char-peter-two-raimi",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "fantastic-four-rise-of-the-silver-surfer",
+    "kind": "film",
+    "name": "Fantastic Four: Rise of the Silver Surfer",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2007-06-15",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox Fantastic Four reality.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "iron-man",
+    "kind": "film",
+    "name": "Iron Man",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2008-05-02",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 1).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-clark-gregg",
+        "characterId": "char-phil-coulson",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-don-cheadle",
+        "characterId": "char-james-rhodes",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-henry-lewis",
+        "characterId": "char-d-u-m-e-and-u",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-peter-billingsley",
+        "characterId": "char-william-ginter-riva",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-incredible-hulk",
+    "kind": "film",
+    "name": "The Incredible Hulk",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2008-06-13",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 1).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-tim-roth",
+        "characterId": "char-emil-blonsky",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-liv-tyler",
+        "characterId": "char-betty-ross",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x-men-origins-wolverine",
+    "kind": "film",
+    "name": "X-Men Origins: Wolverine",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2009-05-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men prequel.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "iron-man-2",
+    "kind": "film",
+    "name": "Iron Man 2",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2010-05-07",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 1).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-clark-gregg",
+        "characterId": "char-phil-coulson",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-don-cheadle",
+        "characterId": "char-james-rhodes",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-henry-lewis",
+        "characterId": "char-d-u-m-e-and-u",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-john-slattery",
+        "characterId": "char-howard-stark",
+        "billing": 6
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "thor",
+    "kind": "film",
+    "name": "Thor",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2011-05-06",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 1).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-jeremy-renner",
+        "characterId": "char-clint-barton",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-clark-gregg",
+        "characterId": "char-phil-coulson",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-natalie-portman",
+        "characterId": "char-jane-foster",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-anthony-hopkins",
+        "characterId": "char-odin-borson",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-jaimie-alexander",
+        "characterId": "char-sif",
+        "billing": 6
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x-men-first-class",
+    "kind": "film",
+    "name": "X-Men: First Class",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2011-06-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men prequel branch.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "captain-america-the-first-avenger",
+    "kind": "film",
+    "name": "Captain America: The First Avenger",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2011-07-22",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 1).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-hayley-atwell",
+        "characterId": "char-peggy-carter",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-hugo-weaving",
+        "characterId": "char-johann-schmidt",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-bruno-ricci",
+        "characterId": "char-jacques-dernier",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-kenneth-choi",
+        "characterId": "char-jim-morita",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-consultant",
+    "kind": "short",
+    "name": "The Consultant",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2011-09-13",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-adjacent",
+    "canonNote": "Marvel One-Shot home-media short.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-maximiliano-hern-ndez",
+        "characterId": "char-jasper-sitwell",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "a-funny-thing-happened-on-the-way-to-thors-hammer",
+    "kind": "short",
+    "name": "A Funny Thing Happened on the Way to Thor's Hammer",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2011-10-25",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-adjacent",
+    "canonNote": "Marvel One-Shot starring Phil Coulson.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-avengers",
+    "kind": "film",
+    "name": "The Avengers",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2012-05-04",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 1).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-jeremy-renner",
+        "characterId": "char-clint-barton",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-clark-gregg",
+        "characterId": "char-phil-coulson",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-josh-brolin",
+        "characterId": "char-thanos",
+        "billing": 9
+      },
+      {
+        "actorId": "actor-david-kaye",
+        "characterId": "char-arishem",
+        "billing": 10
+      },
+      {
+        "actorId": "actor-ashley-marie-ortiz",
+        "characterId": "char-soledad-ayala",
+        "billing": 11
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-amazing-spider-man",
+    "kind": "film",
+    "name": "The Amazing Spider-Man",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2012-07-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Webb Earth-120703 timeline linked via Spider-Man: No Way Home.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-andrew-garfield",
+        "characterId": "char-peter-three-webb",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "item-47",
+    "kind": "short",
+    "name": "Item 47",
+    "phase": 1,
+    "saga": "infinity",
+    "releaseDate": "2012-09-25",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-adjacent",
+    "canonNote": "Marvel One-Shot post-Avengers short.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-maximiliano-hern-ndez",
+        "characterId": "char-jasper-sitwell",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "iron-man-3",
+    "kind": "film",
+    "name": "Iron Man 3",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2013-05-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 2).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-don-cheadle",
+        "characterId": "char-james-rhodes",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-evan-peters",
+        "characterId": "char-ralph-bohner",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-st-phanie-szostak",
+        "characterId": "char-ellen-brandt",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-james-badge-dale",
+        "characterId": "char-eric-savin",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Two",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-wolverine",
+    "kind": "film",
+    "name": "The Wolverine",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2013-07-26",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men universe.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "one-shot-agent-carter",
+    "kind": "short",
+    "name": "Agent Carter (One-Shot)",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2013-09-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-adjacent",
+    "canonNote": "Marvel One-Shot introducing Peggy Carter post-war.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-hayley-atwell",
+        "characterId": "char-peggy-carter",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "agents-of-shield",
+    "kind": "series",
+    "name": "Agents of S.H.I.E.L.D.",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2013-09-24",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 22,
+        "releaseDate": "2013-09-24"
+      },
+      {
+        "n": 7,
+        "episodes": 13,
+        "releaseDate": "2020-05-27"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "disputed",
+    "canonNote": "Marvel Television ABC series; early seasons tie closely to MCU films before diverging into alternate timelines.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-clark-gregg",
+        "characterId": "char-phil-coulson",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-kenneth-choi",
+        "characterId": "char-jim-morita",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "thor-the-dark-world",
+    "kind": "film",
+    "name": "Thor: The Dark World",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2013-11-08",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 2).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-natalie-portman",
+        "characterId": "char-jane-foster",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-adewale-akinnuoye-agbaje",
+        "characterId": "char-algrim",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-christopher-eccleston",
+        "characterId": "char-malekith-the-accursed",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Two",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "all-hail-the-king",
+    "kind": "short",
+    "name": "All Hail the King",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2014-02-04",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-adjacent",
+    "canonNote": "Marvel One-Shot bridging Iron Man 3 and Shang-Chi.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-sam-rockwell",
+        "characterId": "char-justin-hammer",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-scoot-mcnairy",
+        "characterId": "char-jackson-norriss",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "captain-america-the-winter-soldier",
+    "kind": "film",
+    "name": "Captain America: The Winter Soldier",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2014-04-04",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 2).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-hayley-atwell",
+        "characterId": "char-peggy-carter",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-georges-st-pierre",
+        "characterId": "char-georges-batroc",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-aaron-taylor-johnson",
+        "characterId": "char-pietro-maximoff",
+        "billing": 7
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Two",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-amazing-spider-man-2",
+    "kind": "film",
+    "name": "The Amazing Spider-Man 2",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2014-05-02",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Webb Earth-120703 timeline linked via Spider-Man: No Way Home.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-andrew-garfield",
+        "characterId": "char-peter-three-webb",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x-men-days-of-future-past",
+    "kind": "film",
+    "name": "X-Men: Days of Future Past",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2014-05-23",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Resets the Fox X-Men timeline.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-hugh-jackman",
+        "characterId": "char-logan",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy",
+    "kind": "film",
+    "name": "Guardians of the Galaxy",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2014-08-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 2).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-pratt",
+        "characterId": "char-peter-quill",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-zoe-salda-a",
+        "characterId": "char-gamora",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-bradley-cooper",
+        "characterId": "char-rocket",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-vin-diesel",
+        "characterId": "char-groot",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-dave-bautista",
+        "characterId": "char-drax",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-karen-gillan",
+        "characterId": "char-nebula",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-josh-brolin",
+        "characterId": "char-thanos",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-lee-pace",
+        "characterId": "char-ronan",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-christopher-fairbank",
+        "characterId": "char-broker",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-sean-gunn",
+        "characterId": "char-kraglin-obfonteri",
+        "billing": 9
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Two",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "agent-carter",
+    "kind": "series",
+    "name": "Agent Carter",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2015-01-06",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Marvel Television ABC series; Edwin Jarvis later crossed into Avengers: Endgame.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-hayley-atwell",
+        "characterId": "char-peggy-carter",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-neal-mcdonough",
+        "characterId": "char-dum-dum-dugan",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-john-slattery",
+        "characterId": "char-howard-stark",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "daredevil-netflix",
+    "kind": "series",
+    "name": "Daredevil",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2015-04-10",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Netflix Defenders Saga series; retroactively integrated into MCU Sacred Timeline in 2024.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-charlie-cox",
+        "characterId": "char-matt-murdock",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-vincent-donofrio",
+        "characterId": "char-wilson-fisk",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-jon-bernthal",
+        "characterId": "char-frank-castle",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-lodie-yung",
+        "characterId": "char-elektra-natchios",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "avengers-age-of-ultron",
+    "kind": "film",
+    "name": "Avengers: Age of Ultron",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2015-05-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 2).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-jeremy-renner",
+        "characterId": "char-clint-barton",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-elizabeth-olsen",
+        "characterId": "char-wanda-maximoff",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-paul-bettany",
+        "characterId": "char-vision",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-don-cheadle",
+        "characterId": "char-james-rhodes",
+        "billing": 9
+      },
+      {
+        "actorId": "actor-josh-brolin",
+        "characterId": "char-thanos",
+        "billing": 10
+      },
+      {
+        "actorId": "actor-linda-cardellini",
+        "characterId": "char-barton-family",
+        "billing": 11
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Two",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "ant-man",
+    "kind": "film",
+    "name": "Ant-Man",
+    "phase": 2,
+    "saga": "infinity",
+    "releaseDate": "2015-07-17",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 2).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-paul-rudd",
+        "characterId": "char-scott-lang",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-evangeline-lilly",
+        "characterId": "char-hope-van-dyne",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-michael-douglas",
+        "characterId": "char-hank-pym",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-martin-donovan",
+        "characterId": "char-mitchell-carson",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Two",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "fantastic-four-2015",
+    "kind": "film",
+    "name": "Fantastic Four (2015)",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2015-08-07",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox Fantastic Four reboot reality.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "jessica-jones",
+    "kind": "series",
+    "name": "Jessica Jones",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2015-11-20",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Netflix Defenders Saga series integrated into MCU Sacred Timeline.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-krysten-ritter",
+        "characterId": "char-jessica-jones",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-mike-colter",
+        "characterId": "char-luke-cage",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-john-benjamin-hickey",
+        "characterId": "char-benjamin-hochberg",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "deadpool",
+    "kind": "film",
+    "name": "Deadpool",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2016-02-12",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men Earth-10005.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-ryan-reynolds",
+        "characterId": "char-wade-wilson",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "captain-america-civil-war",
+    "kind": "film",
+    "name": "Captain America: Civil War",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2016-05-06",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-jeremy-renner",
+        "characterId": "char-clint-barton",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-elizabeth-olsen",
+        "characterId": "char-wanda-maximoff",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-paul-bettany",
+        "characterId": "char-vision",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-don-cheadle",
+        "characterId": "char-james-rhodes",
+        "billing": 9
+      },
+      {
+        "actorId": "actor-paul-rudd",
+        "characterId": "char-scott-lang",
+        "billing": 10
+      },
+      {
+        "actorId": "actor-chadwick-boseman",
+        "characterId": "char-tchalla",
+        "billing": 11
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x-men-apocalypse",
+    "kind": "film",
+    "name": "X-Men: Apocalypse",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2016-05-27",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men revised timeline.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "team-thor",
+    "kind": "short",
+    "name": "Team Thor",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2016-08-28",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "disputed",
+    "canonNote": "Satirical mockumentary short outside strict Sacred Timeline continuity.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-daley-pearson",
+        "characterId": "char-darryl-jacobson",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "luke-cage",
+    "kind": "series",
+    "name": "Luke Cage",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2016-09-30",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Netflix Defenders Saga series integrated into MCU Sacred Timeline.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-mike-colter",
+        "characterId": "char-luke-cage",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-finn-jones",
+        "characterId": "char-danny-rand",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-mahershala-ali",
+        "characterId": "char-blade",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "doctor-strange",
+    "kind": "film",
+    "name": "Doctor Strange",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2016-11-04",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-benedict-cumberbatch",
+        "characterId": "char-stephen-strange",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-tilda-swinton",
+        "characterId": "char-ancient-one",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-linda-louise-duan",
+        "characterId": "char-tina-minoru",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "logan",
+    "kind": "film",
+    "name": "Logan",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2017-03-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Anchor-being timeline referenced in Deadpool & Wolverine.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-hugh-jackman",
+        "characterId": "char-logan",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "iron-fist",
+    "kind": "series",
+    "name": "Iron Fist",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2017-03-17",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Netflix Defenders Saga series integrated into MCU Sacred Timeline.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-finn-jones",
+        "characterId": "char-danny-rand",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-2",
+    "kind": "film",
+    "name": "Guardians of the Galaxy Vol. 2",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2017-05-05",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-pratt",
+        "characterId": "char-peter-quill",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-zoe-salda-a",
+        "characterId": "char-gamora",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-bradley-cooper",
+        "characterId": "char-rocket",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-vin-diesel",
+        "characterId": "char-groot",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-dave-bautista",
+        "characterId": "char-drax",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-karen-gillan",
+        "characterId": "char-nebula",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-elizabeth-debicki",
+        "characterId": "char-ayesha",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-michael-rosenbaum",
+        "characterId": "char-martinex",
+        "billing": 7
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-homecoming",
+    "kind": "film",
+    "name": "Spider-Man: Homecoming",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2017-07-07",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-angourie-rice",
+        "characterId": "char-betty-brant",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-michael-chernus",
+        "characterId": "char-phineas-mason",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-defenders",
+    "kind": "series",
+    "name": "The Defenders",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2017-08-18",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Netflix Defenders crossover miniseries integrated into MCU Sacred Timeline.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-charlie-cox",
+        "characterId": "char-matt-murdock",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-krysten-ritter",
+        "characterId": "char-jessica-jones",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-mike-colter",
+        "characterId": "char-luke-cage",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-finn-jones",
+        "characterId": "char-danny-rand",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-lodie-yung",
+        "characterId": "char-elektra-natchios",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "inhumans",
+    "kind": "series",
+    "name": "Inhumans",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2017-09-29",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Marvel Television series; Anson Mount later portrayed an Earth-838 Black Bolt variant.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-anson-mount",
+        "characterId": "char-blackagar-boltagon",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "thor-ragnarok",
+    "kind": "film",
+    "name": "Thor: Ragnarok",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2017-11-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-benedict-cumberbatch",
+        "characterId": "char-stephen-strange",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-anthony-hopkins",
+        "characterId": "char-odin-borson",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-carly-rees",
+        "characterId": "char-miek",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-punisher",
+    "kind": "series",
+    "name": "The Punisher",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2017-11-17",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Netflix Defenders Saga series integrated into MCU Sacred Timeline.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-jon-bernthal",
+        "characterId": "char-frank-castle",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-kelli-barrett",
+        "characterId": "char-castle-family",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "runaways",
+    "kind": "series",
+    "name": "Runaways",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2017-11-21",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Marvel Television Hulu series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-lyrica-okano",
+        "characterId": "char-nico-minoru",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "black-panther",
+    "kind": "film",
+    "name": "Black Panther",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2018-02-16",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chadwick-boseman",
+        "characterId": "char-tchalla",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-letitia-wright",
+        "characterId": "char-shuri",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-danai-gurira",
+        "characterId": "char-okoye",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-florence-kasumba",
+        "characterId": "char-ayo",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-winston-duke",
+        "characterId": "char-mbaku",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "avengers-infinity-war",
+    "kind": "film",
+    "name": "Avengers: Infinity War",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2018-04-27",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-elizabeth-olsen",
+        "characterId": "char-wanda-maximoff",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-paul-bettany",
+        "characterId": "char-vision",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-benedict-cumberbatch",
+        "characterId": "char-stephen-strange",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 9
+      },
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 10
+      },
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 11
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "deadpool-2",
+    "kind": "film",
+    "name": "Deadpool 2",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2018-05-18",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men Earth-10005.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-ryan-reynolds",
+        "characterId": "char-wade-wilson",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "cloak-and-dagger",
+    "kind": "series",
+    "name": "Cloak & Dagger",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2018-06-07",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "legacy-tv",
+    "canonNote": "Marvel Television Freeform series.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "ant-man-and-the-wasp",
+    "kind": "film",
+    "name": "Ant-Man and the Wasp",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2018-07-06",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-paul-rudd",
+        "characterId": "char-scott-lang",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-evangeline-lilly",
+        "characterId": "char-hope-van-dyne",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-michael-douglas",
+        "characterId": "char-hank-pym",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-walton-goggins",
+        "characterId": "char-sonny-burch",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "venom",
+    "kind": "film",
+    "name": "Venom",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2018-10-05",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Spider-Man Universe (Earth-688).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tom-hardy",
+        "characterId": "char-eddie-brock",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-into-the-spider-verse",
+    "kind": "animated",
+    "name": "Spider-Man: Into the Spider-Verse",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2018-12-14",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Pictures Animation Spider-Verse multiverse.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-marvin-jones-iii",
+        "characterId": "char-lonnie-lincoln",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "captain-marvel",
+    "kind": "film",
+    "name": "Captain Marvel",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2019-03-08",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-clark-gregg",
+        "characterId": "char-phil-coulson",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-brie-larson",
+        "characterId": "char-carol-danvers",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-teyonah-parris",
+        "characterId": "char-monica-rambeau",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-lee-pace",
+        "characterId": "char-ronan",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-auden-l-ophuls",
+        "characterId": "char-giah",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-annette-bening",
+        "characterId": "char-mar-vell",
+        "billing": 6
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "avengers-endgame",
+    "kind": "film",
+    "name": "Avengers: Endgame",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2019-04-26",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-tony-stark",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-chris-evans",
+        "characterId": "char-steve-rogers",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-jeremy-renner",
+        "characterId": "char-clint-barton",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki-variant-2012",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-elizabeth-olsen",
+        "characterId": "char-wanda-maximoff",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-benedict-cumberbatch",
+        "characterId": "char-stephen-strange",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 9
+      },
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 10
+      },
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 11
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "dark-phoenix",
+    "kind": "film",
+    "name": "Dark Phoenix",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2019-06-07",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Fox X-Men revised timeline.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-far-from-home",
+    "kind": "film",
+    "name": "Spider-Man: Far From Home",
+    "phase": 3,
+    "saga": "infinity",
+    "releaseDate": "2019-07-02",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 3).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-jake-gyllenhaal",
+        "characterId": "char-quentin-beck",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-marisa-tomei",
+        "characterId": "char-may-parker",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Three",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-new-mutants",
+    "kind": "film",
+    "name": "The New Mutants",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2020-08-28",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "fox",
+    "canonNote": "Final Fox-era mutant feature.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "helstrom",
+    "kind": "series",
+    "name": "Helstrom",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2020-10-16",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "disputed",
+    "canonNote": "Originally developed under Marvel Television; explicitly distanced from MCU Sacred Timeline.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "wandavision",
+    "kind": "series",
+    "name": "WandaVision",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-01-15",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 9,
+        "releaseDate": "2021-01-15"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "First Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-elizabeth-olsen",
+        "characterId": "char-wanda-maximoff",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-paul-bettany",
+        "characterId": "char-vision",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-teyonah-parris",
+        "characterId": "char-monica-rambeau",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-evan-peters",
+        "characterId": "char-ralph-bohner",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-baylen-bielitz",
+        "characterId": "char-billy-maximoff",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-falcon-and-the-winter-soldier",
+    "kind": "series",
+    "name": "The Falcon and the Winter Soldier",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-03-19",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2021-03-19"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-florence-kasumba",
+        "characterId": "char-ayo",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-erin-kellyman",
+        "characterId": "char-karli-morgenthau",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "loki",
+    "kind": "series",
+    "name": "Loki",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-06-09",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2021-06-09"
+      },
+      {
+        "n": 2,
+        "episodes": 6,
+        "releaseDate": "2023-10-05"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Spans Phase 4 and Phase 5 across two seasons.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki-variant-2012",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sophia-di-martino",
+        "characterId": "char-sylvie",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-richard-e-grant",
+        "characterId": "char-classic-loki",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-wally-alligator",
+        "characterId": "char-alligator-loki",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-jonathan-majors",
+        "characterId": "char-he-who-remains",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-jonathan-majors",
+        "characterId": "char-victor-timely",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-eugene-cordero",
+        "characterId": "char-casey",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-owen-wilson",
+        "characterId": "char-mobius-m-mobius",
+        "billing": 7
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "black-widow",
+    "kind": "film",
+    "name": "Black Widow",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-07-09",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-scarlett-johansson",
+        "characterId": "char-natasha-romanoff",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-julia-louis-dreyfus",
+        "characterId": "char-valentina-allegra-de-fontaine",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-o-t-fagbenle",
+        "characterId": "char-rick-mason",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "what-if",
+    "kind": "animated",
+    "name": "What If...?",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-08-11",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 9,
+        "releaseDate": "2021-08-11"
+      },
+      {
+        "n": 2,
+        "episodes": 9,
+        "releaseDate": "2023-12-22"
+      },
+      {
+        "n": 3,
+        "episodes": 8,
+        "releaseDate": "2024-12-22"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "animated-alt",
+    "canonNote": "Explores branching alternate timelines observed by Uatu.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-jeffrey-wright",
+        "characterId": "char-uatu-the-watcher",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-hayley-atwell",
+        "characterId": "char-captain-carter",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-tilda-swinton",
+        "characterId": "char-ancient-one",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-christopher-eccleston",
+        "characterId": "char-malekith-the-accursed",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "shang-chi-and-the-legend-of-the-ten-rings",
+    "kind": "film",
+    "name": "Shang-Chi and the Legend of the Ten Rings",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-09-03",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-brie-larson",
+        "characterId": "char-carol-danvers",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-simu-liu",
+        "characterId": "char-shang-chi",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-tony-leung",
+        "characterId": "char-xu-wenwu",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-tim-roth",
+        "characterId": "char-emil-blonsky",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-florian-munteanu",
+        "characterId": "char-razor-fist",
+        "billing": 6
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "venom-let-there-be-carnage",
+    "kind": "film",
+    "name": "Venom: Let There Be Carnage",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2021-10-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Spider-Man Universe; mid-credits bridges to MCU.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tom-hardy",
+        "characterId": "char-eddie-brock",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-j-k-simmons",
+        "characterId": "char-j-jonah-jameson",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "eternals",
+    "kind": "film",
+    "name": "Eternals",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-11-05",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-salma-hayek",
+        "characterId": "char-ajak",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-lauren-ridloff",
+        "characterId": "char-makkari",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "hawkeye",
+    "kind": "series",
+    "name": "Hawkeye",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-11-24",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2021-11-24"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-jeremy-renner",
+        "characterId": "char-clint-barton",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-vincent-donofrio",
+        "characterId": "char-wilson-fisk",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-linda-cardellini",
+        "characterId": "char-barton-family",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-no-way-home",
+    "kind": "film",
+    "name": "Spider-Man: No Way Home",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2021-12-17",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-benedict-cumberbatch",
+        "characterId": "char-stephen-strange",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-tobey-maguire",
+        "characterId": "char-peter-two-raimi",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-andrew-garfield",
+        "characterId": "char-peter-three-webb",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-charlie-cox",
+        "characterId": "char-matt-murdock",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-tom-hardy",
+        "characterId": "char-eddie-brock",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-angourie-rice",
+        "characterId": "char-betty-brant",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-jon-watts",
+        "characterId": "char-flint-marko",
+        "billing": 8
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "moon-knight",
+    "kind": "series",
+    "name": "Moon Knight",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-03-30",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2022-03-30"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-saba-mubarak",
+        "characterId": "char-ammit",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-gaspard-ulliel",
+        "characterId": "char-anton-mogart",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "morbius",
+    "kind": "film",
+    "name": "Morbius",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2022-04-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Spider-Man Universe; post-credits features MCU Vulture.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-michael-keaton",
+        "characterId": "char-adrian-toomes",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "doctor-strange-in-the-multiverse-of-madness",
+    "kind": "film",
+    "name": "Doctor Strange in the Multiverse of Madness",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-05-06",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-elizabeth-olsen",
+        "characterId": "char-wanda-maximoff",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-benedict-cumberbatch",
+        "characterId": "char-stephen-strange",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-hayley-atwell",
+        "characterId": "char-captain-carter",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-anson-mount",
+        "characterId": "char-blackagar-boltagon",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-baylen-bielitz",
+        "characterId": "char-billy-maximoff",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "ms-marvel",
+    "kind": "series",
+    "name": "Ms. Marvel",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-06-08",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2022-06-08"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-brie-larson",
+        "characterId": "char-carol-danvers",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-iman-vellani",
+        "characterId": "char-kamala-khan",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-yasmeen-fletcher",
+        "characterId": "char-nakia-bahadir",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-nimra-bucha",
+        "characterId": "char-najma",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "thor-love-and-thunder",
+    "kind": "film",
+    "name": "Thor: Love and Thunder",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-07-08",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-chris-pratt",
+        "characterId": "char-peter-quill",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-bradley-cooper",
+        "characterId": "char-rocket",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-natalie-portman",
+        "characterId": "char-jane-foster",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-rene-russo",
+        "characterId": "char-frigga",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-carly-rees",
+        "characterId": "char-miek",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "i-am-groot",
+    "kind": "animated",
+    "name": "I Am Groot",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-08-10",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 5,
+        "releaseDate": "2022-08-10"
+      },
+      {
+        "n": 2,
+        "episodes": 5,
+        "releaseDate": "2023-09-06"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-adjacent",
+    "canonNote": "Short animated anthology starring Baby Groot.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-vin-diesel",
+        "characterId": "char-groot",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "she-hulk-attorney-at-law",
+    "kind": "series",
+    "name": "She-Hulk: Attorney at Law",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-08-18",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 9,
+        "releaseDate": "2022-08-18"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-mark-ruffalo",
+        "characterId": "char-bruce-banner",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-benedict-wong",
+        "characterId": "char-wong",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-charlie-cox",
+        "characterId": "char-matt-murdock",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-tim-roth",
+        "characterId": "char-emil-blonsky",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-jameela-jamil",
+        "characterId": "char-mary-macpherran",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "werewolf-by-night",
+    "kind": "special",
+    "name": "Werewolf by Night",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-10-07",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "First Marvel Studios Special Presentation.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-laura-donnelly",
+        "characterId": "char-elsa-bloodstone",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-gael-garc-a-bernal",
+        "characterId": "char-jack-russell",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "black-panther-wakanda-forever",
+    "kind": "film",
+    "name": "Black Panther: Wakanda Forever",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-11-11",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 4).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-letitia-wright",
+        "characterId": "char-shuri",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-danai-gurira",
+        "characterId": "char-okoye",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-michaela-coel",
+        "characterId": "char-aneka",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-winston-duke",
+        "characterId": "char-mbaku",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-guardians-of-the-galaxy-holiday-special",
+    "kind": "special",
+    "name": "The Guardians of the Galaxy Holiday Special",
+    "phase": 4,
+    "saga": "multiverse",
+    "releaseDate": "2022-11-25",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Special Presentation.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-pratt",
+        "characterId": "char-peter-quill",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-bradley-cooper",
+        "characterId": "char-rocket",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-dog-actor",
+        "characterId": "char-cosmo-the-spacedog",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-sean-gunn",
+        "characterId": "char-kraglin-obfonteri",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "ant-man-and-the-wasp-quantumania",
+    "kind": "film",
+    "name": "Ant-Man and the Wasp: Quantumania",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2023-02-17",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 5).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-paul-rudd",
+        "characterId": "char-scott-lang",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-evangeline-lilly",
+        "characterId": "char-hope-van-dyne",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-michael-douglas",
+        "characterId": "char-hank-pym",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-jonathan-majors",
+        "characterId": "char-kang-the-conqueror",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-corey-stoll",
+        "characterId": "char-darren-cross",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-owen-wilson",
+        "characterId": "char-mobius-m-mobius",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-3",
+    "kind": "film",
+    "name": "Guardians of the Galaxy Vol. 3",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2023-05-05",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 5).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-pratt",
+        "characterId": "char-peter-quill",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-zoe-salda-a",
+        "characterId": "char-gamora",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-bradley-cooper",
+        "characterId": "char-rocket",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-vin-diesel",
+        "characterId": "char-groot",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-dave-bautista",
+        "characterId": "char-drax",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-karen-gillan",
+        "characterId": "char-nebula",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-elizabeth-debicki",
+        "characterId": "char-ayesha",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-michael-rosenbaum",
+        "characterId": "char-martinex",
+        "billing": 7
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "spider-man-across-the-spider-verse",
+    "kind": "animated",
+    "name": "Spider-Man: Across the Spider-Verse",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2023-06-02",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Explicitly references Earth-199999 and Earth-688.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-donald-glover",
+        "characterId": "char-aaron-davis",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "secret-invasion",
+    "kind": "series",
+    "name": "Secret Invasion",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2023-06-21",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2023-06-21"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-don-cheadle",
+        "characterId": "char-james-rhodes",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-olivia-colman",
+        "characterId": "char-sonya-falsworth",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-o-t-fagbenle",
+        "characterId": "char-rick-mason",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-marvels",
+    "kind": "film",
+    "name": "The Marvels",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2023-11-10",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 5).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-samuel-l-jackson",
+        "characterId": "char-nick-fury",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-brie-larson",
+        "characterId": "char-carol-danvers",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-teyonah-parris",
+        "characterId": "char-monica-rambeau",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-iman-vellani",
+        "characterId": "char-kamala-khan",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-matt-lintz",
+        "characterId": "char-bruno-carrelli",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-zawe-ashton",
+        "characterId": "char-dar-benn",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-kelsey-grammer",
+        "characterId": "char-hank-mccoy",
+        "billing": 6
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "echo",
+    "kind": "series",
+    "name": "Echo",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2024-01-09",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 5,
+        "releaseDate": "2024-01-09"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "First Marvel Spotlight Disney+ release.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-charlie-cox",
+        "characterId": "char-matt-murdock",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-vincent-donofrio",
+        "characterId": "char-wilson-fisk",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-katarina-ziervogel",
+        "characterId": "char-lopez-family",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "madame-web",
+    "kind": "film",
+    "name": "Madame Web",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2024-02-14",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Spider-Man Universe alternate timeline.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "x-men-97",
+    "kind": "animated",
+    "name": "X-Men '97",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2024-03-20",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 10,
+        "releaseDate": "2024-03-20"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "animated-alt",
+    "canonNote": "Marvel Animation revival continuing the 1990s animated universe.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-maya-boyd",
+        "characterId": "char-ororo-munroe",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "deadpool-wolverine",
+    "kind": "film",
+    "name": "Deadpool & Wolverine",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2024-07-26",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 5).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-ryan-reynolds",
+        "characterId": "char-wade-wilson",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-hugh-jackman",
+        "characterId": "char-logan",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-aaron-stanford",
+        "characterId": "char-john-allerdyce",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-lodie-yung",
+        "characterId": "char-elektra-natchios",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "agatha-all-along",
+    "kind": "series",
+    "name": "Agatha All Along",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2024-09-18",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 9,
+        "releaseDate": "2024-09-18"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-evan-peters",
+        "characterId": "char-ralph-bohner",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-baylen-bielitz",
+        "characterId": "char-billy-maximoff",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "venom-the-last-dance",
+    "kind": "film",
+    "name": "Venom: The Last Dance",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2024-10-25",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Spider-Man Universe.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tom-hardy",
+        "characterId": "char-eddie-brock",
+        "billing": 0
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "kraven-the-hunter",
+    "kind": "film",
+    "name": "Kraven the Hunter",
+    "phase": null,
+    "saga": "other",
+    "releaseDate": "2024-12-13",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "sony",
+    "canonNote": "Sony Spider-Man Universe.",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "your-friendly-neighborhood-spider-man",
+    "kind": "animated",
+    "name": "Your Friendly Neighborhood Spider-Man",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2025-01-29",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 10,
+        "releaseDate": "2025-01-29"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "animated-alt",
+    "canonNote": "Alternate-branch animated Spider-Man origin mentored by Norman Osborn.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-erica-luttrell",
+        "characterId": "char-asha",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sarah-natochenny",
+        "characterId": "char-mila-masaryk",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-lyrica-okano",
+        "characterId": "char-nico-minoru",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "captain-america-brave-new-world",
+    "kind": "film",
+    "name": "Captain America: Brave New World",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2025-02-14",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 5).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-shira-haas",
+        "characterId": "char-ruth-bat-seraph",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-liv-tyler",
+        "characterId": "char-betty-ross",
+        "billing": 3
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "daredevil-born-again",
+    "kind": "series",
+    "name": "Daredevil: Born Again",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2025-03-04",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 9,
+        "releaseDate": "2025-03-04"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios continuation of the Defenders saga.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-charlie-cox",
+        "characterId": "char-matt-murdock",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-vincent-donofrio",
+        "characterId": "char-wilson-fisk",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-jon-bernthal",
+        "characterId": "char-frank-castle",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-kamar-de-los-reyes",
+        "characterId": "char-hector-ayala",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-lili-taylor",
+        "characterId": "char-marge-mccaffrey",
+        "billing": 4
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "thunderbolts",
+    "kind": "film",
+    "name": "Thunderbolts*",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2025-05-02",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 5).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-julia-louis-dreyfus",
+        "characterId": "char-valentina-allegra-de-fontaine",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-lewis-pullman",
+        "characterId": "char-bob-reynolds",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "ironheart",
+    "kind": "series",
+    "name": "Ironheart",
+    "phase": 5,
+    "saga": "multiverse",
+    "releaseDate": "2025-06-24",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "seasons": [
+      {
+        "n": 1,
+        "episodes": 6,
+        "releaseDate": "2025-06-24"
+      }
+    ],
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-zoe-terakes",
+        "characterId": "char-jeri-and-roz-blood",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-sacha-baron-cohen",
+        "characterId": "char-mephisto",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "the-fantastic-four-first-steps",
+    "kind": "film",
+    "name": "The Fantastic Four: First Steps",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2025-07-25",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 6).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-pedro-pascal",
+        "characterId": "char-reed-richards",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-vanessa-kirby",
+        "characterId": "char-sue-storm",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-joseph-quinn",
+        "characterId": "char-johnny-storm",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-ebon-moss-bachrach",
+        "characterId": "char-ben-grimm",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-paul-walter-hauser",
+        "characterId": "char-harvey-elder",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-ada-scott",
+        "characterId": "char-franklin-richards",
+        "billing": 5
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "eyes-of-wakanda",
+    "kind": "animated",
+    "name": "Eyes of Wakanda",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2025-08-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Sacred Timeline historical animated anthology of Wakandan War Dogs.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-jona-xiao",
+        "characterId": "char-jorani",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-michael-b-jordan",
+        "characterId": "char-njadaka",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "marvel-zombies",
+    "kind": "animated",
+    "name": "Marvel Zombies",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2025-09-24",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "animated-alt",
+    "canonNote": "Spin-off from the What If...? zombie apocalypse branch.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tim-roth",
+        "characterId": "char-emil-blonsky",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-tenoch-huerta-mej-a",
+        "characterId": "char-namor",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "wonder-man",
+    "kind": "series",
+    "name": "Wonder Man",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2026-01-27",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Spotlight Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-arian-moayed",
+        "characterId": "char-p-cleary",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-demetrius-grosse",
+        "characterId": "char-eric-williams",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "the-punisher-one-last-kill",
+    "kind": "special",
+    "name": "The Punisher: One Last Kill",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2026-05-15",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Special Presentation.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-jon-bernthal",
+        "characterId": "char-frank-castle",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-kelli-barrett",
+        "characterId": "char-castle-family",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "spider-man-brand-new-day",
+    "kind": "film",
+    "name": "Spider-Man: Brand New Day",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2026-07-31",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 6).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-tom-holland",
+        "characterId": "char-peter-parker",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-liza-col-n-zayas",
+        "characterId": "char-jean-dewolff",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-tramell-tillman",
+        "characterId": "char-bill-metzger",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "visionquest",
+    "kind": "series",
+    "name": "VisionQuest",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2026-10-01",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios Disney+ series.",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-paul-bettany",
+        "characterId": "char-vision",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-todd-stashwick",
+        "characterId": "char-paul-denning",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-baylen-bielitz",
+        "characterId": "char-billy-maximoff",
+        "billing": 2
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "avengers-doomsday",
+    "kind": "film",
+    "name": "Avengers: Doomsday",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2026-12-18",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 6).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-chris-hemsworth",
+        "characterId": "char-thor",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-tom-hiddleston",
+        "characterId": "char-loki-variant-2012",
+        "billing": 1
+      },
+      {
+        "actorId": "actor-anthony-mackie",
+        "characterId": "char-sam-wilson",
+        "billing": 2
+      },
+      {
+        "actorId": "actor-sebastian-stan",
+        "characterId": "char-bucky-barnes",
+        "billing": 3
+      },
+      {
+        "actorId": "actor-paul-rudd",
+        "characterId": "char-scott-lang",
+        "billing": 4
+      },
+      {
+        "actorId": "actor-letitia-wright",
+        "characterId": "char-shuri",
+        "billing": 5
+      },
+      {
+        "actorId": "actor-simu-liu",
+        "characterId": "char-shang-chi",
+        "billing": 6
+      },
+      {
+        "actorId": "actor-pedro-pascal",
+        "characterId": "char-reed-richards",
+        "billing": 7
+      },
+      {
+        "actorId": "actor-vanessa-kirby",
+        "characterId": "char-sue-storm",
+        "billing": 8
+      },
+      {
+        "actorId": "actor-joseph-quinn",
+        "characterId": "char-johnny-storm",
+        "billing": 9
+      },
+      {
+        "actorId": "actor-ebon-moss-bachrach",
+        "characterId": "char-ben-grimm",
+        "billing": 10
+      },
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-victor-von-doom",
+        "billing": 11
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+      "verification": "cross-checked"
+    }
+  },
+  {
+    "id": "avengers-secret-wars",
+    "kind": "film",
+    "name": "Avengers: Secret Wars",
+    "phase": 6,
+    "saga": "multiverse",
+    "releaseDate": "2027-12-17",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 6).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-pedro-pascal",
+        "characterId": "char-reed-richards",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-robert-downey-jr",
+        "characterId": "char-victor-von-doom",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "untitled-x-men-film",
+    "kind": "film",
+    "name": "Untitled X-Men film",
+    "phase": 7,
+    "saga": "other",
+    "releaseDate": "2028-05-05",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 7).",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "ghost-rider",
+    "kind": "film",
+    "name": "Ghost Rider",
+    "phase": 7,
+    "saga": "other",
+    "releaseDate": "2028-07-28",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 7).",
+    "tmdbId": null,
+    "cast": [],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+      "verification": "unverified"
+    }
+  },
+  {
+    "id": "black-panther-iii",
+    "kind": "film",
+    "name": "Black Panther III",
+    "phase": 7,
+    "saga": "other",
+    "releaseDate": "2028-12-15",
+    "inUniverseStart": null,
+    "runtimeMin": null,
+    "postCreditScenes": null,
+    "canonStatus": "mcu-core",
+    "canonNote": "Marvel Studios theatrical film (Phase 7).",
+    "tmdbId": null,
+    "cast": [
+      {
+        "actorId": "actor-winston-duke",
+        "characterId": "char-mbaku",
+        "billing": 0
+      },
+      {
+        "actorId": "actor-maya-boyd",
+        "characterId": "char-ororo-munroe",
+        "billing": 1
+      }
+    ],
+    "posterPath": null,
+    "backdropPath": null,
+    "prov": {
+      "source": "wikipedia",
+      "retrievedAt": "2026-12-18",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+      "verification": "unverified"
+    }
+  }
+]

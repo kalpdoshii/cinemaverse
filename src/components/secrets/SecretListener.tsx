@@ -20,6 +20,8 @@ const KONAMI_SEQUENCE = [
 ];
 
 const BEYOND_WORD = ['b', 'e', 'y', 'o', 'n', 'd'];
+const PRUNE_WORD = ['p', 'r', 'u', 'n', 'e'];
+const TVA_WORD = ['t', 'v', 'a'];
 
 export function SecretListener() {
   const unlockSecret = useCinemaverseStore((s) => s.unlockSecret);
@@ -72,6 +74,15 @@ export function SecretListener() {
       const recent6 = keyBuffer.current.slice(-6);
       if (recent6.length === 6 && recent6.every((k, i) => k === BEYOND_WORD[i])) {
         triggerUnlock('secret-gold-edge');
+      }
+
+      const recent5 = keyBuffer.current.slice(-5);
+      const recent3 = keyBuffer.current.slice(-3);
+      if (
+        (recent5.length === 5 && recent5.every((k, i) => k === PRUNE_WORD[i])) ||
+        (recent3.length === 3 && recent3.every((k, i) => k === TVA_WORD[i]))
+      ) {
+        triggerUnlock('secret-marvel-tva-room');
       }
     };
 

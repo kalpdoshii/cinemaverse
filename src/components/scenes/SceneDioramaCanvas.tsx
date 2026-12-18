@@ -87,13 +87,23 @@ function ProceduralArchitecture({
         />
       </mesh>
 
-      {/* Architectural Pillars / Monoliths */}
+      {/* Architectural Pillars & Layered Skyline / Arches */}
       {[-3.6, 3.6].map((x) => (
         <mesh key={x} position={[x, 1.8, -2.5]}>
           <boxGeometry args={[0.7, 3.6, 0.7]} />
           <meshStandardMaterial color="#181b3a" roughness={0.5} metalness={0.4} />
         </mesh>
       ))}
+      {[-6.2, -4.8, 4.8, 6.2].map((x, idx) => (
+        <mesh key={`bg-${x}`} position={[x, 1.5 + (idx % 2) * 1.1, -5.5]}>
+          <boxGeometry args={[1.1, 3.2 + (idx % 2) * 2.2, 1.1]} />
+          <meshStandardMaterial color="#0b0e24" roughness={0.7} metalness={0.3} />
+        </mesh>
+      ))}
+      <mesh position={[0, 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <ringGeometry args={[3.4, 3.55, 64]} />
+        <meshBasicMaterial color="#D4AF37" transparent opacity={0.35} />
+      </mesh>
 
       {/* Central Symbolic Sculpture */}
       <mesh position={[0, 1.4, -2.5]}>

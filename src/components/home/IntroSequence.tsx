@@ -74,8 +74,8 @@ export function IntroSequence({
           aria-modal="true"
           aria-label="Cinemaverse Entry Sequence"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: reducedMotion ? 0.2 : 0.65, ease: MOTION_EASE.cineOut }}
+          exit={{ opacity: 0, pointerEvents: 'none' }}
+          transition={{ duration: reducedMotion ? 0.15 : 0.35, ease: MOTION_EASE.cineOut }}
           className="fixed inset-0 z-[90] flex flex-col justify-between bg-[#030308] text-[#F3F4FF] p-5 sm:p-8 overflow-hidden"
         >
           {/* Top Bar: Photosensitivity Notice + Controls (visible from frame 1) */}

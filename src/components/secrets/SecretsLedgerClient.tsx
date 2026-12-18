@@ -33,6 +33,7 @@ export function SecretsLedgerClient() {
   }, [unlockSecret]);
 
   const hasSecretRoom = unlockedSecrets.includes('secret-konami-vault');
+  const hasTvaRoom = unlockedSecrets.includes('secret-marvel-tva-room');
   const hasTeaser = unlockedSecrets.includes('secret-constellation-triad');
   const hasGoldEdge = unlockedSecrets.includes('secret-gold-edge');
 
@@ -155,7 +156,24 @@ export function SecretsLedgerClient() {
             <Sparkles className="w-6 h-6 text-[#D4AF37]" aria-hidden="true" />
           </div>
           <div className="h-[300px] rounded-2xl overflow-hidden border border-[#D4AF37]/40">
-            <SecretRoomCanvas />
+            <SecretRoomCanvas variant="projection" />
+          </div>
+        </GlassPanel>
+      )}
+
+      {hasTvaRoom && (
+        <GlassPanel strong goldTop className="p-6 space-y-4 border border-[#F59E0B]/50">
+          <div className="flex items-center justify-between">
+            <div>
+              <p className="font-mono text-xs uppercase text-[#F59E0B]">
+                Unlocked Secret 3D Room · TVA Protocol
+              </p>
+              <h2 className="font-display text-2xl text-[#F3F4FF]">TVA Time-Theater Sanctum</h2>
+            </div>
+            <Sparkles className="w-6 h-6 text-[#F59E0B]" aria-hidden="true" />
+          </div>
+          <div className="h-[300px] rounded-2xl overflow-hidden border border-[#F59E0B]/45">
+            <SecretRoomCanvas variant="tva" />
           </div>
         </GlassPanel>
       )}

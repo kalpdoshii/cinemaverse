@@ -1,10 +1,19 @@
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { ArrowRight, Clapperboard, GitBranch, Sparkles, Trophy, Users } from 'lucide-react';
-import type { Character, Franchise, Scene, TimelineEvent } from '@/data/schema';
+import {
+  ArrowRight,
+  Check,
+  Clapperboard,
+  GitBranch,
+  ListChecks,
+  Sparkles,
+  Trophy,
+  Users,
+} from 'lucide-react';
+import type { Character, Franchise, Scene, TimelineEvent, Title } from '@/data/schema';
 import type { TmdbResponse } from '@/lib/api/types';
 import { GlassPanel } from '@/components/ui/GlassPanel';
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
@@ -47,11 +56,7 @@ const UniverseHeroCanvas = dynamic(
           <ambientLight intensity={0.5} />
           <pointLight position={[2, 3, 5]} intensity={2} color={franchise.theme.accent} />
           <CameraRig basePosition={[0, 0, 7.5]} lookAt={[0, 0, 0]} parallaxStrength={0.35} />
-          <ParticleField
-            color={franchise.theme.particle}
-            accent={franchise.theme.accent}
-            spread={18}
-          />
+          <ParticleField color={franchise.theme.particle} accent={franchise.theme.accent} spread={18} />
           <Portal
             franchise={franchise}
             position={[0, 0, 0]}
@@ -71,18 +76,26 @@ export function UniverseDetailClient({
   events,
   scenes,
   mediaResponse,
+  extendedTitles = [],
 }: {
   franchise: Franchise;
   characters: Character[];
   events: TimelineEvent[];
   scenes: Scene[];
   mediaResponse: TmdbResponse;
+  extendedTitles?: Title[];
 }) {
   const setActiveFranchiseSlug = useCinemaverseStore((s) => s.setActiveFranchiseSlug);
   const recordUniverseVisit = useCinemaverseStore((s) => s.recordUniverseVisit);
   const unlockAchievement = useCinemaverseStore((s) => s.unlockAchievement);
   const visitedCount = useCinemaverseStore((s) => s.progress.visitedUniverses.length);
+  const watchedTitleIds = useCinemaverseStore((s) => s.watchedTitleIds);
+  const toggleWatchedTitle = useCinemaverseStore((s) => s.toggleWatchedTitle);
   const { navigateWithTransition } = useCinemaverseTransition();
+
+  const [kindFilter, setKindFilter] = useState('all');
+  const [canonFilter, setCanonFilter] = useState('all');
+  const [phaseFilter, setPhaseFilter] = useState('all');
 
   useEffect(() => {
     setActiveFranchiseSlug(franchise.slug);
@@ -96,6 +109,18 @@ export function UniverseDetailClient({
     }
   }, [visitedCount, unlockAchievement]);
 
+  const filteredTitles = useMemo(() => {
+    return extendedTitles.filter((t) => {
+      if (kindFilter !== 'all' && t.kind !== kindFilter) return false;
+      if (canonFilter !== 'all' && t.canonStatus !== canonFilter) return false;
+      if (phaseFilter !== 'all' && String(t.phase ?? 'other') !== phaseFilter) return false;
+      return true;
+    });
+  }, [canonFilter, extendedTitles, kindFilter, phaseFilter]);
+
+  const featuredChars = characters.slice(0, 6);
+  const featuredEvents = events.slice(0, 6);
+
   return (
     <div
       className="pb-16"
@@ -105,7 +130,7 @@ export function UniverseDetailClient({
       }}
     >
       {/* Hero */}
-      <section className="relative min-h-[62dvh] flex items-end overflow-hidden pt-24 pb-12">
+      <section className="relative min-h-[64dvh] flex items-end overflow-hidden pt-24 pb-12">
         <div className="absolute inset-0">
           <UniverseHeroCanvas franchise={franchise} />
         </div>
@@ -118,29 +143,41 @@ export function UniverseDetailClient({
           >
             {franchise.eraLabel} · {franchise.theme.lightTemp}K Light Temp
           </p>
-          <h1 className="mt-2 font-display text-[clamp(2.2rem,5vw,4rem)] text-[#F3F4FF] leading-tight">
+          <h1 className="mt-2 font-display text-[clamp(2.2rem,5vw,4.2rem)] text-[#F3F4FF] leading-tight">
             {franchise.name}
           </h1>
-          <p className="mt-3 max-w-2xl text-base sm:text-lg text-[#9EA3C7]">
-            {franchise.overview}
-          </p>
+          <p className="mt-3 max-w-2xl text-base sm:text-lg text-[#9EA3C7]">{franchise.overview}</p>
 
-          {/* Direct Module Shortcuts filtered to this Universe */}
+          <div className="mt-4 flex flex-wrap gap-3 text-xs font-mono text-[#D4AF37]">
+            {extendedTitles.length > 0 && <span>{extendedTitles.length} Indexed Titles</span>}
+            <span>· {characters.length} Characters</span>
+            <span>· {events.length} Chronology Events</span>
+          </div>
+
           <div className="mt-7 flex flex-wrap gap-3">
             <Link
               href={`/characters?universe=${franchise.slug}`}
               className="min-h-[44px] px-4 inline-flex items-center gap-2 rounded-full cv-glass-strong border border-white/15 hover:border-[#D4AF37]/60 text-sm text-[#F3F4FF]"
             >
               <Users className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-              <span>Characters</span>
+              <span>Constellation</span>
             </Link>
             <Link
               href={`/timeline?universe=${franchise.slug}`}
               className="min-h-[44px] px-4 inline-flex items-center gap-2 rounded-full cv-glass-strong border border-white/15 hover:border-[#D4AF37]/60 text-sm text-[#F3F4FF]"
             >
               <GitBranch className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-              <span>Timeline</span>
+              <span>Multiverse Map</span>
             </Link>
+            {franchise.slug === 'mcu' && (
+              <Link
+                href="/watch-order"
+                className="min-h-[44px] px-4 inline-flex items-center gap-2 rounded-full cv-glass-strong border border-white/15 hover:border-[#D4AF37]/60 text-sm text-[#F3F4FF]"
+              >
+                <ListChecks className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
+                <span>Watch-Order</span>
+              </Link>
+            )}
             {scenes[0] && (
               <Link
                 href={`/scenes/${scenes[0].slug}`}
@@ -155,7 +192,7 @@ export function UniverseDetailClient({
               className="min-h-[44px] px-4 inline-flex items-center gap-2 rounded-full cv-glass-strong border border-white/15 hover:border-[#D4AF37]/60 text-sm text-[#F3F4FF]"
             >
               <Sparkles className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-              <span>What-If Branch</span>
+              <span>What-If</span>
             </Link>
             <Link
               href={`/arena?universe=${franchise.slug}`}
@@ -168,30 +205,147 @@ export function UniverseDetailClient({
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl px-5 sm:px-8 mt-12 space-y-14">
-        {/* Featured Characters */}
+      <div className="mx-auto max-w-7xl px-5 sm:px-8 mt-12 space-y-16">
+        {/* Complete Marvel Slate Explorer (when extendedTitles present) */}
+        {extendedTitles.length > 0 && (
+          <section aria-labelledby="u-slate-heading" className="space-y-6">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#D4AF37]">
+                  Verified Release Slate · {filteredTitles.length} of {extendedTitles.length} Titles
+                </p>
+                <h2 id="u-slate-heading" className="mt-1 font-display text-3xl text-[#F3F4FF]">
+                  Complete Film, Series, Animation & Multiverse Catalog
+                </h2>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                <select
+                  aria-label="Filter catalog by medium"
+                  value={kindFilter}
+                  onChange={(e) => setKindFilter(e.target.value)}
+                  className="min-h-[40px] px-3 rounded-xl bg-[#0A0B1E]/90 border border-white/15 text-xs text-[#F3F4FF]"
+                >
+                  <option value="all">All Media</option>
+                  <option value="film">Films</option>
+                  <option value="series">Live-Action Series</option>
+                  <option value="animated">Animated</option>
+                  <option value="special">Special Presentations</option>
+                  <option value="short">One-Shots</option>
+                </select>
+                <select
+                  aria-label="Filter catalog by canon status"
+                  value={canonFilter}
+                  onChange={(e) => setCanonFilter(e.target.value)}
+                  className="min-h-[40px] px-3 rounded-xl bg-[#0A0B1E]/90 border border-white/15 text-xs text-[#F3F4FF]"
+                >
+                  <option value="all">All Canon Tiers</option>
+                  <option value="mcu-core">MCU Core</option>
+                  <option value="mcu-adjacent">MCU Adjacent</option>
+                  <option value="legacy-tv">Legacy TV / Defenders</option>
+                  <option value="sony">Sony Spider-Verse</option>
+                  <option value="fox">Fox X-Men / FF</option>
+                  <option value="animated-alt">Animated Alternates</option>
+                  <option value="disputed">Disputed</option>
+                </select>
+                <select
+                  aria-label="Filter catalog by phase"
+                  value={phaseFilter}
+                  onChange={(e) => setPhaseFilter(e.target.value)}
+                  className="min-h-[40px] px-3 rounded-xl bg-[#0A0B1E]/90 border border-white/15 text-xs text-[#F3F4FF]"
+                >
+                  <option value="all">All Phases</option>
+                  {[1, 2, 3, 4, 5, 6, 7].map((p) => (
+                    <option key={p} value={String(p)}>
+                      Phase {p}
+                    </option>
+                  ))}
+                  <option value="other">Multiverse / Legacy</option>
+                </select>
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              {filteredTitles.map((t) => {
+                const watched = watchedTitleIds.includes(t.id);
+                return (
+                  <GlassPanel
+                    key={t.id}
+                    className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-white/10"
+                  >
+                    <div className="flex items-start gap-4 min-w-0">
+                      <span className="font-display text-2xl font-bold text-[#F3F4FF]/20 w-10 shrink-0 text-center">
+                        {t.phase ? `P${t.phase}` : 'MV'}
+                      </span>
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono">
+                          <span className="text-[#D4AF37] uppercase">{t.kind}</span>
+                          <span className="text-[#9EA3C7]">· {t.releaseDate}</span>
+                          <span className="px-2 py-0.5 rounded-full bg-white/10 text-[#F3F4FF]">
+                            {t.canonStatus}
+                          </span>
+                          {t.prov.verification === 'unverified' && (
+                            <span className="px-2 py-0.5 rounded-full bg-[#F59E0B]/20 text-[#F59E0B]">
+                              unverified / announced
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="mt-1 font-display text-lg text-[#F3F4FF]">{t.name}</h3>
+                        {t.canonNote && <p className="mt-0.5 text-xs text-[#9EA3C7]">{t.canonNote}</p>}
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      aria-pressed={watched}
+                      onClick={() => toggleWatchedTitle(t.id)}
+                      className={`min-h-[40px] px-4 inline-flex items-center gap-1.5 rounded-full text-xs font-mono border shrink-0 cursor-pointer ${
+                        watched
+                          ? 'bg-[#10B981]/20 border-[#10B981] text-[#F3F4FF]'
+                          : 'bg-white/5 border-white/15 text-[#9EA3C7] hover:text-[#F3F4FF]'
+                      }`}
+                    >
+                      {watched && <Check className="w-3.5 h-3.5 text-[#10B981]" aria-hidden="true" />}
+                      <span>{watched ? 'Watched' : 'Mark Watched'}</span>
+                    </button>
+                  </GlassPanel>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
+        {/* Featured Characters (Editorial Asymmetric Rows) */}
         <section aria-labelledby="u-chars-heading">
           <div className="flex items-center justify-between gap-4 mb-6">
             <h2 id="u-chars-heading" className="font-display text-2xl text-[#F3F4FF]">
-              Featured Figures
+              Central Figures ({characters.length} total)
             </h2>
             <Link
               href={`/characters?universe=${franchise.slug}`}
               className="text-sm text-[#D4AF37] hover:underline inline-flex items-center gap-1"
             >
-              <span>Constellation View</span>
+              <span>Explore Full Constellation</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
-          <div className="grid gap-5 md:grid-cols-3">
-            {characters.map((c) => (
-              <GlassPanel key={c.slug} className="p-6 flex flex-col justify-between">
-                <div>
-                  <span className="font-mono text-xs uppercase tracking-wider text-[#D4AF37]">
-                    {c.abilityType} · {c.era}
+          <div className="space-y-3">
+            {featuredChars.map((c, idx) => (
+              <GlassPanel
+                key={c.slug}
+                className="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-white/10"
+              >
+                <div className="flex items-start gap-4">
+                  <span className="font-display text-3xl text-[#F3F4FF]/15 w-10 shrink-0">
+                    {String(idx + 1).padStart(2, '0')}
                   </span>
-                  <h3 className="mt-2 font-display text-xl text-[#F3F4FF]">{c.name}</h3>
-                  <p className="mt-2 text-sm text-[#9EA3C7]">{c.summary}</p>
+                  <div>
+                    <span className="font-mono text-xs uppercase tracking-wider text-[#D4AF37]">
+                      {c.abilityType} · {c.era}
+                    </span>
+                    <h3 className="mt-1 font-display text-xl text-[#F3F4FF]">{c.name}</h3>
+                    <p className="mt-1 text-sm text-[#9EA3C7] max-w-2xl">{c.summary}</p>
+                  </div>
                 </div>
                 <Link
                   href={`/characters/${c.slug}`}
@@ -203,39 +357,37 @@ export function UniverseDetailClient({
                       accent: franchise.theme.accent,
                     });
                   }}
-                  className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-[#F3F4FF] hover:text-[#D4AF37]"
+                  className="min-h-[42px] px-4 inline-flex items-center gap-2 rounded-full cv-btn-accent text-xs font-medium shrink-0"
                 >
                   <span>Inspect Dossier</span>
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </Link>
               </GlassPanel>
             ))}
           </div>
         </section>
 
-        {/* Key Timeline Events */}
+        {/* Key Chronology Nodes */}
         <section aria-labelledby="u-events-heading">
           <div className="flex items-center justify-between gap-4 mb-6">
             <h2 id="u-events-heading" className="font-display text-2xl text-[#F3F4FF]">
-              Key Chronology Nodes
+              Key Chronology Nodes ({events.length} total)
             </h2>
             <Link
               href={`/timeline?universe=${franchise.slug}`}
               className="text-sm text-[#D4AF37] hover:underline inline-flex items-center gap-1"
             >
-              <span>Full Multiverse Timeline</span>
+              <span>Full Multiverse Map</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
-          <div className="space-y-4">
-            {events.map((ev) => (
+          <div className="space-y-3">
+            {featuredEvents.map((ev) => (
               <GlassPanel key={ev.id} className="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                   <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
                     <span className="text-[#D4AF37]">{ev.inUniverseDate}</span>
-                    {ev.releaseRef && (
-                      <span className="text-[#9EA3C7]">· Release: {ev.releaseRef}</span>
-                    )}
+                    {ev.releaseRef && <span className="text-[#9EA3C7]">· Release: {ev.releaseRef}</span>}
                     <span className="px-2 py-0.5 rounded-full bg-white/10 uppercase text-[#F3F4FF]">
                       {ev.kind}
                     </span>
@@ -248,15 +400,15 @@ export function UniverseDetailClient({
           </div>
         </section>
 
-        {/* TMDB / Mock Media Catalog with ErrorBoundary & Attribution */}
+        {/* TMDB / Mock Media Reference */}
         <section aria-labelledby="u-media-heading">
           <h2 id="u-media-heading" className="font-display text-2xl text-[#F3F4FF] mb-4">
-            Screen Releases & Catalog Reference
+            TMDB Catalog Reference
           </h2>
           <ErrorBoundary fallbackTitle="Media Catalog Unavailable">
             {mediaResponse.ok ? (
               <div className="space-y-4">
-                <div className="grid gap-4 md:grid-cols-3">
+                <div className="space-y-3">
                   {mediaResponse.data.map((m) => (
                     <GlassPanel key={m.id} className="p-5">
                       <span className="font-mono text-xs uppercase text-[#D4AF37]">
@@ -271,7 +423,7 @@ export function UniverseDetailClient({
               </div>
             ) : (
               <GlassPanel className="p-5 text-sm text-[#9EA3C7]">
-                Catalog temporarily unavailable ({mediaResponse.error}). Local franchise data remains active.
+                Catalog temporarily unavailable ({mediaResponse.error}). Local verified snapshot remains active.
               </GlassPanel>
             )}
           </ErrorBoundary>

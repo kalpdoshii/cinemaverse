@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { getAllFranchises, getAllQuestions } from '@/data/franchises';
+import { generateMarvelArenaQuestions } from '@/lib/arena/questionGenerator';
 import type { Question } from '@/data/schema';
 import { ArenaGameClient } from '@/components/arena/ArenaGameClient';
 
@@ -25,7 +26,7 @@ export default async function ArenaGamePage({
   return (
     <ArenaGameClient
       game={game as Question['game']}
-      questions={getAllQuestions()}
+      questions={[...getAllQuestions(), ...generateMarvelArenaQuestions()]}
       franchises={getAllFranchises()}
       initialUniverse={universe ?? 'all'}
     />

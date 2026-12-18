@@ -1,0 +1,67 @@
+import type { Branch } from '@/data/schema';
+
+export const MARVEL_BRANCHES: Branch[] = [
+  {
+    id: 'sacred-timeline',
+    name: 'Sacred Timeline (Earth-616)',
+    kind: 'sacred',
+    parent: null,
+    description: 'Primary continuity curated by He Who Remains and later safeguarded by Loki at the Citadel.',
+  },
+  {
+    id: 'branch-2012-loki',
+    name: '2012 Tesseract Escape (Loki Branch)',
+    kind: 'variant',
+    parent: 'sacred-timeline',
+    splitEventId: 'ev-2012-tesseract-slip',
+    description: 'Divergence triggered during the Time Heist when the 2012 Loki escapes with the Space Stone.',
+  },
+  {
+    id: 'branch-tva-void',
+    name: 'The Void & TVA Nexus',
+    kind: 'pruned',
+    parent: 'branch-2012-loki',
+    splitEventId: 'ev-tva-arrest-loki',
+    description: 'Timeless realm outside standard causality where pruned variants and Alioth dwell.',
+  },
+  {
+    id: 'branch-what-if',
+    name: 'Watcher Multiverse (What If…? Realities)',
+    kind: 'alternate',
+    parent: 'sacred-timeline',
+    splitEventId: 'ev-hwr-threshold',
+    description: 'Infinite unpruned timelines observed by Uatu after the Sacred Timeline breaks free.',
+  },
+  {
+    id: 'branch-earth-838',
+    name: 'Earth-838 (Illuminati Reality)',
+    kind: 'alternate',
+    parent: 'sacred-timeline',
+    splitEventId: 'ev-stranger-incursion',
+    description: 'Technologically advanced reality defended by the Illuminati where Ultron succeeded peacefully.',
+  },
+  {
+    id: 'branch-earth-10005',
+    name: 'Earth-10005 (Fox X-Men & Deadpool)',
+    kind: 'alternate',
+    parent: 'sacred-timeline',
+    splitEventId: 'ev-logan-anchor',
+    description: 'Mutant-centered continuity of the 20th Century Fox X-Men and Deadpool films.',
+  },
+  {
+    id: 'branch-spider-nexus',
+    name: 'Spider-Verse & Sony Nexus (Earth-96283 / 120703 / 688)',
+    kind: 'nexus',
+    parent: 'sacred-timeline',
+    splitEventId: 'ev-nwh-spell-fracture',
+    description: 'Inter-dimensional convergence connecting Raimi, Webb, and Sony Spider-Man continuities.',
+  },
+  {
+    id: 'branch-earth-828',
+    name: 'Earth-828 (Fantastic Four Retro-Future)',
+    kind: 'alternate',
+    parent: 'sacred-timeline',
+    splitEventId: 'ev-ff-first-steps',
+    description: 'Mid-century retro-futuristic world home to Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm.',
+  },
+];

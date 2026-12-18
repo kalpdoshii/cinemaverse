@@ -14,6 +14,9 @@ Every external dependency in `package.json` is listed below with its purpose.
 | `zustand` | State | Lightweight global store for settings, transition state, and user progress |
 | `zod` | Validation | Runtime validation for franchise data modules, quiz banks, TMDB/What-If APIs |
 | `lucide-react` | Icons | Accessible, crisp vector icons for HUD controls, Orbit Nav fallback, and arena UI |
+| `minisearch` | Search Index | Build-time & lazy-loaded client fuzzy full-text search across 400+ characters, titles, actors, artifacts, and events |
+| `@tanstack/react-query` | Data Fetching | Consistent query caching, deduplication, and stale-while-revalidate state for client API requests |
+| `tsx` (dev) | CLI Runner | Executes TypeScript ingestion scripts (`npm run ingest:marvel`) cleanly without separate compilation |
 | `clsx`, `tailwind-merge` | Styling | Deterministic conditional class merging for Tailwind design system primitives |
 | `tailwindcss`, `@tailwindcss/postcss` | Styling | Utility-first styling bound to centralized CSS design tokens |
 | `typescript`, `@types/node`, `@types/react`, `@types/react-dom` | Tooling | Strict TypeScript type-checking |

@@ -2,8 +2,8 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
-import type { Character, Franchise } from '@/data/schema';
+import { ArrowLeft, ArrowRight, UserCircle2, CopyCheck } from 'lucide-react';
+import type { Actor, Character, Franchise } from '@/data/schema';
 import { GlassPanel } from '@/components/ui/GlassPanel';
 import { Slider } from '@/components/ui/Slider';
 
@@ -62,12 +62,7 @@ function AbilityRadar({ abilities, accent }: { abilities: Character['abilities']
           </g>
         );
       })}
-      <polygon
-        points={polygonPoints}
-        fill={`${accent}44`}
-        stroke={accent}
-        strokeWidth="2"
-      />
+      <polygon points={polygonPoints} fill={`${accent}44`} stroke={accent} strokeWidth="2" />
     </svg>
   );
 }
@@ -76,10 +71,14 @@ export function CharacterProfileClient({
   character,
   franchise,
   relatedCharacters,
+  actors = [],
+  variants = [],
 }: {
   character: Character;
   franchise: Franchise;
   relatedCharacters: Character[];
+  actors?: Actor[];
+  variants?: Character[];
 }) {
   const [evoIdx, setEvoIdx] = useState(0);
   const currentEvo = character.evolution[evoIdx] ?? character.evolution[0]!;
@@ -106,13 +105,22 @@ export function CharacterProfileClient({
               style={{ color: franchise.theme.accent }}
             >
               {franchise.name} · {character.abilityType} · {character.era}
+              {character.earthDesignation ? ` · ${character.earthDesignation}` : ''}
             </p>
             <h1 className="mt-2 font-display text-[clamp(2rem,4.5vw,3.5rem)] text-[#F3F4FF]">
               {character.name}
             </h1>
-            <p className="mt-1 font-mono text-xs text-[#D4AF37]">
-              Aliases: {character.aliases.join(' · ')}
-            </p>
+            {character.aliases.length > 0 && (
+              <p className="mt-1 font-mono text-xs text-[#D4AF37]">
+                Aliases: {character.aliases.join(' · ')}
+              </p>
+            )}
+            {character.status && (
+              <p className="mt-1 font-mono text-xs text-[#9EA3C7]">
+                Status: {character.status.label.toUpperCase()}
+                {character.status.note ? ` — ${character.status.note}` : ''}
+              </p>
+            )}
           </div>
           <Link
             href={`/universes/${franchise.slug}`}
@@ -135,16 +143,78 @@ export function CharacterProfileClient({
             </span>
           ))}
         </div>
+
+        {/* Portrayed By (Actor Linking) */}
+        {actors.length > 0 && (
+          <div className="mt-5 pt-5 border-t border-white/10 flex flex-wrap items-center gap-3">
+            <span className="text-xs font-mono uppercase text-[#D4AF37] flex items-center gap-1.5">
+              <UserCircle2 className="w-4 h-4" aria-hidden="true" />
+              Portrayed By:
+            </span>
+            {actors.map((act) => (
+              <Link
+                key={act.id}
+                href={`/actors/${act.id}`}
+                className="min-h-[36px] px-3.5 inline-flex items-center gap-1.5 rounded-full cv-glass border border-white/15 hover:border-[#D4AF37] text-xs font-medium text-[#F3F4FF]"
+              >
+                <span>{act.name}</span>
+                <ArrowRight className="w-3 h-3 text-[#D4AF37]" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
+        )}
       </GlassPanel>
 
-      {/* Abilities Radial + Appearances */}
+      {/* Variants Callout */}
+      {variants.length > 1 && (
+        <GlassPanel className="p-6 border border-[#8B4DFF]/40">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-center gap-2">
+              <CopyCheck className="w-5 h-5 text-[#8B4DFF]" aria-hidden="true" />
+              <h2 className="font-display text-xl text-[#F3F4FF]">
+                Multiverse Variants ({variants.length})
+              </h2>
+            </div>
+            <Link
+              href={`/variants?root=${character.slug}`}
+              className="text-xs font-mono text-[#D4AF37] hover:underline inline-flex items-center gap-1"
+            >
+              <span>Compare Variants Side-by-Side</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {variants.map((v) => (
+              <Link
+                key={v.slug}
+                href={`/characters/${v.slug}`}
+                className={`min-h-[38px] px-3.5 inline-flex items-center gap-2 rounded-full text-xs border ${
+                  v.slug === character.slug
+                    ? 'cv-btn-accent'
+                    : 'cv-glass border-white/15 text-[#9EA3C7] hover:text-[#F3F4FF]'
+                }`}
+              >
+                <span>{v.name}</span>
+                {v.earthDesignation && (
+                  <span className="font-mono text-[10px] text-[#D4AF37]">{v.earthDesignation}</span>
+                )}
+              </Link>
+            ))}
+          </div>
+        </GlassPanel>
+      )}
+
+      {/* Abilities Radial + Evolution / Appearances */}
       <div className="grid gap-6 md:grid-cols-2">
         <GlassPanel className="p-6">
           <h2 className="font-display text-xl text-[#F3F4FF] mb-4">Capability Profile</h2>
           <AbilityRadar abilities={character.abilities} accent={franchise.theme.accent} />
           <div className="mt-4 space-y-2">
             {character.abilities.map((ab) => (
-              <div key={ab.name} className="flex items-center justify-between text-xs border-b border-white/5 pb-1.5">
+              <div
+                key={ab.name}
+                className="flex items-center justify-between text-xs border-b border-white/5 pb-1.5"
+              >
                 <span className="text-[#F3F4FF]">
                   {ab.name}
                   {ab.note ? <span className="text-[#9EA3C7]"> — {ab.note}</span> : null}
@@ -156,17 +226,18 @@ export function CharacterProfileClient({
         </GlassPanel>
 
         <div className="space-y-6">
-          {/* Evolution Slider */}
           <GlassPanel strong goldTop className="p-6">
             <h2 className="font-display text-xl text-[#F3F4FF] mb-4">Character Evolution</h2>
-            <Slider
-              label="Story Period"
-              min={0}
-              max={character.evolution.length - 1}
-              value={evoIdx}
-              onChange={setEvoIdx}
-              valueLabel={currentEvo.period}
-            />
+            {character.evolution.length > 1 ? (
+              <Slider
+                label="Story Period"
+                min={0}
+                max={character.evolution.length - 1}
+                value={evoIdx}
+                onChange={setEvoIdx}
+                valueLabel={currentEvo.period}
+              />
+            ) : null}
             <div className="mt-5 rounded-xl bg-white/5 p-4 border border-white/10">
               <p className="font-mono text-xs uppercase text-[#D4AF37]">{currentEvo.period}</p>
               <p className="mt-2 text-sm text-[#F3F4FF]">{currentEvo.summary}</p>
@@ -178,7 +249,6 @@ export function CharacterProfileClient({
             </div>
           </GlassPanel>
 
-          {/* Key Appearances */}
           <GlassPanel className="p-6">
             <h2 className="font-display text-xl text-[#F3F4FF] mb-3">Key Appearances</h2>
             <ul className="space-y-2 text-sm">
@@ -199,37 +269,46 @@ export function CharacterProfileClient({
       </div>
 
       {/* Relationships */}
-      <GlassPanel className="p-6">
-        <h2 className="font-display text-xl text-[#F3F4FF] mb-4">Constellation Bonds</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {character.relationships.map((rel) => {
-            const targetChar = relatedCharacters.find((rc) => rc.slug === rel.target);
-            return (
-              <div
-                key={`${rel.target}-${rel.type}`}
-                className="rounded-xl bg-white/5 p-4 border border-white/10 flex flex-col justify-between gap-2"
-              >
-                <div>
-                  <p className="font-mono text-xs uppercase text-[#D4AF37]">{rel.type}</p>
-                  <p className="mt-1 font-display text-lg text-[#F3F4FF]">
-                    {targetChar?.name ?? rel.target}
-                  </p>
-                  {rel.note && <p className="mt-1 text-xs text-[#9EA3C7]">{rel.note}</p>}
+      {character.relationships.length > 0 && (
+        <GlassPanel className="p-6">
+          <h2 className="font-display text-xl text-[#F3F4FF] mb-4">Constellation Bonds</h2>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {character.relationships.map((rel) => {
+              const targetChar = relatedCharacters.find((rc) => rc.slug === rel.target);
+              return (
+                <div
+                  key={`${rel.target}-${rel.type}`}
+                  className="rounded-xl bg-white/5 p-4 border border-white/10 flex flex-col justify-between gap-2"
+                >
+                  <div>
+                    <p className="font-mono text-xs uppercase text-[#D4AF37]">{rel.type}</p>
+                    <p className="mt-1 font-display text-lg text-[#F3F4FF]">
+                      {targetChar?.name ?? rel.target}
+                    </p>
+                    {rel.note && <p className="mt-1 text-xs text-[#9EA3C7]">{rel.note}</p>}
+                  </div>
+                  {targetChar && (
+                    <Link
+                      href={`/characters/${targetChar.slug}`}
+                      className="text-xs font-medium text-[#2D6BFF] hover:underline inline-flex items-center gap-1"
+                    >
+                      <span>Open Dossier</span>
+                      <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                    </Link>
+                  )}
                 </div>
-                {targetChar && (
-                  <Link
-                    href={`/characters/${targetChar.slug}`}
-                    className="text-xs font-medium text-[#2D6BFF] hover:underline inline-flex items-center gap-1"
-                  >
-                    <span>Open Dossier</span>
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </Link>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </GlassPanel>
+              );
+            })}
+          </div>
+        </GlassPanel>
+      )}
+
+      {character.prov && (
+        <p className="text-xs font-mono text-[#9EA3C7]">
+          Provenance: {character.prov.source} ({character.prov.verification})
+          {character.prov.license ? ` · ${character.prov.license}` : ''}
+        </p>
+      )}
     </div>
   );
 }

@@ -1,0 +1,5747 @@
+[
+  {
+    "id": "ev-cosmic-singularities",
+    "franchise": "mcu",
+    "title": "Birth of the Six Infinity Stones",
+    "inUniverseDate": "Cosmic Dawn",
+    "sortKey": -500000,
+    "releaseRef": "2014 (GoTG)",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Cosmic Dawn",
+    "characters": [
+      "wong"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy",
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Six concentrated singularities crystallize after the Big Bang into the Space, Mind, Reality, Power, Time, and Soul Stones.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-wakanda-meteor",
+    "franchise": "mcu",
+    "title": "Vibranium Meteor Strike in Wakanda",
+    "inUniverseDate": "Ancient Prehistory",
+    "sortKey": -10000,
+    "releaseRef": "Feb 2018",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Ancient Eras",
+    "characters": [
+      "tchalla"
+    ],
+    "titleIds": [
+      "black-panther"
+    ],
+    "spoilerTier": "none",
+    "summary": "A vibranium asteroid lands in East Africa, empowering the Heart-Shaped Herb and unifying Wakandan tribes.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-celestial-eternals-seed",
+    "franchise": "mcu",
+    "title": "Arishem Dispatches the Eternals",
+    "inUniverseDate": "5000 BCE",
+    "sortKey": -5000,
+    "releaseRef": "Nov 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Ancient Eras",
+    "characters": [
+      "ajak",
+      "arishem"
+    ],
+    "titleIds": [
+      "eternals"
+    ],
+    "spoilerTier": "none",
+    "summary": "Celestial Arishem sends ten synthetic Eternals to Mesopotamia to shield humanity from Deviants.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-bor-aether",
+    "franchise": "mcu",
+    "title": "Asgard Seals the Aether",
+    "inUniverseDate": "2988 BCE",
+    "sortKey": -2988,
+    "releaseRef": "Nov 2013",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Ancient Eras",
+    "characters": [
+      "thor"
+    ],
+    "titleIds": [
+      "thor-the-dark-world"
+    ],
+    "spoilerTier": "none",
+    "summary": "King Bor defeats Malekith’s Dark Elves during the Nine Realms Convergence and hides the Reality Stone.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-loki-pompeii-test",
+    "franchise": "mcu",
+    "title": "Apocalypse Concealment Test in 79 CE Pompeii",
+    "inUniverseDate": "79 CE (TVA Archive)",
+    "sortKey": 79,
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "revelation",
+    "era": "Phase 4",
+    "characters": [
+      "loki-variant-2012"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Apocalypse Concealment Test in 79 CE Pompeii unfolds during 79 CE (TVA Archive) across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-tonsberg-tesseract",
+    "franchise": "mcu",
+    "title": "Odin Leaves the Tesseract in Norway",
+    "inUniverseDate": "965 CE",
+    "sortKey": 965,
+    "releaseRef": "May 2011",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Ancient Eras",
+    "characters": [
+      "thor"
+    ],
+    "titleIds": [
+      "thor",
+      "captain-america-the-first-avenger"
+    ],
+    "spoilerTier": "none",
+    "summary": "Following the Frost Giant war in Tønsberg, the Space Stone rests concealed inside a Norwegian sanctuary.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-wenwu-ten-rings",
+    "franchise": "mcu",
+    "title": "Wenwu Claims the Ten Rings",
+    "inUniverseDate": "c. 1000 CE",
+    "sortKey": 1000,
+    "releaseRef": "Sep 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Ancient Eras",
+    "characters": [
+      "xu-wenwu"
+    ],
+    "titleIds": [
+      "shang-chi-and-the-legend-of-the-ten-rings"
+    ],
+    "spoilerTier": "none",
+    "summary": "Immortal warlord Xu Wenwu discovers ten mystic rings and founds the shadowy Ten Rings organization.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-61",
+    "franchise": "mcu",
+    "title": "Wakandan War Dogs Recover Ancient Vibranium Relics",
+    "inUniverseDate": "1200 CE",
+    "sortKey": 1200,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "okoye"
+    ],
+    "titleIds": [
+      "eyes-of-wakanda"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wakandan War Dogs Recover Ancient Vibranium Relics marks a key checkpoint in okoye’s chronology linked to eyes of wakanda.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-kahhori-skyworld",
+    "franchise": "mcu",
+    "title": "Kahhori Awakens Tesseract-Powered Sky World",
+    "inUniverseDate": "15th Century (What If…?)",
+    "sortKey": 1490,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "origin",
+    "era": "Multiverse",
+    "characters": [
+      "uatu-the-watcher"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "spoilerTier": "none",
+    "summary": "Kahhori Awakens Tesseract-Powered Sky World unfolds during 15th Century (What If…?) across the Multiverse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-loki-1893-chicago",
+    "franchise": "mcu",
+    "title": "1893 World’s Columbian Exposition TemPad",
+    "inUniverseDate": "1893 (Branch)",
+    "sortKey": 1893,
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 5",
+    "characters": [
+      "loki-variant-2012",
+      "victor-timely"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "1893 World’s Columbian Exposition TemPad unfolds during 1893 (Branch) across the Phase 5 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-project-rebirth",
+    "franchise": "mcu",
+    "title": "Project Rebirth Creates Captain America",
+    "inUniverseDate": "June 1943",
+    "sortKey": 1943.45,
+    "releaseRef": "Jul 2011",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "World War II",
+    "characters": [
+      "steve-rogers",
+      "peggy-carter"
+    ],
+    "titleIds": [
+      "captain-america-the-first-avenger"
+    ],
+    "spoilerTier": "none",
+    "summary": "Abraham Erskine administers the Super Soldier Serum to Steve Rogers in Brooklyn moments before Hydra sabotage.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-captain-carter",
+    "franchise": "mcu",
+    "title": "Peggy Carter Receives the Super-Soldier Serum",
+    "inUniverseDate": "1943 (What If…?)",
+    "sortKey": 1943.5,
+    "releaseRef": "Aug 2021",
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "origin",
+    "era": "Multiverse",
+    "characters": [
+      "captain-carter",
+      "uatu-the-watcher"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "spoilerTier": "none",
+    "summary": "When Hydra sabotages the Brooklyn lab early, Peggy steps into the chamber and becomes Captain Carter.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-bucky-train-fall",
+    "franchise": "mcu",
+    "title": "Ambush on the Hydra Alps Express",
+    "inUniverseDate": "February 1945",
+    "sortKey": 1945.1,
+    "releaseRef": "Jul 2011",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "World War II",
+    "characters": [
+      "steve-rogers",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "captain-america-the-first-avenger",
+      "captain-america-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bucky Barnes plunges into an icy ravine during a raid on Arnim Zola’s convoy, leading to his Winter Soldier capture.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-valkyrie-arctic-crash",
+    "franchise": "mcu",
+    "title": "Rogers Crashes the Valkyrie in the Arctic",
+    "inUniverseDate": "March 1945",
+    "sortKey": 1945.2,
+    "releaseRef": "Jul 2011",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "World War II",
+    "characters": [
+      "steve-rogers",
+      "johann-schmidt"
+    ],
+    "titleIds": [
+      "captain-america-the-first-avenger"
+    ],
+    "spoilerTier": "none",
+    "summary": "Red Skull vanishes via the Tesseract while Steve Rogers ditches the Hydra bomber into Arctic ice.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-01",
+    "franchise": "mcu",
+    "title": "Howard Stark Recovers Tesseract From Ocean Floor",
+    "inUniverseDate": "1945 CE",
+    "sortKey": 1945.4,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "peggy-carter"
+    ],
+    "titleIds": [
+      "captain-america-the-first-avenger"
+    ],
+    "spoilerTier": "none",
+    "summary": "Howard Stark Recovers Tesseract From Ocean Floor marks a key checkpoint in peggy carter’s chronology linked to captain america the first avenger.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-53",
+    "franchise": "mcu",
+    "title": "Captain Carter Discovers Hydra Stomper Armor in 1945",
+    "inUniverseDate": "1945 CE",
+    "sortKey": 1945.6,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "captain-carter"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "spoilerTier": "none",
+    "summary": "Captain Carter Discovers Hydra Stomper Armor in 1945 marks a key checkpoint in captain carter’s chronology linked to what if.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-carter-ssr-shield",
+    "franchise": "mcu",
+    "title": "Peggy Carter Recovers Zodiac & Founds S.H.I.E.L.D.",
+    "inUniverseDate": "1946–1947",
+    "sortKey": 1946.5,
+    "releaseRef": "2013 / 2015",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Post-War Era",
+    "characters": [
+      "peggy-carter"
+    ],
+    "titleIds": [
+      "one-shot-agent-carter",
+      "agent-carter"
+    ],
+    "spoilerTier": "none",
+    "summary": "Peggy Carter transitions from SSR field missions to co-founding S.H.I.E.L.D. alongside Howard Stark.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-xmen-cuba-crisis",
+    "franchise": "mcu",
+    "title": "Cuban Missile Crisis Beach Split",
+    "inUniverseDate": "1962 (Earth-10005)",
+    "sortKey": 1962.8,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Fox X-Men",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x-men-first-class"
+    ],
+    "spoilerTier": "none",
+    "summary": "Cuban Missile Crisis Beach Split unfolds during 1962 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-59",
+    "franchise": "mcu",
+    "title": "Fantastic Four Launch First Cosmic Probe From Earth-828",
+    "inUniverseDate": "1963 CE",
+    "sortKey": 1963.5,
+    "trackId": "branch-earth-828",
+    "branchId": "branch-earth-828",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "reed-richards"
+    ],
+    "titleIds": [
+      "the-fantastic-four-first-steps"
+    ],
+    "spoilerTier": "none",
+    "summary": "Fantastic Four Launch First Cosmic Probe From Earth-828 marks a key checkpoint in reed richards’s chronology linked to the fantastic four first steps.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ff-first-steps",
+    "franchise": "mcu",
+    "title": "First Steps of Earth-828’s Fantastic Four",
+    "inUniverseDate": "1960s Retro-Future (Earth-828)",
+    "sortKey": 1964,
+    "releaseRef": "Jul 2025",
+    "trackId": "branch-earth-828",
+    "branchId": "branch-earth-828",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "origin",
+    "era": "Phase 6",
+    "characters": [
+      "reed-richards",
+      "sue-storm",
+      "johnny-storm",
+      "ben-grimm"
+    ],
+    "titleIds": [
+      "the-fantastic-four-first-steps"
+    ],
+    "spoilerTier": "none",
+    "summary": "Four cosmic explorers protect a mid-century futuristic Earth from Galactus before crossing into multiversal peril.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-02",
+    "franchise": "mcu",
+    "title": "Ivan Vanko & Anton Vanko Arc Blueprint Split",
+    "inUniverseDate": "1968 CE",
+    "sortKey": 1968,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "iron-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ivan Vanko & Anton Vanko Arc Blueprint Split marks a key checkpoint in tony stark’s chronology linked to iron man 2.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-58",
+    "franchise": "mcu",
+    "title": "Fox X-Men Confront Trask Sentinels in 1973 Paris",
+    "inUniverseDate": "1973 CE",
+    "sortKey": 1973.3,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x-men-days-of-future-past"
+    ],
+    "spoilerTier": "none",
+    "summary": "Fox X-Men Confront Trask Sentinels in 1973 Paris marks a key checkpoint in logan’s chronology linked to x men days of future past.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-xmen-dofp-1973",
+    "franchise": "mcu",
+    "title": "1973 Sentinel Timeline Reset",
+    "inUniverseDate": "1973 / 2023 (Earth-10005)",
+    "sortKey": 1973.4,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Fox X-Men",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x-men-days-of-future-past"
+    ],
+    "spoilerTier": "none",
+    "summary": "1973 Sentinel Timeline Reset unfolds during 1973 / 2023 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-pym-janet-quantum",
+    "franchise": "mcu",
+    "title": "Janet van Dyne Enters the Quantum Realm",
+    "inUniverseDate": "1987 CE",
+    "sortKey": 1987,
+    "releaseRef": "Jul 2015",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Cold War Era",
+    "characters": [
+      "hank-pym",
+      "hope-van-dyne"
+    ],
+    "titleIds": [
+      "ant-man",
+      "ant-man-and-the-wasp"
+    ],
+    "spoilerTier": "none",
+    "summary": "To disarm an ICBM mid-flight, Janet shrinks subatomically beyond recovery until 2018.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-quill-abduction",
+    "franchise": "mcu",
+    "title": "Yondu Abducts Young Peter Quill",
+    "inUniverseDate": "1988 CE",
+    "sortKey": 1988,
+    "releaseRef": "Aug 2014",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Cold War Era",
+    "characters": [
+      "peter-quill"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ravager captain Yondu Udonta takes Peter Quill from Missouri after Ego’s directive.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-tchalla-starlord",
+    "franchise": "mcu",
+    "title": "T’Challa Becomes Ravager Star-Lord",
+    "inUniverseDate": "1988 (What If…?)",
+    "sortKey": 1988.5,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "origin",
+    "era": "Multiverse",
+    "characters": [
+      "tchalla",
+      "thanos",
+      "uatu-the-watcher"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "spoilerTier": "none",
+    "summary": "T’Challa Becomes Ravager Star-Lord unfolds during 1988 (What If…?) across the Multiverse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-carol-lightspeed",
+    "franchise": "mcu",
+    "title": "Carol Danvers Absorbs Tesseract Engine Blast",
+    "inUniverseDate": "1989 CE",
+    "sortKey": 1989,
+    "releaseRef": "Mar 2019",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Cold War Era",
+    "characters": [
+      "carol-danvers"
+    ],
+    "titleIds": [
+      "captain-marvel"
+    ],
+    "spoilerTier": "none",
+    "summary": "Destroying Wendy Lawson’s experimental light-speed core infuses Carol Danvers with cosmic energy.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-03",
+    "franchise": "mcu",
+    "title": "Pym & Peggy Carter Cold War Berlin Mission",
+    "inUniverseDate": "1989 CE",
+    "sortKey": 1989.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "hank-pym"
+    ],
+    "titleIds": [
+      "ant-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Pym & Peggy Carter Cold War Berlin Mission marks a key checkpoint in hank pym’s chronology linked to ant man.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-04",
+    "franchise": "mcu",
+    "title": "Stark Parents Intercepted on Long Island Road",
+    "inUniverseDate": "1991 CE",
+    "sortKey": 1991.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Stark Parents Intercepted on Long Island Road marks a key checkpoint in bucky barnes’s chronology linked to captain america civil war.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-07",
+    "franchise": "mcu",
+    "title": "T’Chaka Confronts N’Jobu in Oakland",
+    "inUniverseDate": "1992 CE",
+    "sortKey": 1992,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "tchalla"
+    ],
+    "titleIds": [
+      "black-panther"
+    ],
+    "spoilerTier": "none",
+    "summary": "T’Chaka Confronts N’Jobu in Oakland marks a key checkpoint in tchalla’s chronology linked to black panther.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-carol-earth-1995",
+    "franchise": "mcu",
+    "title": "Kree-Skrull Clash & Avengers Pager",
+    "inUniverseDate": "1995 CE",
+    "sortKey": 1995,
+    "releaseRef": "Mar 2019",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "1990s Era",
+    "characters": [
+      "carol-danvers",
+      "nick-fury",
+      "phil-coulson"
+    ],
+    "titleIds": [
+      "captain-marvel"
+    ],
+    "spoilerTier": "none",
+    "summary": "Carol regains her memories alongside Nick Fury, inspiring the Avengers Initiative name.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-05",
+    "franchise": "mcu",
+    "title": "Goose Swallows the Tesseract Inside Mar-Vell’s Lab",
+    "inUniverseDate": "1995 CE",
+    "sortKey": 1995.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "nick-fury"
+    ],
+    "titleIds": [
+      "captain-marvel"
+    ],
+    "spoilerTier": "none",
+    "summary": "Goose Swallows the Tesseract Inside Mar-Vell’s Lab marks a key checkpoint in nick fury’s chronology linked to captain marvel.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-06",
+    "franchise": "mcu",
+    "title": "Talos Leads Skrull Refugees Beyond Kree Orbit",
+    "inUniverseDate": "1995 CE",
+    "sortKey": 1995.5,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "carol-danvers"
+    ],
+    "titleIds": [
+      "captain-marvel"
+    ],
+    "spoilerTier": "none",
+    "summary": "Talos Leads Skrull Refugees Beyond Kree Orbit marks a key checkpoint in carol danvers’s chronology linked to captain marvel.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-62",
+    "franchise": "mcu",
+    "title": "X-Men ’97 Genosha Gala Convergence",
+    "inUniverseDate": "1997 CE",
+    "sortKey": 1997.5,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x-men-97"
+    ],
+    "spoilerTier": "none",
+    "summary": "X-Men ’97 Genosha Gala Convergence marks a key checkpoint in logan’s chronology linked to x men 97.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-xmen-liberty-island",
+    "franchise": "mcu",
+    "title": "Statue of Liberty Magneto Machine Clash",
+    "inUniverseDate": "2000 (Earth-10005)",
+    "sortKey": 2000.5,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Fox X-Men",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x-men-2000"
+    ],
+    "spoilerTier": "none",
+    "summary": "Statue of Liberty Magneto Machine Clash unfolds during 2000 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-raimi-spider-origin",
+    "franchise": "mcu",
+    "title": "Peter-Two Bite & Green Goblin Bridge Stand",
+    "inUniverseDate": "2002 (Earth-96283)",
+    "sortKey": 2002.4,
+    "releaseRef": "May 2002",
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "origin",
+    "era": "Spider-Verse",
+    "characters": [
+      "peter-two-raimi"
+    ],
+    "titleIds": [
+      "spider-man-2002"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bitten on a school lab tour, Earth-96283’s Peter Parker learns that great power brings great responsibility.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-x2-alkali-lake",
+    "franchise": "mcu",
+    "title": "Alkali Lake Cerebro Siege",
+    "inUniverseDate": "2003 (Earth-10005)",
+    "sortKey": 2003.5,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Fox X-Men",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Alkali Lake Cerebro Siege unfolds during 2003 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-sm2-train-stop",
+    "franchise": "mcu",
+    "title": "Peter-Two Halts Elevated Train Against Doc Ock",
+    "inUniverseDate": "2004 (Earth-96283)",
+    "sortKey": 2004.5,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Spider-Verse",
+    "characters": [
+      "peter-two-raimi"
+    ],
+    "titleIds": [
+      "spider-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Peter-Two Halts Elevated Train Against Doc Ock unfolds during 2004 (Earth-96283) across the Spider-Verse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-56",
+    "franchise": "mcu",
+    "title": "Raimi Peter-One & Doc Ock Fusion Reactor Rescue",
+    "inUniverseDate": "2004 CE",
+    "sortKey": 2004.55,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "peter-two-raimi"
+    ],
+    "titleIds": [
+      "spider-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Raimi Peter-One & Doc Ock Fusion Reactor Rescue marks a key checkpoint in peter two raimi’s chronology linked to spider man 2.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-08",
+    "franchise": "mcu",
+    "title": "Bruce Banner Exposed to Gamma Pulse at Culver",
+    "inUniverseDate": "2005 CE",
+    "sortKey": 2005,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "the-incredible-hulk"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bruce Banner Exposed to Gamma Pulse at Culver marks a key checkpoint in bruce banner’s chronology linked to the incredible hulk.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-x3-alcatraz-cure",
+    "franchise": "mcu",
+    "title": "Alcatraz Cure Confrontation",
+    "inUniverseDate": "2006 (Earth-10005)",
+    "sortKey": 2006.5,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Fox X-Men",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "x-men-the-last-stand"
+    ],
+    "spoilerTier": "none",
+    "summary": "Alcatraz Cure Confrontation unfolds during 2006 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-sm3-belltower",
+    "franchise": "mcu",
+    "title": "Symbiote Separation at the Bell Tower",
+    "inUniverseDate": "2007 (Earth-96283)",
+    "sortKey": 2007.5,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Spider-Verse",
+    "characters": [
+      "peter-two-raimi"
+    ],
+    "titleIds": [
+      "spider-man-3"
+    ],
+    "spoilerTier": "none",
+    "summary": "Symbiote Separation at the Bell Tower unfolds during 2007 (Earth-96283) across the Spider-Verse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-im1-stark-jericho",
+    "franchise": "mcu",
+    "title": "Jericho Missile Demonstration in Afghanistan",
+    "inUniverseDate": "2008 CE",
+    "sortKey": 2008.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark",
+      "james-rhodes"
+    ],
+    "titleIds": [
+      "iron-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ten Rings operatives ambush Tony Stark’s convoy in Kunar Province, triggering his captivity.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-09",
+    "franchise": "mcu",
+    "title": "Tony Stark Escapes Cave & Builds Mark II in Malibu",
+    "inUniverseDate": "2008 CE",
+    "sortKey": 2008.3,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "iron-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony Stark Escapes Cave & Builds Mark II in Malibu marks a key checkpoint in tony stark’s chronology linked to iron man.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-im1-gulmira-rescue",
+    "franchise": "mcu",
+    "title": "Mark III Maiden Flight & Gulmira Liberation",
+    "inUniverseDate": "2008 CE",
+    "sortKey": 2008.5,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "iron-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wearing the red-and-gold Mark III armor, Stark neutralizes Ten Rings armaments in Gulmira.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-im1-stane-duel",
+    "franchise": "mcu",
+    "title": "Arc Reactor Rooftop Duel With Iron Monger",
+    "inUniverseDate": "2008 CE",
+    "sortKey": 2008.7,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "iron-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Stark overloads the Stark Industries giant arc reactor to defeat Obadiah Stane.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-im1-gulmira",
+    "franchise": "mcu",
+    "title": "Mark I Escape & \"I Am Iron Man\"",
+    "inUniverseDate": "2008–2009 CE",
+    "sortKey": 2008.8,
+    "releaseRef": "May 2008",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark",
+      "james-rhodes",
+      "nick-fury"
+    ],
+    "titleIds": [
+      "iron-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony Stark builds the Mark I armor in captivity, halts Stark weapons sales, and discloses his armored identity.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ih-culver-campus",
+    "franchise": "mcu",
+    "title": "Culver University Gamma Confrontation",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 1",
+    "characters": [
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "the-incredible-hulk"
+    ],
+    "spoilerTier": "none",
+    "summary": "General Ross deploys sonic cannons at Culver University, forcing Hulk’s emergence.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-harlem-abomination",
+    "franchise": "mcu",
+    "title": "Harlem Clash: Hulk vs. Abomination",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.3,
+    "releaseRef": "Jun 2008",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 1",
+    "characters": [
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "the-incredible-hulk",
+      "the-consultant"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bruce Banner defeats Emil Blonsky in Harlem before S.H.I.E.L.D. contains the aftermath.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-10",
+    "franchise": "mcu",
+    "title": "Black Widow Infiltrates Stark Industries Legal",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.35,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "natasha-romanoff"
+    ],
+    "titleIds": [
+      "iron-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Black Widow Infiltrates Stark Industries Legal marks a key checkpoint in natasha romanoff’s chronology linked to iron man 2.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-im2-whiplash-monaco",
+    "franchise": "mcu",
+    "title": "Circuit de Monaco Whiplash Ambush",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.4,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "iron-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ivan Vanko attacks Tony Stark mid-race with arc-powered whips, prompting the suitcase Mark V.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-monaco-expo",
+    "franchise": "mcu",
+    "title": "Stark Expo Battle & Palladium Cure",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.5,
+    "releaseRef": "May 2010",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark",
+      "james-rhodes",
+      "natasha-romanoff",
+      "nick-fury"
+    ],
+    "titleIds": [
+      "iron-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony Stark synthesizes a new element from Howard Stark’s blueprints and defeats Ivan Vanko alongside War Machine.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-thor-jotunheim-raid",
+    "franchise": "mcu",
+    "title": "Frost Giant Raid in Jotunheim",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.6,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1",
+    "characters": [
+      "thor",
+      "loki"
+    ],
+    "titleIds": [
+      "thor"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor’s reckless strike in Jotunheim leads Odin to strip his powers and cast Mjolnir to Midgard.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-11",
+    "franchise": "mcu",
+    "title": "Jane Foster Maps Bifrost Anomalies in New Mexico",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.62,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "jane-foster"
+    ],
+    "titleIds": [
+      "thor"
+    ],
+    "spoilerTier": "none",
+    "summary": "Jane Foster Maps Bifrost Anomalies in New Mexico marks a key checkpoint in jane foster’s chronology linked to thor.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-12",
+    "franchise": "mcu",
+    "title": "Hawkeye Covers Thor at the Mjolnir Crater",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.64,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "clint-barton"
+    ],
+    "titleIds": [
+      "thor"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hawkeye Covers Thor at the Mjolnir Crater marks a key checkpoint in clint barton’s chronology linked to thor.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-coulson-funny-thing",
+    "franchise": "mcu",
+    "title": "Coulson’s New Mexico Gas Station Stop",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.65,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 1",
+    "characters": [
+      "phil-coulson"
+    ],
+    "titleIds": [
+      "a-funny-thing-happened-on-the-way-to-thors-hammer"
+    ],
+    "spoilerTier": "none",
+    "summary": "En route to Thor’s crater, Agent Coulson single-handedly disarms armed robbers.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-puente-antiguo",
+    "franchise": "mcu",
+    "title": "Destroyer Battle in Puente Antiguo",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.7,
+    "releaseRef": "May 2011",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 1",
+    "characters": [
+      "thor",
+      "loki",
+      "jane-foster",
+      "clint-barton",
+      "phil-coulson"
+    ],
+    "titleIds": [
+      "thor"
+    ],
+    "spoilerTier": "none",
+    "summary": "Banished to New Mexico, Thor proves worthy of Mjolnir and shatters the Bifrost to halt Loki’s plot.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-consultant-sitwell",
+    "franchise": "mcu",
+    "title": "The Consultant Sabotages Abomination Release",
+    "inUniverseDate": "2010 CE",
+    "sortKey": 2010.8,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 1",
+    "characters": [
+      "phil-coulson",
+      "tony-stark"
+    ],
+    "titleIds": [
+      "the-consultant"
+    ],
+    "spoilerTier": "none",
+    "summary": "S.H.I.E.L.D. dispatches Tony Stark to ensure Ross keeps Emil Blonsky in custody.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-steve-times-square",
+    "franchise": "mcu",
+    "title": "Steve Rogers Awakens in 2011",
+    "inUniverseDate": "2011 CE",
+    "sortKey": 2011.8,
+    "releaseRef": "Jul 2011",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1",
+    "characters": [
+      "steve-rogers",
+      "nick-fury"
+    ],
+    "titleIds": [
+      "captain-america-the-first-avenger"
+    ],
+    "spoilerTier": "none",
+    "summary": "After sixty-six years frozen in ice, Steve Rogers wakes in S.H.I.E.L.D. custody and sprints into modern Times Square.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-13",
+    "franchise": "mcu",
+    "title": "Nick Fury Recovers Cosmic Cube at Project P.E.G.A.S.U.S.",
+    "inUniverseDate": "2011 CE",
+    "sortKey": 2011.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1 / Early",
+    "characters": [
+      "nick-fury"
+    ],
+    "titleIds": [
+      "the-avengers"
+    ],
+    "spoilerTier": "none",
+    "summary": "Nick Fury Recovers Cosmic Cube at Project P.E.G.A.S.U.S. marks a key checkpoint in nick fury’s chronology linked to the avengers.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-avengers-helicarrier-raid",
+    "franchise": "mcu",
+    "title": "Helicarrier Ambush & Coulson’s Sacrifice",
+    "inUniverseDate": "May 2012",
+    "sortKey": 2012.33,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 1",
+    "characters": [
+      "phil-coulson",
+      "loki",
+      "steve-rogers",
+      "tony-stark",
+      "clint-barton"
+    ],
+    "titleIds": [
+      "the-avengers"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hawkeye’s mind-controlled team raids the Helicarrier, uniting the Avengers through shared grief.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-battle-of-new-york",
+    "franchise": "mcu",
+    "title": "The Battle of New York",
+    "inUniverseDate": "May 2012",
+    "sortKey": 2012.35,
+    "releaseRef": "May 2012",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 1",
+    "characters": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "bruce-banner",
+      "natasha-romanoff",
+      "clint-barton",
+      "loki"
+    ],
+    "titleIds": [
+      "the-avengers"
+    ],
+    "consequences": [
+      "ev-2012-tesseract-slip",
+      "ev-item-47-incident"
+    ],
+    "spoilerTier": "none",
+    "summary": "Six Avengers assemble beneath Stark Tower to close Loki’s Chitauri wormhole and retrieve the Tesseract and Scepter.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-2012-tesseract-slip",
+    "franchise": "mcu",
+    "title": "2012 Loki Escapes With the Tesseract",
+    "inUniverseDate": "May 2012 (Variant Branch)",
+    "sortKey": 2012.36,
+    "releaseRef": "Apr 2019",
+    "trackId": "branch-2012-loki",
+    "branchId": "branch-2012-loki",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 4",
+    "characters": [
+      "loki-variant-2012",
+      "tony-stark"
+    ],
+    "titleIds": [
+      "avengers-endgame",
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Startled by 2023 Hulk, Loki picks up the fallen Tesseract in Stark Tower and teleports to the Gobi Desert.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-tva-arrest-loki",
+    "franchise": "mcu",
+    "title": "TVA Prunes the 2012 Gobi Divergence",
+    "inUniverseDate": "Outside Time",
+    "sortKey": 2012.37,
+    "releaseRef": "Jun 2021",
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "revelation",
+    "era": "Phase 4",
+    "characters": [
+      "loki-variant-2012"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Minutemen reset the branched timeline and haul Variant L1130 before Judge Renslayer at the TVA.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-14",
+    "franchise": "mcu",
+    "title": "Avengers Debrief at the Shawarma Shop",
+    "inUniverseDate": "2012 CE",
+    "sortKey": 2012.38,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "the-avengers"
+    ],
+    "spoilerTier": "none",
+    "summary": "Avengers Debrief at the Shawarma Shop marks a key checkpoint in tony stark’s chronology linked to the avengers.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-item-47-incident",
+    "franchise": "mcu",
+    "title": "Item 47 Chitauri Weapon Incident",
+    "inUniverseDate": "2012 CE",
+    "sortKey": 2012.45,
+    "releaseRef": "Sep 2012",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 1",
+    "characters": [
+      "phil-coulson"
+    ],
+    "titleIds": [
+      "item-47"
+    ],
+    "spoilerTier": "none",
+    "summary": "Civilians recover discarded Chitauri weaponry after the Battle of New York, prompting S.H.I.E.L.D. containment.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-webb-spider-origin",
+    "franchise": "mcu",
+    "title": "Peter-Three Oscorp Tower & Clocktower Loss",
+    "inUniverseDate": "2012–2014 (Earth-120703)",
+    "sortKey": 2012.6,
+    "releaseRef": "Jul 2012",
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Spider-Verse",
+    "characters": [
+      "peter-three-webb"
+    ],
+    "titleIds": [
+      "the-amazing-spider-man",
+      "the-amazing-spider-man-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Earth-120703’s Spider-Man confronts the Lizard and Electro before enduring tragic loss at the clocktower.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-57",
+    "franchise": "mcu",
+    "title": "Webb Peter-Three Defeats Lizard Atop Oscorp",
+    "inUniverseDate": "2012 CE",
+    "sortKey": 2012.65,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "peter-three-webb"
+    ],
+    "titleIds": [
+      "the-amazing-spider-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Webb Peter-Three Defeats Lizard Atop Oscorp marks a key checkpoint in peter three webb’s chronology linked to the amazing spider man.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-im3-malibu-attack",
+    "franchise": "mcu",
+    "title": "Mandarin Helicopter Strike on Malibu",
+    "inUniverseDate": "December 2012",
+    "sortKey": 2012.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 2",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "iron-man-3"
+    ],
+    "spoilerTier": "none",
+    "summary": "Killian’s gunships demolish Stark’s cliffside mansion, leaving Mark XLII stranded in Tennessee.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-extremis-mandarin",
+    "franchise": "mcu",
+    "title": "Clean Slate Protocol & Mandarin Deception",
+    "inUniverseDate": "December 2012",
+    "sortKey": 2012.95,
+    "releaseRef": "May 2013",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 2",
+    "characters": [
+      "tony-stark",
+      "james-rhodes"
+    ],
+    "titleIds": [
+      "iron-man-3",
+      "all-hail-the-king"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony destroys his House Party armors after defeating Aldrich Killian and undergoes surgery to remove chest shrapnel.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-tdw-svartalfheim-ruse",
+    "franchise": "mcu",
+    "title": "Svartalfheim Ruse & Loki’s Feigned Death",
+    "inUniverseDate": "November 2013",
+    "sortKey": 2013.82,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 2",
+    "characters": [
+      "thor",
+      "loki",
+      "jane-foster"
+    ],
+    "titleIds": [
+      "thor-the-dark-world"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor and Loki stage a betrayal in Svartalfheim to expose Malekith’s grip on the Aether.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-greenwich-convergence",
+    "franchise": "mcu",
+    "title": "Convergence Battle in Greenwich",
+    "inUniverseDate": "November 2013",
+    "sortKey": 2013.85,
+    "releaseRef": "Nov 2013",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 2",
+    "characters": [
+      "thor",
+      "loki",
+      "jane-foster"
+    ],
+    "titleIds": [
+      "thor-the-dark-world"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor defeats Malekith across aligning portals while Loki secretly assumes Odin’s throne on Asgard.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-15",
+    "franchise": "mcu",
+    "title": "Trevor Slattery Arrested by Ten Rings in Seagate",
+    "inUniverseDate": "2013 CE",
+    "sortKey": 2013.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "xu-wenwu"
+    ],
+    "titleIds": [
+      "all-hail-the-king"
+    ],
+    "spoilerTier": "none",
+    "summary": "Trevor Slattery Arrested by Ten Rings in Seagate marks a key checkpoint in xu wenwu’s chronology linked to all hail the king.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-tws-lemurian-star",
+    "franchise": "mcu",
+    "title": "Lemurian Star Hijacking & Batroc Duel",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.15,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 2",
+    "characters": [
+      "steve-rogers",
+      "natasha-romanoff"
+    ],
+    "titleIds": [
+      "captain-america-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "STRIKE team recovers S.H.I.E.L.D. satellite telemetry aboard the Lemurian Star, uncovering Fury’s hidden agenda.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-16",
+    "franchise": "mcu",
+    "title": "Arnim Zola Algorithm Exposed Inside Camp Lehigh",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.18,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "steve-rogers"
+    ],
+    "titleIds": [
+      "captain-america-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Arnim Zola Algorithm Exposed Inside Camp Lehigh marks a key checkpoint in steve rogers’s chronology linked to captain america the winter soldier.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-tws-highway-ambush",
+    "franchise": "mcu",
+    "title": "D.C. Highway Ambush by Winter Soldier",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 2",
+    "characters": [
+      "steve-rogers",
+      "bucky-barnes",
+      "natasha-romanoff",
+      "sam-wilson"
+    ],
+    "titleIds": [
+      "captain-america-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Steve Rogers recognizes his long-lost friend Bucky Barnes beneath the Winter Soldier’s mask.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-17",
+    "franchise": "mcu",
+    "title": "Sam Wilson Dons EXO-7 Falcon Wings",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.22,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "sam-wilson"
+    ],
+    "titleIds": [
+      "captain-america-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Sam Wilson Dons EXO-7 Falcon Wings marks a key checkpoint in sam wilson’s chronology linked to captain america the winter soldier.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-project-insight-collapse",
+    "franchise": "mcu",
+    "title": "Fall of S.H.I.E.L.D. & Project Insight",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.25,
+    "releaseRef": "Apr 2014",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 2",
+    "characters": [
+      "steve-rogers",
+      "natasha-romanoff",
+      "sam-wilson",
+      "bucky-barnes",
+      "nick-fury"
+    ],
+    "titleIds": [
+      "captain-america-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hydra’s infiltration inside S.H.I.E.L.D. is exposed; Rogers and Romanoff topple three Insight Helicarriers over Washington.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-aos-tahiti-revelation",
+    "franchise": "mcu",
+    "title": "Guest House T.A.H.I.T.I. Revelation",
+    "inUniverseDate": "2014 CE (Legacy TV)",
+    "sortKey": 2014.3,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Legacy TV",
+    "characters": [
+      "phil-coulson"
+    ],
+    "titleIds": [
+      "agents-of-shield"
+    ],
+    "spoilerTier": "none",
+    "summary": "Guest House T.A.H.I.T.I. Revelation unfolds during 2014 CE (Legacy TV) across the Legacy TV chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-18",
+    "franchise": "mcu",
+    "title": "Peter Quill Dances Across Morag Temple Ruins",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.5,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "peter-quill"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy"
+    ],
+    "spoilerTier": "none",
+    "summary": "Peter Quill Dances Across Morag Temple Ruins marks a key checkpoint in peter quill’s chronology linked to guardians of the galaxy.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-gotg-kyln-breakout",
+    "franchise": "mcu",
+    "title": "Kyln Prison Escape Alliance",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.52,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 2",
+    "characters": [
+      "peter-quill",
+      "gamora",
+      "drax",
+      "groot",
+      "rocket"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy"
+    ],
+    "spoilerTier": "none",
+    "summary": "Five unlikely inmates cooperate in a chaotic breakout from the Nova Corps Kyln facility.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-gotg-knowhere-orb",
+    "franchise": "mcu",
+    "title": "Collector Vault Explosion on Knowhere",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.56,
+    "releaseRef": "Aug 2014",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 2",
+    "characters": [
+      "peter-quill",
+      "gamora",
+      "ronan"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy"
+    ],
+    "spoilerTier": "none",
+    "summary": "Taneleer Tivan explains the six Infinity Stones moments before Carina triggers the Power Stone blast.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-xandar-guardians",
+    "franchise": "mcu",
+    "title": "Battle of Xandar & Guardians Formation",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.6,
+    "releaseRef": "Aug 2014",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 2",
+    "characters": [
+      "peter-quill",
+      "gamora",
+      "drax",
+      "groot",
+      "rocket",
+      "ronan"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy"
+    ],
+    "spoilerTier": "none",
+    "summary": "Five outlaws join hands to contain the Power Stone’s surge, vanquishing Ronan above Xandar.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-19",
+    "franchise": "mcu",
+    "title": "Groot Blooms Into Baby Sapling After Xandar",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.62,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "groot"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy"
+    ],
+    "spoilerTier": "none",
+    "summary": "Groot Blooms Into Baby Sapling After Xandar marks a key checkpoint in groot’s chronology linked to guardians of the galaxy.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-gotg2-sovereign-batteries",
+    "franchise": "mcu",
+    "title": "Sovereign Anulax Battery Pursuit",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.72,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "peter-quill",
+      "rocket",
+      "ayesha"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy-vol-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Sovereign Anulax Battery Pursuit unfolds during 2014 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-20",
+    "franchise": "mcu",
+    "title": "Mantis Joins Ego’s Sanctuary & Warns Drax",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.76,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "drax"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy-vol-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Mantis Joins Ego’s Sanctuary & Warns Drax marks a key checkpoint in drax’s chronology linked to guardians of the galaxy vol 2.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ego-planet-battle",
+    "franchise": "mcu",
+    "title": "Destruction of Ego’s Living Core",
+    "inUniverseDate": "2014 CE",
+    "sortKey": 2014.8,
+    "releaseRef": "May 2017",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "peter-quill",
+      "gamora",
+      "drax",
+      "groot",
+      "rocket",
+      "nebula"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy-vol-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "The Guardians thwart Ego’s Expansion while Yondu sacrifices himself to save Peter Quill.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-dd-hallway-rescue",
+    "franchise": "mcu",
+    "title": "Hell’s Kitchen Hallway Rescue",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.1,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Defenders Saga",
+    "characters": [
+      "matt-murdock"
+    ],
+    "titleIds": [
+      "daredevil-netflix"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hell’s Kitchen Hallway Rescue unfolds during 2015 CE across the Defenders Saga chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-aou-hydra-fortress",
+    "franchise": "mcu",
+    "title": "Hydra Research Fortress Raid in Sokovia",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 2",
+    "characters": [
+      "tony-stark",
+      "steve-rogers",
+      "wanda-maximoff"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hydra Research Fortress Raid in Sokovia unfolds during 2015 CE across the Phase 2 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-21",
+    "franchise": "mcu",
+    "title": "Ultron Hijacks Iron Legion at Avengers Party",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.22,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ultron Hijacks Iron Legion at Avengers Party marks a key checkpoint in tony stark’s chronology linked to avengers age of ultron.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-aou-hulkbuster-johannesburg",
+    "franchise": "mcu",
+    "title": "Hulkbuster vs. Hulk in Johannesburg",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.28,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 2",
+    "characters": [
+      "tony-stark",
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hulkbuster vs. Hulk in Johannesburg unfolds during 2015 CE across the Phase 2 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-aou-clint-farm-haven",
+    "franchise": "mcu",
+    "title": "Avengers Retreat to the Barton Homestead",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.31,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 2",
+    "characters": [
+      "clint-barton",
+      "nick-fury",
+      "steve-rogers",
+      "tony-stark"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "Avengers Retreat to the Barton Homestead unfolds during 2015 CE across the Phase 2 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-22",
+    "franchise": "mcu",
+    "title": "Wanda & Pietro Align With Avengers in Seoul",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.32,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "wanda-maximoff"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wanda & Pietro Align With Avengers in Seoul marks a key checkpoint in wanda maximoff’s chronology linked to avengers age of ultron.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ultron-sokovia",
+    "franchise": "mcu",
+    "title": "Birth of Vision & Sokovia Ascension",
+    "inUniverseDate": "May 2015",
+    "sortKey": 2015.35,
+    "releaseRef": "May 2015",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 2",
+    "characters": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "bruce-banner",
+      "wanda-maximoff",
+      "vision"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "Vision awakens with the Mind Stone and helps the Avengers evacuate Sokovia before Ultron’s meteor impact.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-23",
+    "franchise": "mcu",
+    "title": "New Avengers Compound Opens Upstate",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.38,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "steve-rogers"
+    ],
+    "titleIds": [
+      "avengers-age-of-ultron"
+    ],
+    "spoilerTier": "none",
+    "summary": "New Avengers Compound Opens Upstate marks a key checkpoint in steve rogers’s chronology linked to avengers age of ultron.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-dd-fisk-conviction",
+    "franchise": "mcu",
+    "title": "Wilson Fisk First Arrest & Convoy Escape",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.4,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Defenders Saga",
+    "characters": [
+      "matt-murdock",
+      "wilson-fisk"
+    ],
+    "titleIds": [
+      "daredevil-netflix"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wilson Fisk First Arrest & Convoy Escape unfolds during 2015 CE across the Defenders Saga chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-ultron-vision",
+    "franchise": "mcu",
+    "title": "Ultron Transfers Into Vibranium Body & Claims Stones",
+    "inUniverseDate": "2015 (What If…?)",
+    "sortKey": 2015.5,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse",
+    "characters": [
+      "vision",
+      "natasha-romanoff",
+      "uatu-the-watcher"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ultron Transfers Into Vibranium Body & Claims Stones unfolds during 2015 (What If…?) across the Multiverse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-antman-compound-infiltration",
+    "franchise": "mcu",
+    "title": "Ant-Man Infiltrates New Avengers Facility",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.51,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 2",
+    "characters": [
+      "scott-lang",
+      "sam-wilson"
+    ],
+    "titleIds": [
+      "ant-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ant-Man Infiltrates New Avengers Facility unfolds during 2015 CE across the Phase 2 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-lang-pym-heist",
+    "franchise": "mcu",
+    "title": "Scott Lang Enters the Quantum Realm & Returns",
+    "inUniverseDate": "July 2015",
+    "sortKey": 2015.55,
+    "releaseRef": "Jul 2015",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 2",
+    "characters": [
+      "scott-lang",
+      "hank-pym",
+      "hope-van-dyne"
+    ],
+    "titleIds": [
+      "ant-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Scott Lang shrinks past subatomic limits to defeat Darren Cross and proves Quantum escape is possible.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-jj-kilgrave-confrontation",
+    "franchise": "mcu",
+    "title": "Jessica Jones Breaks Kilgrave’s Control",
+    "inUniverseDate": "2015 CE",
+    "sortKey": 2015.8,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Defenders Saga",
+    "characters": [
+      "jessica-jones",
+      "luke-cage"
+    ],
+    "titleIds": [
+      "jessica-jones"
+    ],
+    "spoilerTier": "none",
+    "summary": "Jessica Jones Breaks Kilgrave’s Control unfolds during 2015 CE across the Defenders Saga chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-deadpool-highway-12",
+    "franchise": "mcu",
+    "title": "Deadpool Highway Ambush",
+    "inUniverseDate": "2016 (Earth-10005)",
+    "sortKey": 2016.1,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "origin",
+    "era": "Fox X-Men",
+    "characters": [
+      "wade-wilson"
+    ],
+    "titleIds": [
+      "deadpool"
+    ],
+    "spoilerTier": "none",
+    "summary": "Deadpool Highway Ambush unfolds during 2016 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-cw-lagos-incident",
+    "franchise": "mcu",
+    "title": "Lagos Crossbones Confrontation",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "steve-rogers",
+      "wanda-maximoff",
+      "sam-wilson",
+      "natasha-romanoff"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Lagos Crossbones Confrontation unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-cw-vienna-bombing",
+    "franchise": "mcu",
+    "title": "Vienna UN Ratification Bombing",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.26,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "tchalla",
+      "natasha-romanoff"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Vienna UN Ratification Bombing unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-24",
+    "franchise": "mcu",
+    "title": "Tony Stark Recruits Peter Parker in Queens",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.32,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony Stark Recruits Peter Parker in Queens marks a key checkpoint in peter parker’s chronology linked to captain america civil war.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-sokovia-accords-airport",
+    "franchise": "mcu",
+    "title": "Leipzig Airport Clash & Avengers Rift",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.35,
+    "releaseRef": "May 2016",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "tony-stark",
+      "steve-rogers",
+      "bucky-barnes",
+      "peter-parker",
+      "tchalla",
+      "wanda-maximoff",
+      "sam-wilson"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Disputes over the Sokovia Accords and Bucky Barnes fracture the Avengers into fugitive and registered factions.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-cw-siberia-bunker",
+    "franchise": "mcu",
+    "title": "Siberian Hydra Bunker Revelation",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.4,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 3",
+    "characters": [
+      "tony-stark",
+      "steve-rogers",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Siberian Hydra Bunker Revelation unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-25",
+    "franchise": "mcu",
+    "title": "Zemo Awakens & Confronts T’Challa in Siberia",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.42,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "tchalla"
+    ],
+    "titleIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Zemo Awakens & Confronts T’Challa in Siberia marks a key checkpoint in tchalla’s chronology linked to captain america civil war.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-bw-red-room-sky",
+    "franchise": "mcu",
+    "title": "Destruction of the Airborne Red Room",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.48,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "natasha-romanoff",
+      "yelena-belova"
+    ],
+    "titleIds": [
+      "black-widow"
+    ],
+    "spoilerTier": "none",
+    "summary": "Destruction of the Airborne Red Room unfolds during 2016 CE across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-supreme-strange",
+    "franchise": "mcu",
+    "title": "Strange Supreme Consumes Cosmic Beings",
+    "inUniverseDate": "2016 (What If…?)",
+    "sortKey": 2016.5,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse",
+    "characters": [
+      "stephen-strange",
+      "uatu-the-watcher"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "spoilerTier": "none",
+    "summary": "Strange Supreme Consumes Cosmic Beings unfolds during 2016 (What If…?) across the Multiverse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-bp-warrior-falls",
+    "franchise": "mcu",
+    "title": "Challenge at Warrior Falls",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.52,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "tchalla",
+      "shuri",
+      "okoye"
+    ],
+    "titleIds": [
+      "black-panther"
+    ],
+    "spoilerTier": "none",
+    "summary": "Challenge at Warrior Falls unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-bp-busan-chase",
+    "franchise": "mcu",
+    "title": "Busan Vibranium Heist Pursuit",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.55,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "tchalla",
+      "shuri",
+      "okoye"
+    ],
+    "titleIds": [
+      "black-panther"
+    ],
+    "spoilerTier": "none",
+    "summary": "Busan Vibranium Heist Pursuit unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-lc-harlem-stand",
+    "franchise": "mcu",
+    "title": "Luke Cage Protects Pop’s Barber Shop",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.6,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Defenders Saga",
+    "characters": [
+      "luke-cage"
+    ],
+    "titleIds": [
+      "luke-cage"
+    ],
+    "spoilerTier": "none",
+    "summary": "Luke Cage Protects Pop’s Barber Shop unfolds during 2016 CE across the Defenders Saga chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-smh-ferry-split",
+    "franchise": "mcu",
+    "title": "Staten Island Ferry Rescue",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.65,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "peter-parker",
+      "tony-stark"
+    ],
+    "titleIds": [
+      "spider-man-homecoming"
+    ],
+    "spoilerTier": "none",
+    "summary": "Staten Island Ferry Rescue unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-homecoming-coney-island",
+    "franchise": "mcu",
+    "title": "Vulture Intercepted at Coney Island",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.7,
+    "releaseRef": "Jul 2017",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "peter-parker",
+      "tony-stark"
+    ],
+    "titleIds": [
+      "spider-man-homecoming"
+    ],
+    "spoilerTier": "none",
+    "summary": "Peter Parker declines official Avengers membership after halting Adrian Toomes’ Stark-cargo heist without his high-tech suit.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ds-kamar-taj-initiation",
+    "franchise": "mcu",
+    "title": "Stephen Strange Enters Kamar-Taj",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.8,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 3",
+    "characters": [
+      "stephen-strange",
+      "ancient-one",
+      "wong"
+    ],
+    "titleIds": [
+      "doctor-strange"
+    ],
+    "spoilerTier": "none",
+    "summary": "Stephen Strange Enters Kamar-Taj unfolds during 2016 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-26",
+    "franchise": "mcu",
+    "title": "Ancient One Reveals Astral Plane to Stephen Strange",
+    "inUniverseDate": "2016 CE",
+    "sortKey": 2016.84,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "stephen-strange"
+    ],
+    "titleIds": [
+      "doctor-strange"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ancient One Reveals Astral Plane to Stephen Strange marks a key checkpoint in stephen strange’s chronology linked to doctor strange.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-defenders-midland-circle",
+    "franchise": "mcu",
+    "title": "Defenders Unite Under Midland Circle",
+    "inUniverseDate": "2016–2017 (New York)",
+    "sortKey": 2016.9,
+    "releaseRef": "Aug 2017",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Defenders Saga",
+    "characters": [
+      "matt-murdock",
+      "jessica-jones",
+      "luke-cage",
+      "danny-rand"
+    ],
+    "titleIds": [
+      "the-defenders",
+      "daredevil-netflix"
+    ],
+    "spoilerTier": "none",
+    "summary": "Four street-level vigilantes descend beneath Manhattan to seal the Hand’s ancient dragon-bone excavation.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ds-hong-kong-rewind",
+    "franchise": "mcu",
+    "title": "Hong Kong Sanctum Time Reversal",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.08,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "stephen-strange",
+      "wong"
+    ],
+    "titleIds": [
+      "doctor-strange"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hong Kong Sanctum Time Reversal unfolds during 2017 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-strange-dormammu-loop",
+    "franchise": "mcu",
+    "title": "Doctor Strange’s Dormammu Time Loop",
+    "inUniverseDate": "2016–2017 CE",
+    "sortKey": 2017.1,
+    "releaseRef": "Nov 2016",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 3",
+    "characters": [
+      "stephen-strange",
+      "wong"
+    ],
+    "titleIds": [
+      "doctor-strange"
+    ],
+    "spoilerTier": "none",
+    "summary": "Using the Eye of Agamotto in the Dark Dimension, Strange traps Dormammu in an endless loop until Earth is spared.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-if-kunlun-return",
+    "franchise": "mcu",
+    "title": "Danny Rand Returns to New York",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Defenders Saga",
+    "characters": [
+      "danny-rand"
+    ],
+    "titleIds": [
+      "iron-fist"
+    ],
+    "spoilerTier": "none",
+    "summary": "Danny Rand Returns to New York unfolds during 2017 CE across the Defenders Saga chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-27",
+    "franchise": "mcu",
+    "title": "Thor & Loki Seek Odin on Norwegian Cliffs",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.7,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "thor"
+    ],
+    "titleIds": [
+      "thor-ragnarok"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor & Loki Seek Odin on Norwegian Cliffs marks a key checkpoint in thor’s chronology linked to thor ragnarok.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-28",
+    "franchise": "mcu",
+    "title": "Hulk Wins Two Years as Sakaar Champion",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.74,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "thor-ragnarok"
+    ],
+    "spoilerTier": "none",
+    "summary": "Hulk Wins Two Years as Sakaar Champion marks a key checkpoint in bruce banner’s chronology linked to thor ragnarok.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-rag-sakaar-arena",
+    "franchise": "mcu",
+    "title": "Sakaar Grandmaster Arena Duel",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.78,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "thor",
+      "bruce-banner",
+      "loki"
+    ],
+    "titleIds": [
+      "thor-ragnarok"
+    ],
+    "spoilerTier": "none",
+    "summary": "Sakaar Grandmaster Arena Duel unfolds during 2017 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ragnarok-asgard-fall",
+    "franchise": "mcu",
+    "title": "Surtur Destroys Asgard (Ragnarok)",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.85,
+    "releaseRef": "Nov 2017",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "thor",
+      "loki",
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "thor-ragnarok"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor evacuates Asgard’s citizens aboard the Statesman while Surtur fulfills prophecy by destroying Hela and the realm.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-punisher-anvil-clash",
+    "franchise": "mcu",
+    "title": "Frank Castle Confronts Billy Russo",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Defenders Saga",
+    "characters": [
+      "frank-castle"
+    ],
+    "titleIds": [
+      "the-punisher"
+    ],
+    "spoilerTier": "none",
+    "summary": "Frank Castle Confronts Billy Russo unfolds during 2017 CE across the Defenders Saga chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-wakanda-open-borders",
+    "franchise": "mcu",
+    "title": "Wakanda Opens Outreach Centers",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.92,
+    "releaseRef": "Feb 2018",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 3",
+    "characters": [
+      "tchalla",
+      "shuri",
+      "okoye"
+    ],
+    "titleIds": [
+      "black-panther"
+    ],
+    "spoilerTier": "none",
+    "summary": "King T’Challa defeats Erik Killmonger and shares Wakandan science with the international community.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-29",
+    "franchise": "mcu",
+    "title": "Shuri Cures Bucky Barnes’ Hydra Conditioning",
+    "inUniverseDate": "2017 CE",
+    "sortKey": 2017.95,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "shuri"
+    ],
+    "titleIds": [
+      "black-panther"
+    ],
+    "spoilerTier": "none",
+    "summary": "Shuri Cures Bucky Barnes’ Hydra Conditioning marks a key checkpoint in shuri’s chronology linked to black panther.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-deadpool2-cable-time",
+    "franchise": "mcu",
+    "title": "Cable Time-Slide & X-Force Drop",
+    "inUniverseDate": "2018 (Earth-10005)",
+    "sortKey": 2018.2,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Fox X-Men",
+    "characters": [
+      "wade-wilson"
+    ],
+    "titleIds": [
+      "deadpool-2"
+    ],
+    "spoilerTier": "none",
+    "summary": "Cable Time-Slide & X-Force Drop unfolds during 2018 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-iw-statesman-ambush",
+    "franchise": "mcu",
+    "title": "Statesman Ambush & Thanos’ First Two Stones",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.3,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "thanos",
+      "thor",
+      "loki",
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Statesman Ambush & Thanos’ First Two Stones unfolds during 2018 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-30",
+    "franchise": "mcu",
+    "title": "Bruce Banner Crashes Into New York Sanctum",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.305,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bruce Banner Crashes Into New York Sanctum marks a key checkpoint in bruce banner’s chronology linked to avengers infinity war.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-31",
+    "franchise": "mcu",
+    "title": "Ebony Maw Captures Strange Above Greenwich Village",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.31,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "stephen-strange"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Ebony Maw Captures Strange Above Greenwich Village marks a key checkpoint in stephen strange’s chronology linked to avengers infinity war.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-32",
+    "franchise": "mcu",
+    "title": "Nebula Escapes Sanctuary II & Signals Guardians",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.315,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "nebula"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Nebula Escapes Sanctuary II & Signals Guardians marks a key checkpoint in nebula’s chronology linked to avengers infinity war.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-iw-nidavellir-axe",
+    "franchise": "mcu",
+    "title": "Stormbreaker Forged at Nidavellir",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.32,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 3",
+    "characters": [
+      "thor",
+      "rocket",
+      "groot"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Stormbreaker Forged at Nidavellir unfolds during 2018 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-iw-titan-ambush",
+    "franchise": "mcu",
+    "title": "Battle on Ruined Titan",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.33,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "tony-stark",
+      "stephen-strange",
+      "peter-parker",
+      "peter-quill",
+      "thanos"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Battle on Ruined Titan unfolds during 2018 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-iw-wakanda-invasion",
+    "franchise": "mcu",
+    "title": "Outrider Siege of Wakanda",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.34,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "steve-rogers",
+      "tchalla",
+      "wanda-maximoff",
+      "vision",
+      "thor"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "spoilerTier": "none",
+    "summary": "Outrider Siege of Wakanda unfolds during 2018 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-infinity-war-snap",
+    "franchise": "mcu",
+    "title": "Thanos Executes the Snap",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.35,
+    "releaseRef": "Apr 2018",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "thanos",
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "stephen-strange",
+      "wanda-maximoff",
+      "vision"
+    ],
+    "titleIds": [
+      "avengers-infinity-war"
+    ],
+    "consequences": [
+      "ev-endgame-time-heist"
+    ],
+    "spoilerTier": "major",
+    "summary": "Thanos gathers all six Infinity Stones across Titan, Vormir, and Wakanda, erasing half of all living beings.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-janet-rescue-blip",
+    "franchise": "mcu",
+    "title": "Janet van Dyne Rescued; Lang Trapped in Quantum Realm",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.36,
+    "releaseRef": "Jul 2018",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "hank-pym"
+    ],
+    "titleIds": [
+      "ant-man-and-the-wasp"
+    ],
+    "spoilerTier": "none",
+    "summary": "Moments after saving Janet from the Quantum Realm, the Pym family vanishes in the Snap, stranding Scott subatomically.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-eg-garden-strike",
+    "franchise": "mcu",
+    "title": "Thor Strikes Thanos on the Garden Planet",
+    "inUniverseDate": "2018 CE",
+    "sortKey": 2018.4,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 3",
+    "characters": [
+      "thor",
+      "steve-rogers",
+      "natasha-romanoff",
+      "carol-danvers",
+      "thanos"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor Strikes Thanos on the Garden Planet unfolds during 2018 CE across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-zombies-sanctum",
+    "franchise": "mcu",
+    "title": "Quantum Virus Overruns New York",
+    "inUniverseDate": "2018 (What If…?)",
+    "sortKey": 2018.5,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Multiverse",
+    "characters": [
+      "peter-parker",
+      "bruce-banner",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "what-if",
+      "marvel-zombies"
+    ],
+    "spoilerTier": "none",
+    "summary": "Quantum Virus Overruns New York unfolds during 2018 (What If…?) across the Multiverse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-venom-688-symbiote",
+    "franchise": "mcu",
+    "title": "Symbiote Bond & No Way Home Portal Hop",
+    "inUniverseDate": "2018–2024 (Earth-688)",
+    "sortKey": 2018.8,
+    "releaseRef": "Oct 2018 / Oct 2021",
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "revelation",
+    "era": "Spider-Verse",
+    "characters": [
+      "eddie-brock"
+    ],
+    "titleIds": [
+      "venom",
+      "venom-let-there-be-carnage",
+      "spider-man-no-way-home"
+    ],
+    "crossoverWith": [
+      "sacred-timeline"
+    ],
+    "spoilerTier": "none",
+    "summary": "Eddie Brock and Venom shift momentarily into Mexico on Earth-616, leaving behind a sliver of symbiote.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-spiderverse-collider",
+    "franchise": "mcu",
+    "title": "Alchemax Super-Collider Rift Opens",
+    "inUniverseDate": "2018 (Earth-1610B)",
+    "sortKey": 2018.9,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "convergence",
+    "era": "Spider-Verse",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "spider-man-into-the-spider-verse"
+    ],
+    "spoilerTier": "none",
+    "summary": "Alchemax Super-Collider Rift Opens unfolds during 2018 (Earth-1610B) across the Spider-Verse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-33",
+    "franchise": "mcu",
+    "title": "Rocket & Nebula Hold Line Across Five-Year Blip",
+    "inUniverseDate": "2019 CE",
+    "sortKey": 2019.5,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Infinity Saga",
+    "characters": [
+      "rocket"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Rocket & Nebula Hold Line Across Five-Year Blip marks a key checkpoint in rocket’s chronology linked to avengers endgame.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-void-alioth-enchant",
+    "franchise": "mcu",
+    "title": "Lokis Enchant Alioth in the Void",
+    "inUniverseDate": "End of Time",
+    "sortKey": 2021.4,
+    "releaseRef": "Jul 2021",
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "convergence",
+    "era": "Phase 4",
+    "characters": [
+      "loki-variant-2012",
+      "sylvie",
+      "classic-loki",
+      "alligator-loki"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Classic Loki conjures Asgard as a decoy while Loki and Sylvie unlock the gateway to the Citadel.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-hwr-threshold",
+    "franchise": "mcu",
+    "title": "Threshold Crossed: Multiverse Unleashed",
+    "inUniverseDate": "End of Time",
+    "sortKey": 2021.5,
+    "releaseRef": "Jul 2021",
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Phase 4",
+    "characters": [
+      "loki-variant-2012",
+      "sylvie",
+      "he-who-remains"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "major",
+    "summary": "Sylvie strikes down He Who Remains, fracturing the Sacred Timeline into countless branching realities.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-whatif-guardians-multiverse",
+    "franchise": "mcu",
+    "title": "Uatu Assembles Guardians of the Multiverse",
+    "inUniverseDate": "Multiverse Nexus",
+    "sortKey": 2021.8,
+    "releaseRef": "Oct 2021",
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "convergence",
+    "era": "Multiverse",
+    "characters": [
+      "uatu-the-watcher",
+      "captain-carter"
+    ],
+    "titleIds": [
+      "what-if"
+    ],
+    "crossoverWith": [
+      "sacred-timeline"
+    ],
+    "spoilerTier": "none",
+    "summary": "Breaking his oath of non-interference, the Watcher unites heroes from six realities against Infinity Ultron.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-spiderverse-society",
+    "franchise": "mcu",
+    "title": "Nueva York Spider-Society Canon Briefing",
+    "inUniverseDate": "2023 (Multiverse)",
+    "sortKey": 2023.4,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "revelation",
+    "era": "Spider-Verse",
+    "characters": [
+      "peter-parker",
+      "eddie-brock"
+    ],
+    "titleIds": [
+      "spider-man-across-the-spider-verse"
+    ],
+    "spoilerTier": "none",
+    "summary": "Nueva York Spider-Society Canon Briefing unfolds during 2023 (Multiverse) across the Spider-Verse chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-34",
+    "franchise": "mcu",
+    "title": "Tony Stark Solves Inverted Mobius Eigenvalue",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.75,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony Stark Solves Inverted Mobius Eigenvalue marks a key checkpoint in tony stark’s chronology linked to avengers endgame.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-35",
+    "franchise": "mcu",
+    "title": "Thor & Rocket Extract Reality Stone in 2013 Asgard",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.77,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "thor"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Thor & Rocket Extract Reality Stone in 2013 Asgard marks a key checkpoint in thor’s chronology linked to avengers endgame.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-36",
+    "franchise": "mcu",
+    "title": "Clint Barton & Natasha Reach Vormir Cliffs",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.78,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "natasha-romanoff"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Clint Barton & Natasha Reach Vormir Cliffs marks a key checkpoint in natasha romanoff’s chronology linked to avengers endgame.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-37",
+    "franchise": "mcu",
+    "title": "Rhodey & Nebula Retrieve 2014 Morag Power Stone",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.785,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "james-rhodes"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Rhodey & Nebula Retrieve 2014 Morag Power Stone marks a key checkpoint in james rhodes’s chronology linked to avengers endgame.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-38",
+    "franchise": "mcu",
+    "title": "Tony & Steve Travel Further to 1970 Camp Lehigh",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.788,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "tony-stark"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Tony & Steve Travel Further to 1970 Camp Lehigh marks a key checkpoint in tony stark’s chronology linked to avengers endgame.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-eg-smart-hulk-snap",
+    "franchise": "mcu",
+    "title": "Smart Hulk Executes the Blip Reversal",
+    "inUniverseDate": "October 2023",
+    "sortKey": 2023.79,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 3",
+    "characters": [
+      "bruce-banner",
+      "tony-stark",
+      "steve-rogers",
+      "scott-lang"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Smart Hulk Executes the Blip Reversal unfolds during October 2023 across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-eg-portals-assemble",
+    "franchise": "mcu",
+    "title": "Mystic Portals Open at Avengers Compound",
+    "inUniverseDate": "October 2023",
+    "sortKey": 2023.795,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 3",
+    "characters": [
+      "steve-rogers",
+      "stephen-strange",
+      "tchalla",
+      "peter-parker",
+      "carol-danvers"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Mystic Portals Open at Avengers Compound unfolds during October 2023 across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-endgame-time-heist",
+    "franchise": "mcu",
+    "title": "The Quantum Time Heist & Battle of Earth",
+    "inUniverseDate": "October 2023",
+    "sortKey": 2023.8,
+    "releaseRef": "Apr 2019",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 3",
+    "characters": [
+      "tony-stark",
+      "steve-rogers",
+      "bruce-banner",
+      "natasha-romanoff",
+      "clint-barton",
+      "thor",
+      "thanos",
+      "stephen-strange",
+      "carol-danvers"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "consequences": [
+      "ev-2012-tesseract-slip",
+      "ev-westview-hex"
+    ],
+    "spoilerTier": "major",
+    "summary": "Avengers travel through quantum branches to recover the Stones, reverse the Blip, and defeat Thanos at the cost of Tony Stark and Natasha Romanoff.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-eg-steve-stone-return",
+    "franchise": "mcu",
+    "title": "Steve Rogers Returns the Six Infinity Stones",
+    "inUniverseDate": "October 2023",
+    "sortKey": 2023.82,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 3",
+    "characters": [
+      "steve-rogers",
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "avengers-endgame"
+    ],
+    "spoilerTier": "none",
+    "summary": "Steve Rogers Returns the Six Infinity Stones unfolds during October 2023 across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-wv-halloween-expansion",
+    "franchise": "mcu",
+    "title": "Westview Hex Boundary Expansion",
+    "inUniverseDate": "Late 2023",
+    "sortKey": 2023.88,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "wanda-maximoff",
+      "vision",
+      "monica-rambeau"
+    ],
+    "titleIds": [
+      "wandavision"
+    ],
+    "spoilerTier": "none",
+    "summary": "Westview Hex Boundary Expansion unfolds during Late 2023 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-westview-hex",
+    "franchise": "mcu",
+    "title": "The Westview Hex & Scarlet Witch Awakening",
+    "inUniverseDate": "Late 2023",
+    "sortKey": 2023.9,
+    "releaseRef": "Jan 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 4",
+    "characters": [
+      "wanda-maximoff",
+      "vision",
+      "monica-rambeau"
+    ],
+    "titleIds": [
+      "wandavision"
+    ],
+    "spoilerTier": "moderate",
+    "summary": "Wanda’s grief shapes Westview into a broadcast anomaly, empowering Monica Rambeau and awakening Chaos Magic.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-39",
+    "franchise": "mcu",
+    "title": "White Vision Leaves Westview With Restored Memory",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.92,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "vision"
+    ],
+    "titleIds": [
+      "wandavision"
+    ],
+    "spoilerTier": "none",
+    "summary": "White Vision Leaves Westview With Restored Memory marks a key checkpoint in vision’s chronology linked to wandavision.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-51",
+    "franchise": "mcu",
+    "title": "Loki & Mobius Interrogate Time-Slipping Ouroboros",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.93,
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "loki-variant-2012"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Loki & Mobius Interrogate Time-Slipping Ouroboros marks a key checkpoint in loki variant 2012’s chronology linked to loki.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-52",
+    "franchise": "mcu",
+    "title": "Sylvie Works in 1982 Broxton Branch Timeline",
+    "inUniverseDate": "2023 CE",
+    "sortKey": 2023.94,
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "sylvie"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Sylvie Works in 1982 Broxton Branch Timeline marks a key checkpoint in sylvie’s chronology linked to loki.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-loki-yggdrasil-loom",
+    "franchise": "mcu",
+    "title": "Loki Weaves the Multiverse Tree",
+    "inUniverseDate": "End of Time",
+    "sortKey": 2023.95,
+    "releaseRef": "Nov 2023",
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "crossover",
+    "eventType": "convergence",
+    "era": "Phase 5",
+    "characters": [
+      "loki-variant-2012",
+      "victor-timely"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "crossoverWith": [
+      "sacred-timeline",
+      "branch-what-if"
+    ],
+    "spoilerTier": "major",
+    "summary": "Mastering time-slipping, Loki shatters the Temporal Loom and ascends the throne to sustain every living branch.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-fatws-madripoor",
+    "franchise": "mcu",
+    "title": "Madripoor Power Broker Investigation",
+    "inUniverseDate": "Spring 2024",
+    "sortKey": 2024.25,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 4",
+    "characters": [
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "the-falcon-and-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Madripoor Power Broker Investigation unfolds during Spring 2024 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-sam-shield-speech",
+    "franchise": "mcu",
+    "title": "Sam Wilson Debuts as Captain America",
+    "inUniverseDate": "Spring 2024",
+    "sortKey": 2024.3,
+    "releaseRef": "Apr 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 4",
+    "characters": [
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "the-falcon-and-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Accepting the vibranium shield, Sam Wilson halts the Flag Smashers’ attack in New York and honors Isaiah Bradley’s legacy.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-40",
+    "franchise": "mcu",
+    "title": "Bucky Receives Pardon & Completes Amends Book",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.32,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "the-falcon-and-the-winter-soldier"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bucky Receives Pardon & Completes Amends Book marks a key checkpoint in bucky barnes’s chronology linked to the falcon and the winter soldier.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-shang-chi-macau",
+    "franchise": "mcu",
+    "title": "Macau Scaffolding Fight & Golden Daggers Club",
+    "inUniverseDate": "Spring 2024",
+    "sortKey": 2024.33,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "shang-chi",
+      "wong"
+    ],
+    "titleIds": [
+      "shang-chi-and-the-legend-of-the-ten-rings"
+    ],
+    "spoilerTier": "none",
+    "summary": "Macau Scaffolding Fight & Golden Daggers Club unfolds during Spring 2024 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-shang-chi-ta-lo",
+    "franchise": "mcu",
+    "title": "Battle of Ta Lo & Ten Rings Beacon",
+    "inUniverseDate": "Spring 2024",
+    "sortKey": 2024.35,
+    "releaseRef": "Sep 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "shang-chi",
+      "xu-wenwu",
+      "wong",
+      "carol-danvers",
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "shang-chi-and-the-legend-of-the-ten-rings"
+    ],
+    "spoilerTier": "none",
+    "summary": "Shang-Chi inherits the Ten Rings to slay the Dweller-in-Darkness, unknowingly activating an unknown cosmic signal.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-41",
+    "franchise": "mcu",
+    "title": "Wong Trains Abomination & Enlists Shang-Chi",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.38,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "wong"
+    ],
+    "titleIds": [
+      "shang-chi-and-the-legend-of-the-ten-rings"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wong Trains Abomination & Enlists Shang-Chi marks a key checkpoint in wong’s chronology linked to shang chi and the legend of the ten rings.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ffh-prague-illusion",
+    "franchise": "mcu",
+    "title": "Prague Carnival Illusion Battle",
+    "inUniverseDate": "Summer 2024",
+    "sortKey": 2024.48,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 3",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "spider-man-far-from-home"
+    ],
+    "spoilerTier": "none",
+    "summary": "Prague Carnival Illusion Battle unfolds during Summer 2024 across the Phase 3 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ffh-london-mysterio",
+    "franchise": "mcu",
+    "title": "Mysterio Exposes Spider-Man’s Identity",
+    "inUniverseDate": "Summer 2024",
+    "sortKey": 2024.5,
+    "releaseRef": "Jul 2019",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 3",
+    "characters": [
+      "peter-parker",
+      "nick-fury"
+    ],
+    "titleIds": [
+      "spider-man-far-from-home"
+    ],
+    "spoilerTier": "moderate",
+    "summary": "Quentin Beck’s posthumous broadcast frames Spider-Man in London and reveals Peter Parker’s civilian name.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-50",
+    "franchise": "mcu",
+    "title": "Deadpool Visits Earth-616 Interview With Happy Hogan",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.71,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "wade-wilson"
+    ],
+    "titleIds": [
+      "deadpool-wolverine"
+    ],
+    "spoilerTier": "none",
+    "summary": "Deadpool Visits Earth-616 Interview With Happy Hogan marks a key checkpoint in wade wilson’s chronology linked to deadpool wolverine.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-logan-anchor",
+    "franchise": "mcu",
+    "title": "Earth-10005 Anchor Crisis & Void Alliance",
+    "inUniverseDate": "2024 (Earth-10005)",
+    "sortKey": 2024.75,
+    "releaseRef": "Jul 2024",
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "convergence",
+    "era": "Phase 5",
+    "characters": [
+      "wade-wilson",
+      "logan"
+    ],
+    "titleIds": [
+      "deadpool-wolverine",
+      "logan"
+    ],
+    "crossoverWith": [
+      "branch-tva-void"
+    ],
+    "spoilerTier": "none",
+    "summary": "Deadpool recruits an alternate Logan from the Void to sever Cassandra Nova’s Time Ripper and stabilize Earth-10005.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-eternals-tiamut",
+    "franchise": "mcu",
+    "title": "The Uni-Mind Halts Tiamut’s Emergence",
+    "inUniverseDate": "Late 2024",
+    "sortKey": 2024.8,
+    "releaseRef": "Nov 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 4",
+    "characters": [
+      "ajak",
+      "arishem"
+    ],
+    "titleIds": [
+      "eternals"
+    ],
+    "spoilerTier": "none",
+    "summary": "Earth’s Eternals fuse via the Uni-Mind to petrify the rising Celestial Tiamut in the Indian Ocean.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-42",
+    "franchise": "mcu",
+    "title": "Matt Murdock Catches Brick as Peter’s Lawyer",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.82,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "matt-murdock"
+    ],
+    "titleIds": [
+      "spider-man-no-way-home"
+    ],
+    "spoilerTier": "none",
+    "summary": "Matt Murdock Catches Brick as Peter’s Lawyer marks a key checkpoint in matt murdock’s chronology linked to spider man no way home.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-nwh-mirror-dimension",
+    "franchise": "mcu",
+    "title": "Mirror Dimension Train Chase",
+    "inUniverseDate": "November 2024",
+    "sortKey": 2024.85,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "peter-parker",
+      "stephen-strange"
+    ],
+    "titleIds": [
+      "spider-man-no-way-home"
+    ],
+    "spoilerTier": "none",
+    "summary": "Mirror Dimension Train Chase unfolds during November 2024 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-nwh-apartment-cure",
+    "franchise": "mcu",
+    "title": "Happy Hogan Condo Betrayal",
+    "inUniverseDate": "November 2024",
+    "sortKey": 2024.86,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 4",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "spider-man-no-way-home"
+    ],
+    "spoilerTier": "none",
+    "summary": "Happy Hogan Condo Betrayal unfolds during November 2024 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-nwh-spell-fracture",
+    "franchise": "mcu",
+    "title": "Statute of Liberty Multiverse Convergence",
+    "inUniverseDate": "November 2024",
+    "sortKey": 2024.88,
+    "releaseRef": "Dec 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "convergence",
+    "era": "Phase 4",
+    "characters": [
+      "peter-parker",
+      "peter-two-raimi",
+      "peter-three-webb",
+      "stephen-strange",
+      "matt-murdock",
+      "eddie-brock"
+    ],
+    "titleIds": [
+      "spider-man-no-way-home",
+      "venom-let-there-be-carnage"
+    ],
+    "crossoverWith": [
+      "branch-spider-nexus"
+    ],
+    "spoilerTier": "major",
+    "summary": "Three Spider-Men unite to cure displaced multiverse foes before Strange’s second spell erases memory of Peter Parker.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-55",
+    "franchise": "mcu",
+    "title": "Venom Confronts Xenophage Hunters Across Desert",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.89,
+    "trackId": "branch-spider-nexus",
+    "branchId": "branch-spider-nexus",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "eddie-brock"
+    ],
+    "titleIds": [
+      "venom-the-last-dance"
+    ],
+    "spoilerTier": "none",
+    "summary": "Venom Confronts Xenophage Hunters Across Desert marks a key checkpoint in eddie brock’s chronology linked to venom the last dance.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-stranger-incursion",
+    "franchise": "mcu",
+    "title": "Earth-838 Illuminati Confronts Scarlet Witch",
+    "inUniverseDate": "2024 (Earth-838)",
+    "sortKey": 2024.9,
+    "releaseRef": "May 2022",
+    "trackId": "branch-earth-838",
+    "branchId": "branch-earth-838",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "stephen-strange",
+      "wanda-maximoff",
+      "captain-carter"
+    ],
+    "titleIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "spoilerTier": "none",
+    "summary": "Dreamwalking into her Earth-838 counterpart, Wanda overwhelms the Illuminati compound before Strange escapes.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-43",
+    "franchise": "mcu",
+    "title": "Peter-One Sews Classic Blue-and-Red Suit Alone",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.92,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "spider-man-no-way-home"
+    ],
+    "spoilerTier": "none",
+    "summary": "Peter-One Sews Classic Blue-and-Red Suit Alone marks a key checkpoint in peter parker’s chronology linked to spider man no way home.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-44",
+    "franchise": "mcu",
+    "title": "Kate Bishop Dons Ronin Gear at Black-Market Auction",
+    "inUniverseDate": "2024 CE",
+    "sortKey": 2024.93,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "clint-barton"
+    ],
+    "titleIds": [
+      "hawkeye"
+    ],
+    "spoilerTier": "none",
+    "summary": "Kate Bishop Dons Ronin Gear at Black-Market Auction marks a key checkpoint in clint barton’s chronology linked to hawkeye.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-hawkeye-echo-encounter",
+    "franchise": "mcu",
+    "title": "Echo Clashes With Ronin Legacy",
+    "inUniverseDate": "December 2024",
+    "sortKey": 2024.94,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "clint-barton"
+    ],
+    "titleIds": [
+      "hawkeye"
+    ],
+    "spoilerTier": "none",
+    "summary": "Echo Clashes With Ronin Legacy unfolds during December 2024 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-hawkeye-rockefeller",
+    "franchise": "mcu",
+    "title": "Rockefeller Plaza Partnership",
+    "inUniverseDate": "December 2024",
+    "sortKey": 2024.96,
+    "releaseRef": "Nov 2021",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "clint-barton",
+      "wilson-fisk"
+    ],
+    "titleIds": [
+      "hawkeye"
+    ],
+    "spoilerTier": "none",
+    "summary": "Clint Barton and Kate Bishop confront the Tracksuit Mafia and recover the Ronin suit during New York’s holiday week.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-60",
+    "franchise": "mcu",
+    "title": "YFNSM Alternate Peter Parker Mentored by Norman Osborn",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.1,
+    "trackId": "branch-what-if",
+    "branchId": "branch-what-if",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "your-friendly-neighborhood-spider-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "YFNSM Alternate Peter Parker Mentored by Norman Osborn marks a key checkpoint in peter parker’s chronology linked to your friendly neighborhood spider man.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-moon-knight-ammit",
+    "franchise": "mcu",
+    "title": "Cairo Reckoning Against Ammit",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.15,
+    "releaseRef": "Mar 2022",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "ammit"
+    ],
+    "titleIds": [
+      "moon-knight"
+    ],
+    "spoilerTier": "none",
+    "summary": "Marc Spector and Steven Grant balance their scales in the Duat and seal Ammit alongside Layla El-Faouly.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-mom-wundagore",
+    "franchise": "mcu",
+    "title": "Destruction of the Darkhold Across Realities",
+    "inUniverseDate": "2024–2025 CE",
+    "sortKey": 2025.25,
+    "releaseRef": "May 2022",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "turning-point",
+    "era": "Phase 4",
+    "characters": [
+      "stephen-strange",
+      "wanda-maximoff",
+      "wong"
+    ],
+    "titleIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "crossoverWith": [
+      "branch-earth-838"
+    ],
+    "spoilerTier": "major",
+    "summary": "Wanda collapses Mount Wundagore to erase the Darkhold across every universe as Strange departs with Clea.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-kamala-bangle-swap",
+    "franchise": "mcu",
+    "title": "Kamala Khan’s Quantum Bangle Awakening",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.4,
+    "releaseRef": "Jun 2022",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 4",
+    "characters": [
+      "kamala-khan",
+      "carol-danvers"
+    ],
+    "titleIds": [
+      "ms-marvel"
+    ],
+    "spoilerTier": "none",
+    "summary": "Kamala protects Jersey City and discovers a mutant gene before her bangle swaps places with Carol Danvers.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-45",
+    "franchise": "mcu",
+    "title": "Kamala Khan Discovers Noor Dimension Origins in Karachi",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.42,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "kamala-khan"
+    ],
+    "titleIds": [
+      "ms-marvel"
+    ],
+    "spoilerTier": "none",
+    "summary": "Kamala Khan Discovers Noor Dimension Origins in Karachi marks a key checkpoint in kamala khan’s chronology linked to ms marvel.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-shehulk-abomination-retreat",
+    "franchise": "mcu",
+    "title": "Summer Twilights Abomination Wellness Retreat",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.45,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 4",
+    "characters": [
+      "bruce-banner"
+    ],
+    "titleIds": [
+      "she-hulk-attorney-at-law"
+    ],
+    "spoilerTier": "none",
+    "summary": "Summer Twilights Abomination Wellness Retreat unfolds during 2025 CE across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-echo-choctaw-powwow",
+    "franchise": "mcu",
+    "title": "Choctaw Festival Showdown With Fisk",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.5,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 5",
+    "characters": [
+      "wilson-fisk"
+    ],
+    "titleIds": [
+      "echo"
+    ],
+    "spoilerTier": "none",
+    "summary": "Choctaw Festival Showdown With Fisk unfolds during 2025 CE across the Phase 5 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-thor-eternity-wish",
+    "franchise": "mcu",
+    "title": "Altar of Eternity & Love’s Rebirth",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.55,
+    "releaseRef": "Jul 2022",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 4",
+    "characters": [
+      "thor",
+      "jane-foster"
+    ],
+    "titleIds": [
+      "thor-love-and-thunder"
+    ],
+    "spoilerTier": "none",
+    "summary": "Jane Foster wields Mjolnir as Mighty Thor against Gorr before Thor adopts Love at Eternity’s gate.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-wbn-bloodstone-hunt",
+    "franchise": "mcu",
+    "title": "Bloodstone Manor Monster Hunt",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.6,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 4",
+    "characters": [
+      "wong"
+    ],
+    "titleIds": [
+      "werewolf-by-night"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bloodstone Manor Monster Hunt unfolds during 2025 CE across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-46",
+    "franchise": "mcu",
+    "title": "Shuri Synthesizes Heart-Shaped Herb With Talokan Flora",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.72,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "shuri"
+    ],
+    "titleIds": [
+      "black-panther-wakanda-forever"
+    ],
+    "spoilerTier": "none",
+    "summary": "Shuri Synthesizes Heart-Shaped Herb With Talokan Flora marks a key checkpoint in shuri’s chronology linked to black panther wakanda forever.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-wakanda-talokan-truce",
+    "franchise": "mcu",
+    "title": "Wakanda–Talokan Sovereign Truce",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.75,
+    "releaseRef": "Nov 2022",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 4",
+    "characters": [
+      "shuri",
+      "okoye",
+      "attuma"
+    ],
+    "titleIds": [
+      "black-panther-wakanda-forever"
+    ],
+    "spoilerTier": "none",
+    "summary": "As the new Black Panther, Shuri spares Namor in the Atlantic desert to forge an enduring alliance with Talokan.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-gotg-holiday-bacon",
+    "franchise": "mcu",
+    "title": "Mantis & Drax abduct Kevin Bacon for Quill",
+    "inUniverseDate": "December 2025",
+    "sortKey": 2025.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 4",
+    "characters": [
+      "peter-quill",
+      "drax",
+      "nebula",
+      "groot",
+      "rocket"
+    ],
+    "titleIds": [
+      "the-guardians-of-the-galaxy-holiday-special"
+    ],
+    "spoilerTier": "none",
+    "summary": "Mantis & Drax abduct Kevin Bacon for Quill unfolds during December 2025 across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-47",
+    "franchise": "mcu",
+    "title": "Knowhere Guardians Celebrate Earth-Style Holiday",
+    "inUniverseDate": "2025 CE",
+    "sortKey": 2025.92,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "peter-quill"
+    ],
+    "titleIds": [
+      "the-guardians-of-the-galaxy-holiday-special"
+    ],
+    "spoilerTier": "none",
+    "summary": "Knowhere Guardians Celebrate Earth-Style Holiday marks a key checkpoint in peter quill’s chronology linked to the guardians of the galaxy holiday special.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-quantumania-kang",
+    "franchise": "mcu",
+    "title": "Axia Uprising Against Exiled Kang",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.1,
+    "releaseRef": "Feb 2023",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 5",
+    "characters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "hank-pym",
+      "kang-the-conqueror"
+    ],
+    "titleIds": [
+      "ant-man-and-the-wasp-quantumania"
+    ],
+    "spoilerTier": "none",
+    "summary": "Scott and Hope shatter Kang’s Quantum Realm multiversal core while the Council of Kangs convenes.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-guardians-high-evo",
+    "franchise": "mcu",
+    "title": "Counter-Earth Rescue & New Guardians",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.25,
+    "releaseRef": "May 2023",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Phase 5",
+    "characters": [
+      "peter-quill",
+      "rocket",
+      "groot",
+      "drax",
+      "nebula",
+      "gamora"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy-vol-3"
+    ],
+    "spoilerTier": "none",
+    "summary": "The Guardians save Rocket’s life, free High Evolutionary captives, and pass command to Captain Rocket.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-48",
+    "franchise": "mcu",
+    "title": "Rocket Faces High Evolutionary Aboard Arete Labs",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.26,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "rocket"
+    ],
+    "titleIds": [
+      "guardians-of-the-galaxy-vol-3"
+    ],
+    "spoilerTier": "none",
+    "summary": "Rocket Faces High Evolutionary Aboard Arete Labs marks a key checkpoint in rocket’s chronology linked to guardians of the galaxy vol 3.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-si-new-skrullos",
+    "franchise": "mcu",
+    "title": "New Skrullos Confrontation & Super-Skrull Clash",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.3,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 5",
+    "characters": [
+      "nick-fury",
+      "james-rhodes"
+    ],
+    "titleIds": [
+      "secret-invasion"
+    ],
+    "spoilerTier": "none",
+    "summary": "New Skrullos Confrontation & Super-Skrull Clash unfolds during 2026 CE across the Phase 5 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-49",
+    "franchise": "mcu",
+    "title": "The Marvels Synchronize Entangled Light Powers",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.42,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "carol-danvers"
+    ],
+    "titleIds": [
+      "the-marvels"
+    ],
+    "spoilerTier": "none",
+    "summary": "The Marvels Synchronize Entangled Light Powers marks a key checkpoint in carol danvers’s chronology linked to the marvels.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-marvels-incursion-tear",
+    "franchise": "mcu",
+    "title": "The Marvels Seal Dar-Benn’s Spatial Tear",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.45,
+    "releaseRef": "Nov 2023",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "turning-point",
+    "era": "Phase 5",
+    "characters": [
+      "carol-danvers",
+      "monica-rambeau",
+      "kamala-khan"
+    ],
+    "titleIds": [
+      "the-marvels"
+    ],
+    "crossoverWith": [
+      "branch-earth-10005"
+    ],
+    "spoilerTier": "major",
+    "summary": "Monica Rambeau seals a multiversal breach from the opposite side, awakening inside an X-Men reality.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-agatha-witches-road",
+    "franchise": "mcu",
+    "title": "Agatha Harkness Walks the Witches’ Road",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.6,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "revelation",
+    "era": "Phase 5",
+    "characters": [
+      "wanda-maximoff"
+    ],
+    "titleIds": [
+      "agatha-all-along"
+    ],
+    "spoilerTier": "none",
+    "summary": "Agatha Harkness Walks the Witches’ Road unfolds during 2026 CE across the Phase 5 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-ironheart-chicago",
+    "franchise": "mcu",
+    "title": "Riri Williams Forges Custom Chicago Suit",
+    "inUniverseDate": "2026 CE",
+    "sortKey": 2026.7,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "origin",
+    "era": "Phase 5",
+    "characters": [
+      "shuri"
+    ],
+    "titleIds": [
+      "ironheart"
+    ],
+    "spoilerTier": "none",
+    "summary": "Riri Williams Forges Custom Chicago Suit unfolds during 2026 CE across the Phase 5 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-brave-new-world-tiamut",
+    "franchise": "mcu",
+    "title": "Adamantium Summit & Red Hulk Crisis",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.1,
+    "releaseRef": "Feb 2025",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 5",
+    "characters": [
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "captain-america-brave-new-world"
+    ],
+    "spoilerTier": "none",
+    "summary": "Captain America de-escalates international conflict over Celestial Island adamantium and moves to reform the Avengers.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-65",
+    "franchise": "mcu",
+    "title": "Wonder Man Simon Williams Hollywood Superpower Debut",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.2,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "wong"
+    ],
+    "titleIds": [
+      "wonder-man"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wonder Man Simon Williams Hollywood Superpower Debut marks a key checkpoint in wong’s chronology linked to wonder man.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-thunderbolts-new-avengers",
+    "franchise": "mcu",
+    "title": "Thunderbolts Form the New Avengers",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.25,
+    "releaseRef": "May 2025",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "convergence",
+    "era": "Phase 5",
+    "characters": [
+      "bucky-barnes"
+    ],
+    "titleIds": [
+      "thunderbolts"
+    ],
+    "spoilerTier": "none",
+    "summary": "Bucky Barnes and covert operatives unite inside Watchtower to confront Void shadows and emerge as the New Avengers.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-born-again-mayor-fisk",
+    "franchise": "mcu",
+    "title": "Mayor Fisk’s Anti-Vigilante Crackdown",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.4,
+    "releaseRef": "Mar 2025",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "conflict",
+    "era": "Phase 5",
+    "characters": [
+      "matt-murdock",
+      "wilson-fisk",
+      "frank-castle"
+    ],
+    "titleIds": [
+      "daredevil-born-again"
+    ],
+    "spoilerTier": "none",
+    "summary": "Wilson Fisk assumes New York’s mayoralty while Matt Murdock and Frank Castle resist the Anti-Vigilante Task Force.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-63",
+    "franchise": "mcu",
+    "title": "Punisher Confronts Gnucci Syndicate in New York",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.5,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "frank-castle"
+    ],
+    "titleIds": [
+      "the-punisher-one-last-kill"
+    ],
+    "spoilerTier": "none",
+    "summary": "Punisher Confronts Gnucci Syndicate in New York marks a key checkpoint in frank castle’s chronology linked to the punisher one last kill.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-64",
+    "franchise": "mcu",
+    "title": "VisionQuest Synthetic Family Reckoning",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.6,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "vision"
+    ],
+    "titleIds": [
+      "visionquest"
+    ],
+    "spoilerTier": "none",
+    "summary": "VisionQuest Synthetic Family Reckoning marks a key checkpoint in vision’s chronology linked to visionquest.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-supp-54",
+    "franchise": "mcu",
+    "title": "Spider-Man Brand New Day Street-Level Reset",
+    "inUniverseDate": "2027 CE",
+    "sortKey": 2027.7,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "canon",
+    "eventType": "turning-point",
+    "era": "Multiverse Saga",
+    "characters": [
+      "peter-parker"
+    ],
+    "titleIds": [
+      "spider-man-brand-new-day"
+    ],
+    "spoilerTier": "none",
+    "summary": "Spider-Man Brand New Day Street-Level Reset marks a key checkpoint in peter parker’s chronology linked to spider man brand new day.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-doomsday-convergence",
+    "franchise": "mcu",
+    "title": "Multiversal Convergence: Avengers Doomsday",
+    "inUniverseDate": "2027–2028 CE",
+    "sortKey": 2027.9,
+    "releaseRef": "Dec 2026",
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "convergence",
+    "era": "Phase 6",
+    "characters": [
+      "victor-von-doom",
+      "reed-richards",
+      "sam-wilson",
+      "thor",
+      "loki-variant-2012",
+      "shang-chi",
+      "shuri"
+    ],
+    "titleIds": [
+      "avengers-doomsday"
+    ],
+    "crossoverWith": [
+      "branch-earth-828",
+      "branch-earth-10005",
+      "branch-tva-void"
+    ],
+    "spoilerTier": "none",
+    "summary": "Avengers, New Avengers, Fantastic Four, and X-Men confront Doctor Doom as colliding realities accelerate toward Battleworld.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-secret-wars-battleworld",
+    "franchise": "mcu",
+    "title": "Battleworld Convergence (Announced Phase Six)",
+    "inUniverseDate": "Phase Six Endgame",
+    "sortKey": 2028.9,
+    "trackId": "sacred-timeline",
+    "branchId": "sacred-timeline",
+    "kind": "crossover",
+    "eventType": "convergence",
+    "era": "Phase 6",
+    "characters": [
+      "victor-von-doom",
+      "reed-richards",
+      "loki-variant-2012"
+    ],
+    "titleIds": [
+      "avengers-secret-wars"
+    ],
+    "spoilerTier": "none",
+    "summary": "Battleworld Convergence (Announced Phase Six) unfolds during Phase Six Endgame across the Phase 6 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-logan-alkali-border",
+    "franchise": "mcu",
+    "title": "Logan Sacrifices Himself at the Canadian Border",
+    "inUniverseDate": "2029 (Earth-10005)",
+    "sortKey": 2029,
+    "trackId": "branch-earth-10005",
+    "branchId": "branch-earth-10005",
+    "branchOf": "sacred-timeline",
+    "kind": "alternate",
+    "eventType": "turning-point",
+    "era": "Fox X-Men",
+    "characters": [
+      "logan"
+    ],
+    "titleIds": [
+      "logan"
+    ],
+    "spoilerTier": "none",
+    "summary": "Logan Sacrifices Himself at the Canadian Border unfolds during 2029 (Earth-10005) across the Fox X-Men chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  },
+  {
+    "id": "ev-loki-lamentis-moon",
+    "franchise": "mcu",
+    "title": "Lamentis-1 Moon Collapse Survival",
+    "inUniverseDate": "2077 (Pruned)",
+    "sortKey": 2077,
+    "trackId": "branch-tva-void",
+    "branchId": "branch-tva-void",
+    "branchOf": "branch-2012-loki",
+    "kind": "alternate",
+    "eventType": "conflict",
+    "era": "Phase 4",
+    "characters": [
+      "loki-variant-2012",
+      "sylvie"
+    ],
+    "titleIds": [
+      "loki"
+    ],
+    "spoilerTier": "none",
+    "summary": "Lamentis-1 Moon Collapse Survival unfolds during 2077 (Pruned) across the Phase 4 chronicle, directly linking key heroes and timeline consequences.",
+    "prov": {
+      "source": "curated",
+      "retrievedAt": "2026-12-18",
+      "verification": "verified"
+    }
+  }
+]

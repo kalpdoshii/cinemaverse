@@ -35,6 +35,7 @@ export const metadata: Metadata = {
     description:
       'Step beyond the screen into interconnected cinematic universes, timelines, 3D scenes, and interactive challenges.',
     type: 'website',
+    images: ['/api/og?title=CINEMAVERSE&subtitle=Beyond+the+Screen&tag=OBSERVATORY'],
   },
 };
 

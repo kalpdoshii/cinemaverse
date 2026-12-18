@@ -24,3 +24,23 @@ All franchises live in `src/data/franchises/<slug>/` and are validated at build/
 - Dialogue challenges use original paraphrased descriptions or brief evocative prompts—never long verbatim copyrighted quotes.
 - TMDB API is queried exclusively server-side when `TMDB_API_KEY` is configured; responses are validated, cached, and attributed. Without a key, the mock adapter serves original placeholder metadata with a subtle dev indicator.
 - All What-If outputs carry an explicit **Fan Fiction / Hypothetical** badge.
+
+## 4. Repeatable Marvel Ingestion Pipeline (`scripts/ingest/marvel/`)
+The Marvel dataset uses a deterministic two-layer pipeline:
+1. **Generated Layer (`src/data/franchises/marvel/generated/`)**: Machine-written chunked JSON (`manifest.json`, `titles.json`, `actors.json`, `characters-0.json`, `characters-1.json`, `events.json`, `lore.json`) plus `public/data/marvel/search-docs.json` (~39 KB gzipped MiniSearch payload). Never hand-edit generated files.
+2. **Curated Layer (`src/data/franchises/marvel/curated/`)**: Human/observatory-authored `branches.ts`, `artifactsAndPlaces.ts`, `centralCharacters.ts`, `events.ts`, and `postCredits.ts`. Curated entries override generated stubs and preserve `Provenance`.
+
+### Refreshing Data
+```bash
+# Re-merge, validate referential integrity, and regenerate docs/MARVEL_COVERAGE.md from cached snapshot
+npm run ingest:marvel
+
+# Re-fetch live Wikipedia CC BY-SA 4.0 tables and/or TMDB lists (requires optional TMDB_API_KEY in .env.local)
+npm run ingest:marvel -- --refresh
+```
+
+### Extending Other Franchises With the Same Pipeline
+1. Create a curated folder `src/data/franchises/<slug>/curated/` and raw normalizer script following `scripts/ingest/marvel/normalize/`.
+2. Output chunked JSON to `src/data/franchises/<slug>/generated/` validated against `ExtendedMarvelSnapshotSchema` or `FranchiseBundle` Zod schemas.
+3. Expose typed cached selectors in `src/lib/data/<slug>.ts` so UI components import strictly via the DAL rather than loading large raw blobs on the client.
+4. Keep `unverified` or unreleased fields marked `verification: 'unverified'` (`null` runtime/dates) so `questionGenerator.ts` automatically excludes them from trivia.

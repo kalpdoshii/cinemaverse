@@ -15,6 +15,13 @@ import {
   Orbit,
   X,
   Home,
+  ListChecks,
+  Gem,
+  Grid3X3,
+  Layers,
+  UserCircle2,
+  Film,
+  CopyCheck,
 } from 'lucide-react';
 import { useCinemaverseStore } from '@/store/useCinemaverseStore';
 import { useCinemaverseTransition } from './TransitionProvider';
@@ -26,11 +33,18 @@ const NAV_MODULES = [
   { href: '/', label: 'Hub', icon: Home, kind: 'dissolve' as const },
   { href: '/universes', label: 'Universes', icon: Compass, kind: 'wipe' as const },
   { href: '/characters', label: 'Characters', icon: Users, kind: 'wipe' as const },
-  { href: '/timeline', label: 'Timeline', icon: GitBranch, kind: 'wipe' as const },
+  { href: '/timeline', label: 'Multiverse', icon: GitBranch, kind: 'wipe' as const },
+  { href: '/watch-order', label: 'Watch-Order', icon: ListChecks, kind: 'wipe' as const },
+  { href: '/stones', label: 'Stones', icon: Gem, kind: 'rift' as const },
+  { href: '/phases', label: 'Phases', icon: Layers, kind: 'wipe' as const },
+  { href: '/matrix', label: 'Matrix', icon: Grid3X3, kind: 'wipe' as const },
+  { href: '/variants', label: 'Variants', icon: CopyCheck, kind: 'rift' as const },
+  { href: '/post-credits', label: 'Post-Credits', icon: Film, kind: 'wipe' as const },
   { href: '/scenes', label: 'Scenes', icon: Clapperboard, kind: 'wipe' as const },
-  { href: '/what-if', label: 'What-If', icon: Sparkles, kind: 'wipe' as const },
+  { href: '/what-if', label: 'What-If', icon: Sparkles, kind: 'rift' as const },
   { href: '/arena', label: 'Arena', icon: Trophy, kind: 'wipe' as const },
-  { href: '/secrets', label: 'Secrets', icon: KeyRound, kind: 'wipe' as const },
+  { href: '/secrets', label: 'Secrets', icon: KeyRound, kind: 'tva-prune' as const },
+  { href: '/profile', label: 'Profile', icon: UserCircle2, kind: 'dissolve' as const },
 ];
 
 export function OrbitNav() {
@@ -42,12 +56,10 @@ export function OrbitNav() {
   const { reducedMotion } = useMotionPreferences();
 
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const containerRef = useRef<HTMLDivElement>(null);
   const itemRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   useEffect(() => {
     if (!orbitOpen) return;
-    // Focus first item when opened via keyboard/click
     const firstBtn = itemRefs.current[0];
     requestAnimationFrame(() => firstBtn?.focus());
 
@@ -61,19 +73,15 @@ export function OrbitNav() {
 
       const buttons = itemRefs.current.filter((b): b is HTMLButtonElement => Boolean(b));
       if (buttons.length === 0) return;
-
       const currentIdx = buttons.findIndex((b) => b === document.activeElement);
 
       if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
         e.preventDefault();
-        const next = buttons[(currentIdx + 1 + buttons.length) % buttons.length];
-        next?.focus();
+        buttons[(currentIdx + 1 + buttons.length) % buttons.length]?.focus();
       } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
         e.preventDefault();
-        const prev = buttons[(currentIdx - 1 + buttons.length) % buttons.length];
-        prev?.focus();
+        buttons[(currentIdx - 1 + buttons.length) % buttons.length]?.focus();
       } else if (e.key === 'Tab') {
-        // Focus trap inside open radial menu
         e.preventDefault();
         const dir = e.shiftKey ? -1 : 1;
         const nextIdx =
@@ -86,7 +94,11 @@ export function OrbitNav() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [orbitOpen, setOrbitOpen]);
 
-  const handleSelect = (href: string, label: string, kind: 'wipe' | 'dissolve') => {
+  const handleSelect = (
+    href: string,
+    label: string,
+    kind: 'wipe' | 'dissolve' | 'rift' | 'tva-prune'
+  ) => {
     setOrbitOpen(false);
     if (href === pathname) return;
     navigateWithTransition(href, { kind, label });
@@ -106,14 +118,13 @@ export function OrbitNav() {
               setOrbitOpen(false);
               triggerRef.current?.focus();
             }}
-            className="fixed inset-0 z-40 bg-[#030308]/70 backdrop-blur-sm"
+            className="fixed inset-0 z-40 bg-[#030308]/75 backdrop-blur-sm"
             aria-hidden="true"
           />
         )}
       </AnimatePresence>
 
       <div
-        ref={containerRef}
         className="fixed bottom-4 right-4 md:bottom-7 md:right-7 z-50 flex flex-col items-end gap-3"
         style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
       >
@@ -128,7 +139,7 @@ export function OrbitNav() {
               animate={reducedMotion ? { opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
               exit={reducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.92, y: 12 }}
               transition={{ duration: reducedMotion ? 0.15 : 0.32, ease: MOTION_EASE.cineOut }}
-              className="cv-glass-strong rounded-3xl p-4 w-[min(92vw,340px)] border border-[#D4AF37]/30 shadow-2xl"
+              className="cv-glass-strong rounded-3xl p-4 w-[min(94vw,400px)] max-h-[75dvh] overflow-y-auto border border-[#D4AF37]/30 shadow-2xl"
             >
               <div className="flex items-center justify-between mb-3 px-1">
                 <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#D4AF37]">
@@ -137,7 +148,7 @@ export function OrbitNav() {
                 <span className="font-mono text-[11px] text-[#9EA3C7]">Arrows · Enter · Esc</span>
               </div>
 
-              <div className="grid grid-cols-2 gap-2" role="menu">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2" role="menu">
                 {NAV_MODULES.map((item, index) => {
                   const Icon = item.icon;
                   const active =
@@ -153,14 +164,14 @@ export function OrbitNav() {
                       role="menuitem"
                       onClick={() => handleSelect(item.href, item.label, item.kind)}
                       className={cn(
-                        'min-h-[44px] flex items-center gap-2.5 px-3.5 py-2 rounded-2xl text-sm font-medium transition-colors cursor-pointer text-left',
+                        'min-h-[44px] flex items-center gap-2 px-3 py-2 rounded-2xl text-xs font-medium transition-colors cursor-pointer text-left',
                         active
                           ? 'cv-btn-accent'
                           : 'bg-white/5 text-[#F3F4FF] hover:bg-white/10 border border-white/10'
                       )}
                     >
                       <Icon className="w-4 h-4 shrink-0 text-[#D4AF37]" aria-hidden="true" />
-                      <span>{item.label}</span>
+                      <span className="truncate">{item.label}</span>
                     </button>
                   );
                 })}
@@ -202,7 +213,6 @@ export function OrbitNav() {
           )}
         </AnimatePresence>
 
-        {/* Primary Orbit Trigger + Compact Quick Settings */}
         <div className="flex items-center gap-2">
           <button
             type="button"

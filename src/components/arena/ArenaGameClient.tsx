@@ -40,6 +40,7 @@ export function ArenaGameClient({
 
   const [universe, setUniverse] = useState(initialUniverse);
   const [difficulty, setDifficulty] = useState<0 | 1 | 2 | 3>(0); // 0 = All
+  const [roundOffset, setRoundOffset] = useState(0);
   const [index, setIndex] = useState(0);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
@@ -52,7 +53,7 @@ export function ArenaGameClient({
   const [finished, setFinished] = useState(false);
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>([]);
 
-  const pool = useMemo(() => {
+  const fullFilteredPool = useMemo(() => {
     const byGame = questions.filter((q) => q.game === game);
     const filtered = byGame.filter((q) => {
       if (universe !== 'all' && q.franchise !== universe) return false;
@@ -61,6 +62,16 @@ export function ArenaGameClient({
     });
     return filtered.length > 0 ? filtered : byGame;
   }, [difficulty, game, questions, universe]);
+
+  const pool = useMemo(() => {
+    if (fullFilteredPool.length <= 9) return fullFilteredPool;
+    const start = roundOffset % fullFilteredPool.length;
+    const slice = fullFilteredPool.slice(start, start + 8);
+    if (slice.length < 8) {
+      return [...slice, ...fullFilteredPool.slice(0, 8 - slice.length)];
+    }
+    return slice;
+  }, [fullFilteredPool, roundOffset]);
 
   const currentQuestion = pool[index];
 
@@ -153,6 +164,9 @@ export function ArenaGameClient({
       });
       unlockAchievement('ach-arena-challenger');
       if (score >= 400) unlockAchievement('ach-arena-ace');
+      if (universe === 'mcu' && correctCount >= 4) {
+        unlockSecret('secret-marvel-arena-trial');
+      }
       await getStorageAdapter().submitScore({
         alias: 'Observatory Challenger',
         score,
@@ -163,14 +177,16 @@ export function ArenaGameClient({
     }
   };
 
-  const restart = () => {
+  const restart = (nextSet = false) => {
+    const nextOffset = nextSet && fullFilteredPool.length > 9 ? (roundOffset + 8) % fullFilteredPool.length : roundOffset;
+    if (nextSet) setRoundOffset(nextOffset);
     setIndex(0);
     setScore(0);
     setStreak(0);
     setBestStreak(0);
     setCorrectCount(0);
     setFinished(false);
-    resetForQuestion(pool[0]);
+    resetForQuestion(fullFilteredPool[nextOffset] ?? pool[0]);
   };
 
   const moveTimelineItem = (idx: number, dir: -1 | 1) => {
@@ -307,11 +323,16 @@ export function ArenaGameClient({
             </ul>
           </div>
 
-          <div className="flex justify-center gap-3">
-            <Button onClick={restart}>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Button onClick={() => restart(false)}>
               <RotateCcw className="w-4 h-4" aria-hidden="true" />
               <span>Play Again</span>
             </Button>
+            {fullFilteredPool.length > 9 && (
+              <Button variant="secondary" onClick={() => restart(true)}>
+                <span>Next Question Set</span>
+              </Button>
+            )}
             <Link
               href="/arena"
               className="min-h-[44px] px-5 inline-flex items-center rounded-full cv-glass border border-white/15 text-sm text-[#F3F4FF]"

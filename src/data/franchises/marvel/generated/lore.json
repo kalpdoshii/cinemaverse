@@ -1,0 +1,495 @@
+{
+  "branches": [
+    {
+      "id": "branch-2012-loki",
+      "name": "2012 Tesseract Escape (Loki Branch)",
+      "kind": "variant",
+      "parent": "sacred-timeline",
+      "splitEventId": "ev-2012-tesseract-slip",
+      "description": "Divergence triggered during the Time Heist when the 2012 Loki escapes with the Space Stone."
+    },
+    {
+      "id": "branch-earth-10005",
+      "name": "Earth-10005 (Fox X-Men & Deadpool)",
+      "kind": "alternate",
+      "parent": "sacred-timeline",
+      "splitEventId": "ev-logan-anchor",
+      "description": "Mutant-centered continuity of the 20th Century Fox X-Men and Deadpool films."
+    },
+    {
+      "id": "branch-earth-828",
+      "name": "Earth-828 (Fantastic Four Retro-Future)",
+      "kind": "alternate",
+      "parent": "sacred-timeline",
+      "splitEventId": "ev-ff-first-steps",
+      "description": "Mid-century retro-futuristic world home to Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm."
+    },
+    {
+      "id": "branch-earth-838",
+      "name": "Earth-838 (Illuminati Reality)",
+      "kind": "alternate",
+      "parent": "sacred-timeline",
+      "splitEventId": "ev-stranger-incursion",
+      "description": "Technologically advanced reality defended by the Illuminati where Ultron succeeded peacefully."
+    },
+    {
+      "id": "branch-spider-nexus",
+      "name": "Spider-Verse & Sony Nexus (Earth-96283 / 120703 / 688)",
+      "kind": "nexus",
+      "parent": "sacred-timeline",
+      "splitEventId": "ev-nwh-spell-fracture",
+      "description": "Inter-dimensional convergence connecting Raimi, Webb, and Sony Spider-Man continuities."
+    },
+    {
+      "id": "branch-tva-void",
+      "name": "The Void & TVA Nexus",
+      "kind": "pruned",
+      "parent": "branch-2012-loki",
+      "splitEventId": "ev-tva-arrest-loki",
+      "description": "Timeless realm outside standard causality where pruned variants and Alioth dwell."
+    },
+    {
+      "id": "branch-what-if",
+      "name": "Watcher Multiverse (What If…? Realities)",
+      "kind": "alternate",
+      "parent": "sacred-timeline",
+      "splitEventId": "ev-hwr-threshold",
+      "description": "Infinite unpruned timelines observed by Uatu after the Sacred Timeline breaks free."
+    },
+    {
+      "id": "sacred-timeline",
+      "name": "Sacred Timeline (Earth-616)",
+      "kind": "sacred",
+      "parent": null,
+      "description": "Primary continuity curated by He Who Remains and later safeguarded by Loki at the Citadel."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "captain-america-shield",
+      "name": "Vibranium Shield",
+      "type": "material",
+      "wielders": [
+        {
+          "characterId": "char-steve-rogers",
+          "titleId": "captain-america-the-first-avenger"
+        },
+        {
+          "characterId": "char-sam-wilson",
+          "titleId": "the-falcon-and-the-winter-soldier"
+        }
+      ],
+      "summary": "Kinetic-absorbing circular Wakandan vibranium alloy forged by Howard Stark and passed from Steve Rogers to Sam Wilson.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "mind-stone",
+      "name": "Mind Stone (Scepter / Vision)",
+      "type": "stone",
+      "stoneColor": "#FACC15",
+      "wielders": [
+        {
+          "characterId": "char-loki",
+          "titleId": "the-avengers",
+          "note": "Wielded inside the Chitauri Scepter."
+        },
+        {
+          "characterId": "char-wanda-maximoff",
+          "titleId": "avengers-age-of-ultron",
+          "note": "Amplified Wanda’s latent chaos magic in Sokovia."
+        },
+        {
+          "characterId": "char-vision",
+          "titleId": "captain-america-civil-war",
+          "note": "Powered Vision’s synthetic consciousness."
+        },
+        {
+          "characterId": "char-thanos",
+          "titleId": "avengers-infinity-war",
+          "note": "Torn from Vision in Wakanda to complete the Gauntlet."
+        }
+      ],
+      "summary": "Golden Infinity Stone radiating psionic consciousness, fueling Ultron’s birth and Vision’s living synthetic matrix.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "mjolnir",
+      "name": "Mjolnir",
+      "type": "weapon",
+      "wielders": [
+        {
+          "characterId": "char-thor",
+          "titleId": "thor"
+        },
+        {
+          "characterId": "char-vision",
+          "titleId": "avengers-age-of-ultron"
+        },
+        {
+          "characterId": "char-steve-rogers",
+          "titleId": "avengers-endgame"
+        },
+        {
+          "characterId": "char-jane-foster",
+          "titleId": "thor-love-and-thunder"
+        }
+      ],
+      "summary": "Uru-forged Asgardian hammer enchanted by Odin so only those deemed worthy may summon lightning and command its flight.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "power-stone",
+      "name": "Power Stone (The Orb)",
+      "type": "stone",
+      "stoneColor": "#A855F7",
+      "wielders": [
+        {
+          "characterId": "char-peter-quill",
+          "titleId": "guardians-of-the-galaxy",
+          "note": "Retrieved the Orb on Morag and shared its surge with the Guardians."
+        },
+        {
+          "characterId": "char-ronan",
+          "titleId": "guardians-of-the-galaxy",
+          "note": "Embedded the stone in his Universal Weapon above Xandar."
+        },
+        {
+          "characterId": "char-thanos",
+          "titleId": "avengers-infinity-war",
+          "note": "First stone placed into the Dwarven Gauntlet."
+        },
+        {
+          "characterId": "char-james-rhodes",
+          "titleId": "avengers-endgame",
+          "note": "Recovered on 2014 Morag alongside Nebula."
+        }
+      ],
+      "summary": "Violet Infinity Stone channeling raw cosmic force capable of shattering planetary crusts upon direct contact.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "pym-particles",
+      "name": "Pym Particles",
+      "type": "tech",
+      "wielders": [
+        {
+          "characterId": "char-hank-pym",
+          "titleId": "ant-man"
+        },
+        {
+          "characterId": "char-scott-lang",
+          "titleId": "ant-man"
+        },
+        {
+          "characterId": "char-hope-van-dyne",
+          "titleId": "ant-man-and-the-wasp"
+        }
+      ],
+      "summary": "Subatomic compression formula altering distance between atoms, enabling Quantum Realm traversal and the Time Heist.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "reality-stone",
+      "name": "Reality Stone (Aether)",
+      "type": "stone",
+      "stoneColor": "#EF4444",
+      "wielders": [
+        {
+          "characterId": "char-malekith-the-accursed",
+          "titleId": "thor-the-dark-world",
+          "note": "Sought during the Convergence to return the universe to darkness."
+        },
+        {
+          "characterId": "char-jane-foster",
+          "titleId": "thor-the-dark-world",
+          "note": "Absorbed the fluid Aether accidentally in London."
+        },
+        {
+          "characterId": "char-thanos",
+          "titleId": "avengers-infinity-war",
+          "note": "Taken from the Collector’s vault on Knowhere."
+        },
+        {
+          "characterId": "char-thor",
+          "titleId": "avengers-endgame",
+          "note": "Extracted from 2013 Asgard and later returned by Steve Rogers."
+        }
+      ],
+      "summary": "Crimson Infinity Stone capable of rewriting matter and physical laws, shifting between fluid Aether and crystalline gem.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "soul-stone",
+      "name": "Soul Stone (Vormir)",
+      "type": "stone",
+      "stoneColor": "#F97316",
+      "wielders": [
+        {
+          "characterId": "char-thanos",
+          "titleId": "avengers-infinity-war",
+          "note": "Claimed on Vormir after sacrificing Gamora."
+        },
+        {
+          "characterId": "char-clint-barton",
+          "titleId": "avengers-endgame",
+          "note": "Acquired following Natasha Romanoff’s sacrifice."
+        },
+        {
+          "characterId": "char-tony-stark",
+          "titleId": "avengers-endgame",
+          "note": "Used within the Nano Gauntlet to defeat Thanos’ army."
+        }
+      ],
+      "summary": "Amber Infinity Stone guarded on desolate Vormir, demanding an irreversible sacrifice of love to unlock.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "space-stone",
+      "name": "Space Stone (Tesseract)",
+      "type": "stone",
+      "stoneColor": "#3B82F6",
+      "wielders": [
+        {
+          "characterId": "char-johann-schmidt",
+          "titleId": "captain-america-the-first-avenger",
+          "note": "Recovered from Tønsberg and weaponized by Hydra."
+        },
+        {
+          "characterId": "char-loki",
+          "titleId": "the-avengers",
+          "note": "Opened the Chitauri wormhole over Manhattan."
+        },
+        {
+          "characterId": "char-thanos",
+          "titleId": "avengers-infinity-war",
+          "note": "Claimed aboard the Statesman for orbital warping."
+        },
+        {
+          "characterId": "char-tony-stark",
+          "titleId": "avengers-endgame",
+          "note": "Retrieved from 1970 Camp Lehigh for the Blip reversal."
+        }
+      ],
+      "summary": "Azure Infinity Stone governing spatial warping and dimensional gateways, housed for centuries inside the cosmic Tesseract cube.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "ten-rings",
+      "name": "The Ten Rings",
+      "type": "weapon",
+      "wielders": [
+        {
+          "characterId": "char-xu-wenwu",
+          "titleId": "shang-chi-and-the-legend-of-the-ten-rings"
+        },
+        {
+          "characterId": "char-shang-chi",
+          "titleId": "shang-chi-and-the-legend-of-the-ten-rings"
+        }
+      ],
+      "summary": "Ancient mystical iron rings granting longevity and concussive force, radiating an unknown cosmic beacon.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "time-stone",
+      "name": "Time Stone (Eye of Agamotto)",
+      "type": "stone",
+      "stoneColor": "#10B981",
+      "wielders": [
+        {
+          "characterId": "char-ancient-one",
+          "titleId": "avengers-endgame",
+          "note": "Guarded the Eye atop the New York Sanctum."
+        },
+        {
+          "characterId": "char-stephen-strange",
+          "titleId": "doctor-strange",
+          "note": "Trapped Dormammu in a recursive temporal loop."
+        },
+        {
+          "characterId": "char-thanos",
+          "titleId": "avengers-infinity-war",
+          "note": "Surrendered on Titan as part of Strange’s winning path."
+        },
+        {
+          "characterId": "char-bruce-banner",
+          "titleId": "avengers-endgame",
+          "note": "Borrowed from 2012 New York to undo the Snap."
+        }
+      ],
+      "summary": "Emerald Infinity Stone housed inside Agamotto’s talisman, enabling localized time reversal, loops, and future foresight.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "place-asgard",
+      "name": "Asgard",
+      "realm": "Nine Realms",
+      "appearances": [
+        "thor",
+        "thor-the-dark-world",
+        "thor-ragnarok",
+        "avengers-endgame"
+      ],
+      "summary": "Golden celestial realm connected by the Bifrost until Surtur’s prophecy consumed it during Ragnarok.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-knowhere",
+      "name": "Knowhere",
+      "realm": "Cosmic Fringe",
+      "appearances": [
+        "guardians-of-the-galaxy",
+        "avengers-infinity-war",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "summary": "Mining outpost carved inside the severed skull of an ancient Celestial, later serving as Guardians headquarters.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-new-york-sanctum",
+      "name": "Sanctum Sanctorum (177A Bleecker Street)",
+      "realm": "Earth (Midgard)",
+      "appearances": [
+        "doctor-strange",
+        "avengers-infinity-war",
+        "spider-man-no-way-home",
+        "doctor-strange-in-the-multiverse-of-madness"
+      ],
+      "summary": "Mystic fortress anchoring Earth’s dimensional defenses in Greenwich Village.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-quantum-realm",
+      "name": "The Quantum Realm",
+      "realm": "Subatomic Dimension",
+      "appearances": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "summary": "Microscopic universe beneath space-time where time behaves non-linearly and Kang built an exiled empire.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-sakaar",
+      "name": "Sakaar",
+      "realm": "Cosmic Wormhole Nexus",
+      "appearances": [
+        "thor-ragnarok",
+        "she-hulk-attorney-at-law"
+      ],
+      "summary": "Junk-world encircled by collapsing Einstein-Rosen bridges ruled by the Grandmaster.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-the-void",
+      "name": "The Void at the End of Time",
+      "realm": "End of Causality",
+      "appearances": [
+        "loki",
+        "deadpool-wolverine"
+      ],
+      "summary": "Desolate dumping ground for pruned realities and discarded variants guarded by the tempestuous entity Alioth.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-tva",
+      "name": "Time Variance Authority (TVA)",
+      "realm": "Outside Time",
+      "appearances": [
+        "loki",
+        "deadpool-wolverine"
+      ],
+      "summary": "Bureaucratic citadel beyond linear causality dedicated first to pruning branches and later to protecting multiversal freedom.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    },
+    {
+      "id": "place-wakanda",
+      "name": "Kingdom of Wakanda",
+      "realm": "Earth (Midgard)",
+      "appearances": [
+        "black-panther",
+        "avengers-infinity-war",
+        "black-panther-wakanda-forever",
+        "eyes-of-wakanda"
+      ],
+      "summary": "Hidden East African nation built atop a vibranium meteor, uniting ancestral traditions with advanced science.",
+      "prov": {
+        "source": "curated",
+        "retrievedAt": "2026-12-18",
+        "verification": "verified"
+      }
+    }
+  ]
+}

@@ -6,14 +6,17 @@ An immersive, interactive fan observatory celebrating interconnected fictional u
 
 ## Features & Modules
 
-- **Cinematic Intro & Constellation Hub (`/`)**: Session-aware 4-beat particle reveal with immediate Skip (`Esc`), audio toggle (muted by default), 9 symbolic WebGL portals, 2D accessible constellation fallback, and GSAP ScrollTrigger vignettes.
-- **Universe Explorer (`/universes`, `/universes/[slug]`)**: Per-universe shader portals, theme overrides, featured figures, chronology nodes, and server-side TMDB/mock catalog metadata.
-- **Character Archive (`/characters`, `/characters/[slug]`)**: Force-directed relationship constellation canvas, instant search, multi-facet filtering, 2–3 character side-by-side comparison matrix, radial stat charts, and interactive Evolution Slider.
-- **Multiverse Timeline (`/timeline`)**: Virtualized horizontal parallel-track timeline with branching splits, crossover threads, drag/wheel/keyboard navigation, minimap, and event detail drawer contrasting in-universe vs. release dates.
+- **Cinematic Intro & Constellation Hub (`/`)**: Session-aware 4-beat particle reveal with immediate Skip (`Esc`), audio toggle (muted by default), 9 symbolic WebGL portals with live dataset counts, 2D accessible constellation fallback, and GSAP ScrollTrigger vignettes.
+- **Command Palette (`Ctrl/Cmd + K`)**: Off-main-thread Web Worker MiniSearch fuzzy index over 1,340+ Marvel titles, characters, actors, events, artifacts, and Observatory modules.
+- **Universe Explorer (`/universes`, `/universes/[slug]`)**: Per-universe shader portals, theme overrides, featured figures, 113-title Marvel film/series/animation/multiverse catalog filterable by medium/canon/phase, and server-side TMDB/mock catalog metadata.
+- **Character Archive v2 (`/characters`, `/characters/[slug]`, `/actors/[id]`)**: WebGL-instanced constellation clustered by team with 2D fallback, six-degrees connection pathfinder, instant search, multi-facet filtering, 2–3 character Compare Matrix, Variant/Actor cross-links, radial stat charts, and Evolution Slider.
+- **Multiverse Timeline & Map (`/timeline`)**: Virtualized parallel-track timeline + interactive Multiverse Map (8 Marvel branches across Sacred Spine, TVA Void, What If...?, Earth-10005, Earth-828, Earth-838, and Spider-Nexus) with global branch filtering and Spoiler Shield.
+- **Guided Chronicles (`/watch-order`, `/stones`, `/phases`, `/matrix`, `/variants`, `/post-credits`, `/profile`)**: Watch-Order Engine (Release, Chronological, Phase, Character Path, Minimum Viable, Skip-Safe), Infinity Stones Tracker, Phase & Saga Explorer, virtualized Appearance Matrix, Variant Explorer, Spoiler-Gated Post-Credit Scene Vault, and local-first Observatory Profile.
 - **Inside the Scene (`/scenes`, `/scenes/[slug]`)**: Original procedural 3D environments with camera rails, interactive hotspot artifacts, discovery tracker, unlocked trivia, and full list-view fallback.
-- **What-If Machine (`/what-if`)**: 4-step guided speculative branch generator backed by `/api/what-if` (rate-limited, sanitized, authored-template fallback), clearly labeled **Fan Fiction / Hypothetical**, with shareable links and downloadable SVG cards.
-- **Fan Challenge Arena (`/arena`, `/arena/[game]`)**: All 5 challenge modes (Clues, Silhouettes, Paraphrased Dialogue, Timeline Reconstruction, Franchise Quiz), difficulty tiers, streak/speed multipliers, hint penalties, untimed toggle, achievements, and leaderboard persistence.
-- **Secrets Ledger (`/secrets`)**: 15 hidden secrets across keystrokes (`Konami` & `BEYOND`), scene hotspots, constellation clicks, orbital astrolabe gestures, time-of-day, arena streaks, and What-If runs—unlocking a secret 3D room, Universe-Zero teaser, and Gold-Edge cosmetic mode.
+- **What-If Machine v2 (`/what-if`)**: 4-step guided speculative branch generator constrained to dataset entities & verified canon turning points, interactive SVG Nexus diagram linking to `/timeline`, prominent **Fan Fiction / Hypothetical** badge, saved run history, and shareable SVG cards.
+- **Fan Challenge Arena (`/arena`, `/arena/[game]`)**: All 5 challenge modes backed by static curated banks + verified data-driven question generation (`questionGenerator.ts`, rarity-scaled difficulty, strictly excluding `unverified` items), streak/speed multipliers, hint penalties, untimed mode, achievements, and leaderboard persistence.
+- **Secrets Ledger (`/secrets`)**: **26 hidden secrets** (15 Observatory + 11 Marvel-specific) across keystrokes (`Konami`, `BEYOND`, `PRUNE`/`TVA`), 3D scene hotspots, constellation pathfinding, Infinity Stones, Watch-Order milestones, Matrix filtering, and Arena mastery—unlocking **two secret 3D rooms** (`Projection Sanctum` and `TVA Time-Theater Sanctum`), `Universe-Zero` teaser, and Gold-Edge cosmetic mode.
+- **PWA & Dynamic OG Cards**: Installable manifest, `/offline` shell with service worker `/sw.js`, and server-rendered character/observatory OpenGraph cards (`/api/og`).
 
 ## Getting Started
 
@@ -42,10 +45,11 @@ All variables are optional. When absent, CINEMAVERSE automatically runs in **moc
 - `npm run dev` — Start development server
 - `npm run build` — Production build (`next build --webpack`)
 - `npm run start` — Serve production build
+- `npm run ingest:marvel` — Rebuild chunked Marvel JSON snapshot (`--only`, `--refresh` supported), MiniSearch docs & `docs/MARVEL_COVERAGE.md`
 - `npm run typecheck` — Strict TypeScript check (`tsc --noEmit`)
 - `npm run lint` — ESLint check
 - `npm run test` — Run Vitest unit/component tests
-- `npm run test:e2e` — Run Playwright E2E, responsive, and Axe accessibility tests
+- `npm run test:e2e` — Run Playwright E2E, responsive, perf, and Axe accessibility tests
 
 ## Adding a New Franchise
 

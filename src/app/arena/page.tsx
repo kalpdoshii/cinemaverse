@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight, Brain, EyeOff, GitCommitHorizontal, MessageSquareQuote, Search } from 'lucide-react';
 import { getAllQuestions } from '@/data/franchises';
+import { generateMarvelArenaQuestions } from '@/lib/arena/questionGenerator';
 import { ACHIEVEMENTS } from '@/data/achievements';
 import { GlassPanel } from '@/components/ui/GlassPanel';
 
@@ -48,7 +49,7 @@ export default async function ArenaIndexPage({
   searchParams: Promise<{ universe?: string }>;
 }) {
   const { universe } = await searchParams;
-  const allQuestions = getAllQuestions();
+  const allQuestions = [...getAllQuestions(), ...generateMarvelArenaQuestions()];
   const suffix = universe ? `?universe=${encodeURIComponent(universe)}` : '';
 
   return (

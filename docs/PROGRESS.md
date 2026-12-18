@@ -67,3 +67,41 @@
 ## Notes & Deferred / Environment Scope
 - **Cross-browser hardware testing**: Automated E2E and Axe verification ran in Playwright Chromium on Windows (with SwiftShader WebGL software fallback verified at ~9 FPS in headless CPU rendering; hardware GPU target FPS and physical Safari / iOS Safari / Android Chrome devices were not available in this Windows CLI environment).
 - **Lighthouse CLI**: Not run separately; Core Web Vitals behaviors (`next/font`, `next/dynamic` `ssr:false` for 3D canvases, `183 ms` load, `0` layout overflow, `10/10` Axe pass) were verified directly.
+
+---
+
+## Phase 2 Upgrade & Complete Marvel Dataset (P0–P7)
+
+### Summary by Phase (P0–P7)
+- **P0 — Honest Audit (`docs/AUDIT.md`)**: Audited baseline repo and 12 routes at `1440×900` and `390×844` (`docs/screenshots/audit/`), scoring Visual Impact, Interaction Depth, Data Depth, Performance, and Accessibility honestly (`4–9/10`) and isolating critical data/UI gaps.
+- **P1 — Data Foundation**: Extended Zod schemas (`CanonStatusSchema`, `ProvenanceSchema`, `TitleSchema`, `ActorSchema`, `ArtifactSchema`, `PlaceSchema`, `BranchSchema`, `ExtendedMarvelSnapshotSchema`), built typed DAL (`src/lib/data/`), Spoiler Shield utilities (`src/lib/data/spoiler.ts`), and the ingestion pipeline skeleton (`scripts/ingest/marvel/`).
+- **P2 — Complete Marvel Dataset (`npm run ingest:marvel`)**: Ingested live Wikipedia CC BY-SA 4.0 tables into `.cache/marvel-ingest/`, merged with original curated lore (`src/data/franchises/marvel/curated/`), and validated deterministic chunked JSON outputs (`113` titles, `505` actors, `490` characters, `214` events, `8` multiverse branches, `10` artifacts, `8` places, `1,340` search docs in `39 KB` gzip). Auto-generated `docs/MARVEL_COVERAGE.md` flagging unverified/missing TMDB fields honestly (`9` upcoming/unverified titles, `113` titles missing `runtimeMin`/`posterPath` because `TMDB_API_KEY` is unset).
+- **P3 — Scale Infrastructure**: Added Web Workers (`search.worker.ts`, `graphLayout.worker.ts`), global `Ctrl/Cmd+K` Command Palette, 5-tier `QualityManager` (`ultra | high | medium | low | fallback`) + `?debug=1` FPS/memory HUD (`DebugPerfHud.tsx`), reality-shift transitions (`rift`, `tva-prune`, `portal`, `wipe`, `dissolve`), and TanStack Query provider (`RootProviders.tsx`).
+- **P4 — Core Module Upgrades**: Upgraded Hub v2 with live Marvel dataset counts; Constellation v2 with WebGL `InstancedMesh` nodes, team clustering, BFS shortest-path finder, mobile tabs, and 2D fallback; `/universes/mcu` 113-title catalog filterable by medium/canon/phase; `/timeline` Multiverse Map + global branch filtering; and `/matrix` virtualized Character × Title heatmap & accessible table twin.
+- **P5 — New Advanced Modules**: Shipped `/watch-order` (Release, Chronological, Phase/Saga, Character Path, Minimum Viable, Skip-Safe checklists), `/stones` (Infinity Stones Tracker + artifact wielders), `/phases` (Phase 1–7 narrative rails), `/variants` (side-by-side Loki/Spider-Man/Kang/Carter explorer), `/actors/[id]` (505 static actor dossiers), `/post-credits` (spoiler-gated Archive), global **Spoiler Shield**, and `/profile` (local-first Observatory Passport).
+- **P6 — Arena Smart Generator, What-If v2 & Marvel Secrets**: Built `src/lib/arena/questionGenerator.ts` sampling only verified Marvel entities with rarity-scaled difficulty; upgraded What-If v2 with searchable character filters, verified canon turning-point selector, SVG Nexus diagram linking to `/timeline`, and saved branch history; expanded Secrets Ledger to **26 secrets** (`15` baseline + `11` Marvel-specific) plus the hidden **TVA Time-Theater Sanctum** 3D room (`PRUNE`/`TVA`).
+- **P7 — Polish, PWA, OG Cards & Final Verification**: Added `src/app/manifest.ts`, `/icon.svg`, `/sw.js`, `/offline`, and dynamic `/api/og` card endpoint (`next/og`); re-verified all builds, E2E flows, Axe scans, 30-route memory stability, FPS, and before/after screenshots (`docs/screenshots/upgraded/`).
+
+### Final Verified Evidence (Post-Final-Edit)
+- **`npm run ingest:marvel`**: Exit `0` — `Titles: 113, Actors: 505, Characters: 490, Events: 214, Branches: 8, Artifacts: 10, Places: 8`; `search-docs.json -> 1340 docs (39 KB gzip)`.
+- **`npm run typecheck`**: `tsc --noEmit` -> **0 errors**.
+- **`npm run lint`**: `eslint .` -> **0 errors, 0 warnings**.
+- **`npm run test`**: `vitest run` -> **6 files passed, 15 tests passed** (`arena`, `arenaGenerator`, `franchises`, `ingest`, `infra`, `timeline`).
+- **`npm run build`**: `next build --webpack` -> **Succeeded**, **1,067 static/SSG/dynamic paths** generated (`505` `/actors/[id]`, `514` `/characters/[slug]`, `9` `/scenes/[slug]`, `9` `/universes/[slug]`, plus all new module routes).
+- **`npx playwright test --workers=2`**: **13/13 tests passed**, including:
+  - Command Palette `Ctrl+K` fuzzy search, Watch-Order Engine chronological path, Multiverse Map branch filtering, Constellation pathfinder, Post-Credit Spoiler Shield, Smart Arena round, What-If synthesis, and TVA `PRUNE` secret room unlock.
+  - **Axe WCAG 2.2 AA scan across all 21 routes**: **0 serious/critical violations, 0 console/page errors**.
+  - **Desktop (`1440×900`) & Mobile (`390×844`) responsive checks + upgraded screenshots (`docs/screenshots/upgraded/`)**: **0 horizontal overflow**.
+  - **30-route navigation stability (`docs/perf/metrics.json`)**: `navigationLoops: 30`, `heapMbStart: 9.5 MB -> heapMbEnd: 9.5 MB` (0 MB heap growth across 30 routes), `pageErrors: 0`, `mcuPageFps: 14.2 FPS` (recorded inside headless Chromium SwiftShader software WebGL).
+
+### Before / After Audit Comparison
+| Category | Baseline Score | Upgraded State | Evidence |
+|---|---:|---|---|
+| **Data Depth** | 2–3 / 10 | **Complete Marvel Snapshot + Provenance** | `113` titles, `505` actors, `490` chars, `214` events, `8` branches, `docs/MARVEL_COVERAGE.md` |
+| **Visual Impact & Distinction** | 4–6 / 10 | **Bespoke Universe Observatory** | Editorial `/phases`, `/stones` interactive relics, `/timeline` Temporal Loom map, custom `rift`/`tva-prune` shaders |
+| **Interaction Depth** | 4–5 / 10 | **Full Suite of Connected Tools** | `Ctrl+K` Worker Search, 6-mode Watch-Order, 6-Degrees Pathfinder, Variants side-by-side, Appearance Matrix, 26 Secrets + 2 Secret 3D Rooms |
+| **Accessibility (WCAG 2.2 AA)** | 9 / 10 | **9.5+ / 10 (Verified Across 21 Routes)** | 0 serious/critical Axe violations across all 21 routes; 2D/table fallbacks for every WebGL/Matrix/Timeline surface |
+
+### Known Limitations & Environment Notes
+- **TMDB Live Posters & Runtimes**: `TMDB_API_KEY` was omitted from `.env.local` in this workspace; `runtimeMin` and `posterPath` are intentionally left `null` (with `Snapshot Mode` indicator and documented refresh via `npm run ingest:marvel -- --refresh`).
+- **Software WebGL Benchmark**: Playwright Chromium on Windows headless defaults to SwiftShader software WebGL (`14.2 FPS` measured in `docs/perf/metrics.json`); hardware GPU frame rates and standalone Lighthouse / physical iOS Safari & Android Chrome runs were not executed in this CLI session.

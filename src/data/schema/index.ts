@@ -1,5 +1,23 @@
 import { z } from 'zod';
 
+export const CanonStatusSchema = z.enum([
+  'mcu-core',
+  'mcu-adjacent',
+  'legacy-tv',
+  'sony',
+  'fox',
+  'animated-alt',
+  'disputed',
+]);
+
+export const ProvenanceSchema = z.object({
+  source: z.enum(['tmdb', 'wikidata', 'wikipedia', 'curated', 'derived']),
+  retrievedAt: z.string().optional(),
+  license: z.string().optional(),
+  url: z.string().optional(),
+  verification: z.enum(['verified', 'cross-checked', 'unverified']),
+});
+
 export const UniverseThemeSchema = z.object({
   accent: z.string().regex(/^#[0-9A-Fa-f]{6}$/),
   fog: z.string().regex(/^#[0-9A-Fa-f]{6}$/),
@@ -29,9 +47,65 @@ export const FranchiseSchema = z.object({
     .object({
       characters: z.number().int().nonnegative(),
       events: z.number().int().nonnegative(),
+      titles: z.number().int().nonnegative().optional(),
+      branches: z.number().int().nonnegative().optional(),
     })
     .optional(),
   sceneSlugs: z.array(z.string()),
+});
+
+export const TitleSeasonSchema = z.object({
+  n: z.number().int().positive(),
+  episodes: z.number().int().nonnegative(),
+  releaseDate: z.string(),
+});
+
+export const TitleCastMemberSchema = z.object({
+  actorId: z.string().min(1),
+  characterId: z.string().optional(),
+  billing: z.number().int().nonnegative(),
+});
+
+export const TitleSchema = z.object({
+  id: z.string().min(1),
+  kind: z.enum(['film', 'series', 'special', 'short', 'animated']),
+  name: z.string().min(1),
+  phase: z.number().int().positive().nullable().optional(),
+  saga: z.enum(['infinity', 'multiverse', 'other']).nullable().optional(),
+  releaseDate: z.string(),
+  inUniverseStart: z.string().nullable().optional(),
+  inUniverseSortKey: z.number().optional(),
+  runtimeMin: z.number().int().positive().nullable().optional(),
+  seasons: z.array(TitleSeasonSchema).optional(),
+  postCreditScenes: z
+    .object({
+      count: z.number().int().nonnegative(),
+      notes: z.string().optional(),
+    })
+    .nullable()
+    .optional(),
+  canonStatus: CanonStatusSchema,
+  canonNote: z.string().optional(),
+  tmdbId: z.number().int().nullable().optional(),
+  cast: z.array(TitleCastMemberSchema),
+  posterPath: z.string().nullable().optional(),
+  backdropPath: z.string().nullable().optional(),
+  overview: z.string().optional(),
+  consequences: z.array(z.string()).optional(),
+  prov: ProvenanceSchema,
+});
+
+export const ActorSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  tmdbId: z.number().int().nullable().optional(),
+  roles: z.array(
+    z.object({
+      characterId: z.string().min(1),
+      titleIds: z.array(z.string().min(1)),
+    })
+  ),
+  prov: ProvenanceSchema,
 });
 
 export const CharacterAbilitySchema = z.object({
@@ -45,6 +119,7 @@ export const CharacterAppearanceSchema = z.object({
   kind: z.enum(['film', 'tv', 'other']),
   year: z.number().int().optional(),
   tmdbId: z.number().int().optional(),
+  titleId: z.string().optional(),
 });
 
 export const CharacterRelationshipSchema = z.object({
@@ -60,6 +135,7 @@ export const CharacterEvolutionSchema = z.object({
 });
 
 export const CharacterSchema = z.object({
+  id: z.string().optional(),
   slug: z.string().min(1),
   franchise: z.string().min(1),
   name: z.string().min(1),
@@ -71,13 +147,64 @@ export const CharacterSchema = z.object({
   abilities: z.array(CharacterAbilitySchema).min(3),
   appearances: z.array(CharacterAppearanceSchema).min(1),
   relationships: z.array(CharacterRelationshipSchema),
-  evolution: z.array(CharacterEvolutionSchema).min(2),
+  evolution: z.array(CharacterEvolutionSchema).min(1),
   media: z
     .object({
       image: z.string().optional(),
       credit: z.string().optional(),
     })
     .optional(),
+  // Phase 2 extended fields (required on extended Marvel dataset; optional for legacy bundles)
+  variantOf: z.string().nullable().optional(),
+  variants: z.array(z.string()).optional(),
+  earthDesignation: z.string().nullable().optional(),
+  teams: z.array(z.string()).optional(),
+  firstAppearance: z.string().optional(),
+  appearanceIds: z.array(z.string()).optional(),
+  status: z
+    .object({
+      label: z.enum(['alive', 'deceased', 'unknown', 'variant-dependent']),
+      note: z.string().optional(),
+    })
+    .optional(),
+  actorIds: z.array(z.string()).optional(),
+  canonStatus: CanonStatusSchema.optional(),
+  prov: ProvenanceSchema.optional(),
+});
+
+export const ArtifactSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  type: z.enum(['stone', 'weapon', 'tech', 'material', 'other']),
+  stoneColor: z.string().optional(),
+  wielders: z.array(
+    z.object({
+      characterId: z.string().min(1),
+      titleId: z.string().min(1),
+      note: z.string().optional(),
+    })
+  ),
+  summary: z.string().min(10),
+  prov: ProvenanceSchema.optional(),
+});
+
+export const PlaceSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  realm: z.string().min(1),
+  appearances: z.array(z.string()),
+  summary: z.string().min(10),
+  prov: ProvenanceSchema.optional(),
+});
+
+export const BranchSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  kind: z.enum(['sacred', 'alternate', 'pruned', 'nexus', 'variant']),
+  parent: z.string().nullable().optional(),
+  splitEventId: z.string().nullable().optional(),
+  mergeEventId: z.string().nullable().optional(),
+  description: z.string().optional(),
 });
 
 export const TimelineEventSchema = z.object({
@@ -95,6 +222,13 @@ export const TimelineEventSchema = z.object({
   characters: z.array(z.string()),
   crossoverWith: z.array(z.string()).optional(),
   summary: z.string().min(10),
+  // Phase 2 extended fields
+  branchId: z.string().optional(),
+  titleIds: z.array(z.string()).optional(),
+  consequences: z.array(z.string()).optional(),
+  sourceNote: z.string().optional(),
+  spoilerTier: z.enum(['none', 'moderate', 'major']).optional(),
+  prov: ProvenanceSchema.optional(),
 });
 
 export const SceneHotspotSchema = z.object({
@@ -179,7 +313,7 @@ export const SecretSchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
   hint: z.string().min(5),
-  category: z.enum(['keypress', 'hotspot', 'constellation', 'pattern', 'time', 'arena', 'whatif']),
+  category: z.enum(['keypress', 'hotspot', 'constellation', 'pattern', 'time', 'arena', 'whatif', 'marvel']),
   reward: z.object({
     type: z.enum(['room', 'teaser', 'cosmetic', 'achievement']),
     label: z.string().min(1),
@@ -196,9 +330,27 @@ export const FranchiseBundleSchema = z.object({
   questions: z.array(QuestionSchema),
 });
 
+export const ExtendedMarvelSnapshotSchema = z.object({
+  snapshotDate: z.string(),
+  titles: z.array(TitleSchema),
+  actors: z.array(ActorSchema),
+  characters: z.array(CharacterSchema),
+  artifacts: z.array(ArtifactSchema),
+  places: z.array(PlaceSchema),
+  branches: z.array(BranchSchema),
+  events: z.array(TimelineEventSchema),
+});
+
+export type CanonStatus = z.infer<typeof CanonStatusSchema>;
+export type Provenance = z.infer<typeof ProvenanceSchema>;
+export type Title = z.infer<typeof TitleSchema>;
+export type Actor = z.infer<typeof ActorSchema>;
 export type UniverseTheme = z.infer<typeof UniverseThemeSchema>;
 export type Franchise = z.infer<typeof FranchiseSchema>;
 export type Character = z.infer<typeof CharacterSchema>;
+export type Artifact = z.infer<typeof ArtifactSchema>;
+export type Place = z.infer<typeof PlaceSchema>;
+export type Branch = z.infer<typeof BranchSchema>;
 export type TimelineEvent = z.infer<typeof TimelineEventSchema>;
 export type Scene = z.infer<typeof SceneSchema>;
 export type SceneHotspot = z.infer<typeof SceneHotspotSchema>;
@@ -206,3 +358,4 @@ export type Question = z.infer<typeof QuestionSchema>;
 export type WhatIfTemplate = z.infer<typeof WhatIfTemplateSchema>;
 export type Secret = z.infer<typeof SecretSchema>;
 export type FranchiseBundle = z.infer<typeof FranchiseBundleSchema>;
+export type ExtendedMarvelSnapshot = z.infer<typeof ExtendedMarvelSnapshotSchema>;

@@ -1,4 +1,4 @@
-import { getAllCharacters, getAllFranchises } from '@/data/franchises';
+import { getAllCharacters, getAllEvents, getAllFranchises } from '@/data/franchises';
 import { WHAT_IF_TEMPLATES } from '@/data/whatif-templates';
 import { WhatIfClient } from '@/components/whatif/WhatIfClient';
 
@@ -17,6 +17,7 @@ export default async function WhatIfPage({
     <WhatIfClient
       franchises={getAllFranchises()}
       characters={getAllCharacters()}
+      events={getAllEvents()}
       templates={WHAT_IF_TEMPLATES}
       initialUniverse={universe}
     />

@@ -12,15 +12,19 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
+    "ingest:marvel": "tsx scripts/ingest/marvel/index.ts",
+    "build:search": "tsx scripts/build-search-index.ts",
     "validate": "npm run typecheck && npm run lint && npm run test"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
+    "@tanstack/react-query": "^5.108.8",
     "clsx": "^2.1.1",
     "framer-motion": "^12.4.7",
     "gsap": "^3.12.7",
     "lucide-react": "^0.477.0",
+    "minisearch": "^7.2.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -44,6 +48,7 @@
     "eslint-config-next": "^16.5.3",
     "jsdom": "^26.0.0",
     "tailwindcss": "^4.0.12",
+    "tsx": "^4.23.16",
     "typescript": "^5.8.2",
     "vitest": "^3.0.8"
   }

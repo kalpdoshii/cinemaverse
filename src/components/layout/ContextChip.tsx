@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { ChevronDown, Globe2, Sparkles } from 'lucide-react';
+import { ChevronDown, Globe2, Search, Shield, Sparkles, X } from 'lucide-react';
 import { getAllFranchises, getFranchiseBundle } from '@/data/franchises';
 import { useCinemaverseStore } from '@/store/useCinemaverseStore';
 import { useCinemaverseTransition } from './TransitionProvider';
@@ -10,6 +10,10 @@ import { cn } from '@/lib/utils/cn';
 export function ContextChip({ isMockMode }: { isMockMode: boolean }) {
   const activeSlug = useCinemaverseStore((s) => s.activeFranchiseSlug);
   const setActiveSlug = useCinemaverseStore((s) => s.setActiveFranchiseSlug);
+  const activeBranchId = useCinemaverseStore((s) => s.activeBranchId);
+  const setActiveBranchId = useCinemaverseStore((s) => s.setActiveBranchId);
+  const spoilerShield = useCinemaverseStore((s) => s.spoilerShield);
+  const setCommandPaletteOpen = useCinemaverseStore((s) => s.setCommandPaletteOpen);
   const unlockSecret = useCinemaverseStore((s) => s.unlockSecret);
   const { navigateWithTransition } = useCinemaverseTransition();
 
@@ -32,7 +36,6 @@ export function ContextChip({ isMockMode }: { isMockMode: boolean }) {
     }
   }, [activeTheme]);
 
-  // Secret path: click constellation crest 3 times rapidly
   const handleCrestTap = () => {
     const next = crestClicks + 1;
     setCrestClicks(next);
@@ -43,8 +46,8 @@ export function ContextChip({ isMockMode }: { isMockMode: boolean }) {
   };
 
   return (
-    <header className="fixed top-4 left-4 right-4 z-40 pointer-events-none flex items-center justify-between gap-3">
-      <div className="pointer-events-auto flex items-center gap-2">
+    <header className="fixed top-4 left-4 right-4 z-40 pointer-events-none flex items-center justify-between gap-2">
+      <div className="pointer-events-auto flex flex-wrap items-center gap-2">
         <button
           type="button"
           onClick={handleCrestTap}
@@ -61,14 +64,14 @@ export function ContextChip({ isMockMode }: { isMockMode: boolean }) {
             aria-expanded={open}
             aria-haspopup="listbox"
             onClick={() => setOpen((v) => !v)}
-            className="min-h-[44px] px-4 inline-flex items-center gap-2.5 rounded-full cv-glass-strong border border-white/15 hover:border-[var(--cv-u-accent)] text-sm text-[#F3F4FF] cursor-pointer"
+            className="min-h-[44px] px-3.5 sm:px-4 inline-flex items-center gap-2 rounded-full cv-glass-strong border border-white/15 hover:border-[var(--cv-u-accent)] text-sm text-[#F3F4FF] cursor-pointer"
           >
             <span
               className="w-2.5 h-2.5 rounded-full shrink-0"
               style={{ backgroundColor: activeTheme?.accent ?? '#2D6BFF' }}
               aria-hidden="true"
             />
-            <span className="font-medium truncate max-w-[160px] sm:max-w-xs">
+            <span className="font-medium truncate max-w-[130px] sm:max-w-xs">
               {activeBundle ? activeBundle.franchise.name : 'All Universes'}
             </span>
             <ChevronDown
@@ -108,7 +111,7 @@ export function ContextChip({ isMockMode }: { isMockMode: boolean }) {
                     setActiveSlug(f.slug);
                     setOpen(false);
                     navigateWithTransition(`/universes/${f.slug}`, {
-                      kind: 'portal',
+                      kind: f.slug === 'mcu' ? 'rift' : 'portal',
                       label: f.name,
                       accent: f.theme.accent,
                     });
@@ -129,17 +132,53 @@ export function ContextChip({ isMockMode }: { isMockMode: boolean }) {
             </div>
           )}
         </div>
+
+        {/* Global Command Palette Trigger (Ctrl/Cmd + K) */}
+        <button
+          type="button"
+          onClick={() => setCommandPaletteOpen(true)}
+          className="min-h-[44px] px-3.5 inline-flex items-center gap-2 rounded-full cv-glass-strong border border-white/15 hover:border-[#D4AF37]/60 text-xs font-mono text-[#F3F4FF] cursor-pointer"
+        >
+          <Search className="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true" />
+          <span className="hidden sm:inline">Search</span>
+          <span className="sr-only sm:hidden">Search Archive</span>
+          <kbd className="hidden md:inline px-1.5 py-0.5 rounded bg-white/10 text-[10px] text-[#9EA3C7]">
+            Ctrl+K
+          </kbd>
+        </button>
+
+        {/* Active Branch Filter Indicator */}
+        {activeBranchId && (
+          <button
+            type="button"
+            onClick={() => setActiveBranchId(null)}
+            className="min-h-[38px] px-3 inline-flex items-center gap-1.5 rounded-full bg-[#8B4DFF]/25 border border-[#8B4DFF] text-xs font-mono text-[#F3F4FF] cursor-pointer"
+            title="Clear active multiverse branch filter"
+          >
+            <span>Branch: {activeBranchId}</span>
+            <X className="w-3.5 h-3.5" aria-hidden="true" />
+          </button>
+        )}
       </div>
 
-      {isMockMode && (
-        <div
-          className="pointer-events-auto hidden sm:inline-flex items-center gap-1.5 rounded-full cv-glass px-3 py-1.5 text-[11px] font-mono text-[#9EA3C7] border border-white/10"
-          title="TMDB_API_KEY is not set; placeholder catalog data is active"
-        >
-          <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37]" aria-hidden="true" />
-          <span>Mock Catalog Mode</span>
-        </div>
-      )}
+      <div className="pointer-events-auto hidden md:flex items-center gap-2">
+        {spoilerShield !== 'none' && (
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 px-3 py-1.5 text-[11px] font-mono text-[#D4AF37]">
+            <Shield className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Spoiler Shield: {spoilerShield}</span>
+          </span>
+        )}
+
+        {isMockMode && (
+          <div
+            className="inline-flex items-center gap-1.5 rounded-full cv-glass px-3 py-1.5 text-[11px] font-mono text-[#9EA3C7] border border-white/10"
+            title="TMDB_API_KEY not set; using verified Wikipedia/curated snapshot"
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37]" aria-hidden="true" />
+            <span>Snapshot Mode</span>
+          </div>
+        )}
+      </div>
     </header>
   );
 }

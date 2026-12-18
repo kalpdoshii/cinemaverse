@@ -51,3 +51,19 @@
 ### ADR-006: Complete 2D/CSS/SVG Fallback & Accessible Twin Views
 - **Decision**: Every WebGL experience (Hub constellation, Universe portals, Character relationship graph, Inside the Scene) detects WebGL2 availability and context loss, seamlessly rendering a rich 2D/CSS/SVG experience and full keyboard-accessible list/table controls.
 - **Rationale**: Meets WCAG 2.2 AA and guarantees zero broken experiences on low-power, headless, or WebGL-disabled environments.
+
+### ADR-007: Two-Layer Ingestion Pipeline & Chunked JSON DAL (`src/lib/data/`)
+- **Decision**: Separate machine-generated Marvel snapshot chunks (`src/data/franchises/marvel/generated/*.json`, split so characters fit comfortably across two `< 250 KB` gzipped chunks) from curated lore modules (`src/data/franchises/marvel/curated/*.ts`), accessed solely through memoized server helpers in `src/lib/data/marvel.ts`.
+- **Rationale**: Allows re-running `npm run ingest:marvel` idempotently without losing authored lore, enforces referential integrity across 1,300+ entities, and prevents raw data imports inside client bundles.
+
+### ADR-008: Off-Main-Thread Web Workers for Search & Force Layout
+- **Decision**: Offload MiniSearch fuzzy indexing/queries (`src/workers/search.worker.ts`) and 490-node force-directed team clustering (`src/workers/graphLayout.worker.ts`) to Web Workers with graceful main-thread fallback.
+- **Rationale**: Preserves < 200ms INP responsiveness across typing (`Ctrl+K`) and graph clustering interactions on desktop and mobile.
+
+### ADR-009: Typed Provenance & Spoiler Shield Enforcement
+- **Decision**: Attach `{ source, retrievedAt, license, verification }` provenance to ingested entities and route spoiler-sensitive UI fields (post-credits, major plot events, statuses) through `isSpoilerRedacted()` backed by `spoilerShield` + `watchedTitleIds`.
+- **Rationale**: Prevents accidental fabrication of unverified release metadata and ensures Watch-Order tracking meaningfully protects viewers across the app.
+
+### ADR-010: Five-Tier Adaptive QualityManager
+- **Decision**: Extend `QualityManager` to five explicit tiers (`ultra`, `high`, `medium`, `low`, `fallback`) with live rolling frame-time sampling, effect toggles (grain, volumetrics, custom shaders), and `?debug=1` telemetry overlay (`DebugPerfHud`).
+- **Rationale**: Balances cinematic presentation with predictable frame budgets across hardware tiers and headless fallback environments.

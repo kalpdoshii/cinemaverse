@@ -1,11 +1,12 @@
 'use client';
 
 import React from 'react';
-import { Volume2, VolumeX, Sparkles, Sliders, Eye } from 'lucide-react';
+import { Volume2, VolumeX, Sparkles, Sliders, Eye, Shield } from 'lucide-react';
 import { Dialog } from '@/components/ui/Dialog';
 import { Button } from '@/components/ui/Button';
 import { useCinemaverseStore, type ReducedMotionMode } from '@/store/useCinemaverseStore';
 import type { QualityMode } from '@/lib/quality/qualityManager';
+import type { SpoilerShieldMode } from '@/lib/data/spoiler';
 
 export function SettingsPanel() {
   const open = useCinemaverseStore((s) => s.settingsOpen);
@@ -23,6 +24,12 @@ export function SettingsPanel() {
   const grainEnabled = useCinemaverseStore((s) => s.grainEnabled);
   const setGrainEnabled = useCinemaverseStore((s) => s.setGrainEnabled);
 
+  const volumetricsEnabled = useCinemaverseStore((s) => s.volumetricsEnabled);
+  const setVolumetricsEnabled = useCinemaverseStore((s) => s.setVolumetricsEnabled);
+
+  const spoilerShield = useCinemaverseStore((s) => s.spoilerShield);
+  const setSpoilerShield = useCinemaverseStore((s) => s.setSpoilerShield);
+
   const timersDisabled = useCinemaverseStore((s) => s.timersDisabled);
   const setTimersDisabled = useCinemaverseStore((s) => s.setTimersDisabled);
 
@@ -36,9 +43,39 @@ export function SettingsPanel() {
       open={open}
       onClose={() => setOpen(false)}
       title="Observatory Controls"
-      description="Tune audio, visual fidelity, motion comfort, and accessibility preferences."
+      description="Tune audio, visual fidelity, Spoiler Shield, and motion comfort."
     >
       <div className="space-y-6">
+        {/* Spoiler Shield */}
+        <div className="space-y-2">
+          <div className="flex items-center gap-2">
+            <Shield className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
+            <p className="font-medium text-[#F3F4FF]">Spoiler Shield</p>
+          </div>
+          <p className="text-xs text-[#9EA3C7]">
+            Redacts major plot outcomes & post-credit notes across Timeline, Watch-Order, and Vault.
+          </p>
+          <div className="grid grid-cols-3 gap-2" role="group" aria-label="Spoiler shield mode">
+            {(
+              [
+                { id: 'none', label: 'Off' },
+                { id: 'watched-only', label: 'Watched Only' },
+                { id: 'full', label: 'Full Redact' },
+              ] as { id: SpoilerShieldMode; label: string }[]
+            ).map((opt) => (
+              <Button
+                key={opt.id}
+                size="sm"
+                variant={spoilerShield === opt.id ? 'primary' : 'secondary'}
+                aria-pressed={spoilerShield === opt.id}
+                onClick={() => setSpoilerShield(opt.id)}
+              >
+                {opt.label}
+              </Button>
+            ))}
+          </div>
+        </div>
+
         {/* Sound toggle */}
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
@@ -95,10 +132,11 @@ export function SettingsPanel() {
             <Sliders className="w-4 h-4 text-[#8B4DFF]" aria-hidden="true" />
             <p className="font-medium text-[#F3F4FF]">3D Render Quality</p>
           </div>
-          <div className="grid grid-cols-3 gap-2" role="group" aria-label="3D render quality">
+          <div className="grid grid-cols-4 gap-2" role="group" aria-label="3D render quality">
             {(
               [
                 { id: 'auto', label: 'Auto' },
+                { id: 'ultra', label: 'Ultra' },
                 { id: 'high', label: 'High' },
                 { id: 'low', label: 'Low' },
               ] as { id: QualityMode; label: string }[]
@@ -116,7 +154,7 @@ export function SettingsPanel() {
           </div>
         </div>
 
-        {/* Film grain */}
+        {/* Per-effect toggles */}
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <Sparkles className="w-5 h-5 text-[#9EA3C7]" aria-hidden="true" />
@@ -132,6 +170,21 @@ export function SettingsPanel() {
             onClick={() => setGrainEnabled(!grainEnabled)}
           >
             {grainEnabled ? 'On' : 'Off'}
+          </Button>
+        </div>
+
+        <div className="flex items-center justify-between gap-4">
+          <div>
+            <p className="font-medium text-[#F3F4FF]">Volumetric Light Shafts</p>
+            <p className="text-xs text-[#9EA3C7]">Additive atmospheric beams in WebGL scenes</p>
+          </div>
+          <Button
+            variant={volumetricsEnabled ? 'primary' : 'secondary'}
+            size="sm"
+            aria-pressed={volumetricsEnabled}
+            onClick={() => setVolumetricsEnabled(!volumetricsEnabled)}
+          >
+            {volumetricsEnabled ? 'On' : 'Off'}
           </Button>
         </div>
 
@@ -151,7 +204,7 @@ export function SettingsPanel() {
           </Button>
         </div>
 
-        {/* Secret Cosmetic Mode if unlocked */}
+        {/* Secret Cosmetic Mode */}
         {goldEdgeUnlocked && (
           <div className="flex items-center justify-between gap-4 pt-3 border-t border-[#D4AF37]/30">
             <div>

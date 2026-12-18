@@ -1,8 +1,9 @@
 'use client';
 
+import Link from 'next/link';
 import React, { useMemo, useState } from 'react';
-import { Copy, Download, GitBranch, Sparkles, Check } from 'lucide-react';
-import type { Character, Franchise, WhatIfTemplate } from '@/data/schema';
+import { Copy, Download, GitBranch, Sparkles, Check, Search } from 'lucide-react';
+import type { Character, Franchise, TimelineEvent, WhatIfTemplate } from '@/data/schema';
 import { GlassPanel } from '@/components/ui/GlassPanel';
 import { Button } from '@/components/ui/Button';
 import { useCinemaverseStore } from '@/store/useCinemaverseStore';
@@ -30,15 +31,18 @@ const VARIABLES = [
 export function WhatIfClient({
   franchises,
   characters,
+  events,
   templates,
   initialUniverse,
 }: {
   franchises: Franchise[];
   characters: Character[];
+  events: TimelineEvent[];
   templates: WhatIfTemplate[];
   initialUniverse?: string;
 }) {
   const incrementWhatIfRuns = useCinemaverseStore((s) => s.incrementWhatIfRuns);
+  const saveWhatIfRun = useCinemaverseStore((s) => s.saveWhatIfRun);
   const whatIfRuns = useCinemaverseStore((s) => s.progress.whatIfRuns);
   const unlockAchievement = useCinemaverseStore((s) => s.unlockAchievement);
   const unlockSecret = useCinemaverseStore((s) => s.unlockSecret);
@@ -49,10 +53,28 @@ export function WhatIfClient({
       ? initialUniverse
       : franchises[0]?.slug ?? 'mcu'
   );
+  const [charQuery, setCharQuery] = useState('');
 
   const universeChars = useMemo(
     () => characters.filter((c) => c.franchise === selectedFranchise),
     [characters, selectedFranchise]
+  );
+
+  const visibleChars = useMemo(() => {
+    const q = charQuery.trim().toLowerCase();
+    const filtered = q
+      ? universeChars.filter(
+          (c) =>
+            c.name.toLowerCase().includes(q) ||
+            c.aliases.some((a) => a.toLowerCase().includes(q))
+        )
+      : universeChars;
+    return filtered.slice(0, 24);
+  }, [charQuery, universeChars]);
+
+  const universeEvents = useMemo(
+    () => events.filter((e) => e.franchise === selectedFranchise).slice(0, 32),
+    [events, selectedFranchise]
   );
 
   const universeTemplate = useMemo(
@@ -72,6 +94,7 @@ export function WhatIfClient({
 
   const handleUniverseChange = (slug: string) => {
     setSelectedFranchise(slug);
+    setCharQuery('');
     const firstChar = characters.find((c) => c.franchise === slug);
     setSelectedChars(firstChar ? [firstChar.name] : ['Traveler']);
     const tmpl = templates.find((t) => t.franchise === slug);
@@ -113,7 +136,18 @@ export function WhatIfClient({
       } else {
         setStory(json.story);
         incrementWhatIfRuns();
+        saveWhatIfRun({
+          id: json.story.id,
+          title: json.story.title,
+          franchise: selectedFranchise,
+          divergence,
+          variable,
+          createdAt: new Date().toISOString(),
+        });
         unlockAchievement('ach-whatif-author');
+        if (selectedFranchise === 'mcu') {
+          unlockSecret('secret-marvel-whatif-nexus');
+        }
         if (whatIfRuns + 1 >= 2) {
           unlockSecret('secret-whatif-paradox');
         }
@@ -223,12 +257,30 @@ export function WhatIfClient({
         </div>
 
         {/* Step 2: Characters */}
-        <div className="space-y-2">
-          <p className="font-mono text-xs uppercase text-[#D4AF37]">
-            2 · Choose Characters (1–3)
-          </p>
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="font-mono text-xs uppercase text-[#D4AF37]">
+              2 · Choose Characters (1–3 of {universeChars.length})
+            </p>
+            {universeChars.length > 16 && (
+              <div className="relative">
+                <Search className="w-3.5 h-3.5 text-[#9EA3C7] absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true" />
+                <label htmlFor="wif-char-search" className="sr-only">
+                  Filter characters for What-If branch
+                </label>
+                <input
+                  id="wif-char-search"
+                  type="text"
+                  value={charQuery}
+                  onChange={(e) => setCharQuery(e.target.value)}
+                  placeholder="Filter characters..."
+                  className="min-h-[36px] pl-8 pr-3 rounded-full bg-[#0A0B1E]/90 border border-white/15 text-xs text-[#F3F4FF] placeholder:text-[#9EA3C7]"
+                />
+              </div>
+            )}
+          </div>
           <div className="flex flex-wrap gap-2">
-            {universeChars.map((c) => {
+            {visibleChars.map((c) => {
               const active = selectedChars.includes(c.name);
               return (
                 <button
@@ -247,13 +299,35 @@ export function WhatIfClient({
               );
             })}
           </div>
+          <p className="text-xs font-mono text-[#9EA3C7]">
+            Active subjects: <span className="text-[#F3F4FF]">{selectedChars.join(' · ')}</span>
+          </p>
         </div>
 
         {/* Step 3: Divergence Point */}
-        <div className="space-y-2">
-          <label htmlFor="wif-divergence" className="font-mono text-xs uppercase text-[#D4AF37]">
-            3 · Divergence Point
-          </label>
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <label htmlFor="wif-divergence" className="font-mono text-xs uppercase text-[#D4AF37]">
+              3 · Divergence Point
+            </label>
+            {universeEvents.length > 0 && (
+              <select
+                aria-label="Pick a verified canon turning point"
+                defaultValue=""
+                onChange={(e) => {
+                  if (e.target.value) setDivergence(e.target.value);
+                }}
+                className="min-h-[36px] max-w-full px-3 rounded-full bg-[#0A0B1E]/90 border border-white/15 text-xs text-[#F3F4FF]"
+              >
+                <option value="">Canon turning points ({universeEvents.length})...</option>
+                {universeEvents.map((ev) => (
+                  <option key={ev.id} value={`${ev.title} (${ev.inUniverseDate})`}>
+                    {ev.inUniverseDate} — {ev.title}
+                  </option>
+                ))}
+              </select>
+            )}
+          </div>
           <input
             id="wif-divergence"
             type="text"
@@ -311,6 +385,32 @@ export function WhatIfClient({
                 <span>Download Card</span>
               </Button>
             </div>
+          </div>
+
+          {/* Nexus Branch Visualization */}
+          <div className="rounded-2xl bg-[#030308]/75 border border-white/10 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="font-mono text-[11px] uppercase tracking-widest text-[#D4AF37]">
+                Hypothetical Branch Split
+              </p>
+              <Link
+                href={`/timeline?universe=${encodeURIComponent(selectedFranchise)}`}
+                className="font-mono text-xs text-[#2D6BFF] hover:underline"
+              >
+                Open in Multiverse Map →
+              </Link>
+            </div>
+            <svg viewBox="0 0 640 90" className="w-full h-20" role="img" aria-label="Visual branch diagram from Sacred Spine to Hypothetical Divergence">
+              <line x1="20" y1="24" x2="620" y2="24" stroke="#2D6BFF" strokeWidth="3" strokeOpacity="0.6" />
+              <path d="M 180 24 C 240 24, 255 68, 320 68 L 620 68" fill="none" stroke="#8B4DFF" strokeWidth="3" />
+              <circle cx="180" cy="24" r="7" fill="#D4AF37" />
+              <circle cx="480" cy="68" r="6" fill="#8B4DFF" />
+              <text x="20" y="14" fill="#9EA3C7" fontSize="10" fontFamily="monospace">SACRED SPINE</text>
+              <text x="192" y="14" fill="#D4AF37" fontSize="10" fontFamily="monospace">NEXUS SPLIT</text>
+              <text x="326" y="58" fill="#C4B5FD" fontSize="10" fontFamily="monospace">
+                FAN FICTION / HYPOTHETICAL ({story.variable.toUpperCase()})
+              </text>
+            </svg>
           </div>
 
           <div className="space-y-4 relative pl-6 border-l-2 border-[#8B4DFF]/50">
